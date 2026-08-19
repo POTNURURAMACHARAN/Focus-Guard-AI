@@ -1,0 +1,1801 @@
+UserType,AppWebsiteName,URL,OpenedDateTime,ClosedDateTime,Duration,ActivityType
+User1,LeetCode,https://leetcode.com,2026-08-01 08:15:00,2026-08-01 08:46:00,0:31:00,Productive
+User2,GitHub,https://github.com,2026-08-01 08:30:00,2026-08-01 09:02:00,0:32:00,Productive
+User3,Visual Studio Code,https://code.visualstudio.com,2026-08-01 08:45:00,2026-08-01 09:18:00,0:33:00,Productive
+User4,Coursera,https://www.coursera.org,2026-08-01 09:00:00,2026-08-01 09:34:00,0:34:00,Productive
+User5,ChatGPT,https://chatgpt.com,2026-08-01 09:15:00,2026-08-01 09:50:00,0:35:00,Productive
+User6,YouTube,https://www.youtube.com,2026-08-01 09:30:00,2026-08-01 10:06:00,0:36:00,Non-Productive
+User7,Instagram,https://www.instagram.com,2026-08-01 09:45:00,2026-08-01 10:22:00,0:37:00,Non-Productive
+User8,Facebook,https://www.facebook.com,2026-08-01 10:00:00,2026-08-01 10:38:00,0:38:00,Non-Productive
+User9,Netflix,https://www.netflix.com,2026-08-01 10:15:00,2026-08-01 10:54:00,0:39:00,Non-Productive
+User10,CodeChef,https://www.codechef.com,2026-08-01 10:30:00,2026-08-01 11:10:00,0:40:00,Productive
+User11,LeetCode,https://leetcode.com,2026-08-01 10:45:00,2026-08-01 11:26:00,0:41:00,Productive
+User12,GitHub,https://github.com,2026-08-01 11:00:00,2026-08-01 11:42:00,0:42:00,Productive
+User13,Visual Studio Code,https://code.visualstudio.com,2026-08-01 11:15:00,2026-08-01 11:58:00,0:43:00,Productive
+User14,Coursera,https://www.coursera.org,2026-08-01 11:30:00,2026-08-01 12:14:00,0:44:00,Productive
+User15,ChatGPT,https://chatgpt.com,2026-08-01 11:45:00,2026-08-01 12:30:00,0:45:00,Productive
+User16,YouTube,https://www.youtube.com,2026-08-01 12:00:00,2026-08-01 12:46:00,0:46:00,Non-Productive
+User17,Instagram,https://www.instagram.com,2026-08-01 12:15:00,2026-08-01 13:02:00,0:47:00,Non-Productive
+User18,Facebook,https://www.facebook.com,2026-08-01 12:30:00,2026-08-01 13:18:00,0:48:00,Non-Productive
+User19,Netflix,https://www.netflix.com,2026-08-01 12:45:00,2026-08-01 13:34:00,0:49:00,Non-Productive
+User20,CodeChef,https://www.codechef.com,2026-08-01 13:00:00,2026-08-01 13:50:00,0:50:00,Productive
+User21,LeetCode,https://leetcode.com,2026-08-01 13:15:00,2026-08-01 14:06:00,0:51:00,Productive
+User22,GitHub,https://github.com,2026-08-01 13:30:00,2026-08-01 14:22:00,0:52:00,Productive
+User23,Visual Studio Code,https://code.visualstudio.com,2026-08-01 13:45:00,2026-08-01 14:38:00,0:53:00,Productive
+User24,Coursera,https://www.coursera.org,2026-08-01 14:00:00,2026-08-01 14:54:00,0:54:00,Productive
+User25,ChatGPT,https://chatgpt.com,2026-08-01 14:15:00,2026-08-01 15:10:00,0:55:00,Productive
+User26,YouTube,https://www.youtube.com,2026-08-01 14:30:00,2026-08-01 15:26:00,0:56:00,Non-Productive
+User27,Instagram,https://www.instagram.com,2026-08-01 14:45:00,2026-08-01 15:42:00,0:57:00,Non-Productive
+User28,Facebook,https://www.facebook.com,2026-08-01 15:00:00,2026-08-01 15:58:00,0:58:00,Non-Productive
+User29,Netflix,https://www.netflix.com,2026-08-01 15:15:00,2026-08-01 16:14:00,0:59:00,Non-Productive
+User30,CodeChef,https://www.codechef.com,2026-08-01 15:30:00,2026-08-01 16:30:00,1:00:00,Productive
+User31,LeetCode,https://leetcode.com,2026-08-01 15:45:00,2026-08-01 16:46:00,1:01:00,Productive
+User32,GitHub,https://github.com,2026-08-01 16:00:00,2026-08-01 17:02:00,1:02:00,Productive
+User33,Visual Studio Code,https://code.visualstudio.com,2026-08-01 16:15:00,2026-08-01 17:18:00,1:03:00,Productive
+User34,Coursera,https://www.coursera.org,2026-08-01 16:30:00,2026-08-01 17:34:00,1:04:00,Productive
+User35,ChatGPT,https://chatgpt.com,2026-08-01 16:45:00,2026-08-01 17:50:00,1:05:00,Productive
+User36,YouTube,https://www.youtube.com,2026-08-01 17:00:00,2026-08-01 18:06:00,1:06:00,Non-Productive
+User37,Instagram,https://www.instagram.com,2026-08-01 17:15:00,2026-08-01 18:22:00,1:07:00,Non-Productive
+User38,Facebook,https://www.facebook.com,2026-08-01 17:30:00,2026-08-01 18:38:00,1:08:00,Non-Productive
+User39,Netflix,https://www.netflix.com,2026-08-01 17:45:00,2026-08-01 18:54:00,1:09:00,Non-Productive
+User40,CodeChef,https://www.codechef.com,2026-08-01 18:00:00,2026-08-01 19:10:00,1:10:00,Productive
+User41,LeetCode,https://leetcode.com,2026-08-01 18:15:00,2026-08-01 19:26:00,1:11:00,Productive
+User42,GitHub,https://github.com,2026-08-01 18:30:00,2026-08-01 19:42:00,1:12:00,Productive
+User43,Visual Studio Code,https://code.visualstudio.com,2026-08-01 18:45:00,2026-08-01 19:58:00,1:13:00,Productive
+User44,Coursera,https://www.coursera.org,2026-08-01 19:00:00,2026-08-01 20:14:00,1:14:00,Productive
+User45,ChatGPT,https://chatgpt.com,2026-08-01 19:15:00,2026-08-01 20:30:00,1:15:00,Productive
+User46,YouTube,https://www.youtube.com,2026-08-01 19:30:00,2026-08-01 20:46:00,1:16:00,Non-Productive
+User47,Instagram,https://www.instagram.com,2026-08-01 19:45:00,2026-08-01 21:02:00,1:17:00,Non-Productive
+User48,Facebook,https://www.facebook.com,2026-08-01 20:00:00,2026-08-01 21:18:00,1:18:00,Non-Productive
+User49,Netflix,https://www.netflix.com,2026-08-01 20:15:00,2026-08-01 21:34:00,1:19:00,Non-Productive
+User50,CodeChef,https://www.codechef.com,2026-08-01 20:30:00,2026-08-01 21:50:00,1:20:00,Productive
+User51,LeetCode,https://leetcode.com,2026-08-01 20:45:00,2026-08-01 22:06:00,1:21:00,Productive
+User52,GitHub,https://github.com,2026-08-01 21:00:00,2026-08-01 22:22:00,1:22:00,Productive
+User53,Visual Studio Code,https://code.visualstudio.com,2026-08-01 21:15:00,2026-08-01 22:38:00,1:23:00,Productive
+User54,Coursera,https://www.coursera.org,2026-08-01 21:30:00,2026-08-01 22:54:00,1:24:00,Productive
+User55,ChatGPT,https://chatgpt.com,2026-08-01 21:45:00,2026-08-01 23:10:00,1:25:00,Productive
+User56,YouTube,https://www.youtube.com,2026-08-01 22:00:00,2026-08-01 23:26:00,1:26:00,Non-Productive
+User57,Instagram,https://www.instagram.com,2026-08-01 22:15:00,2026-08-01 23:42:00,1:27:00,Non-Productive
+User58,Facebook,https://www.facebook.com,2026-08-01 22:30:00,2026-08-01 23:58:00,1:28:00,Non-Productive
+User59,Netflix,https://www.netflix.com,2026-08-01 22:45:00,2026-08-02 00:14:00,1:29:00,Non-Productive
+User60,CodeChef,https://www.codechef.com,2026-08-01 23:00:00,2026-08-02 00:30:00,1:30:00,Productive
+User61,LeetCode,https://leetcode.com,2026-08-01 23:15:00,2026-08-02 00:46:00,1:31:00,Productive
+User62,GitHub,https://github.com,2026-08-01 23:30:00,2026-08-02 01:02:00,1:32:00,Productive
+User63,Visual Studio Code,https://code.visualstudio.com,2026-08-01 23:45:00,2026-08-02 01:18:00,1:33:00,Productive
+User64,Coursera,https://www.coursera.org,2026-08-02 00:00:00,2026-08-02 01:34:00,1:34:00,Productive
+User65,ChatGPT,https://chatgpt.com,2026-08-02 00:15:00,2026-08-02 01:50:00,1:35:00,Productive
+User66,YouTube,https://www.youtube.com,2026-08-02 00:30:00,2026-08-02 02:06:00,1:36:00,Non-Productive
+User67,Instagram,https://www.instagram.com,2026-08-02 00:45:00,2026-08-02 02:22:00,1:37:00,Non-Productive
+User68,Facebook,https://www.facebook.com,2026-08-02 01:00:00,2026-08-02 02:38:00,1:38:00,Non-Productive
+User69,Netflix,https://www.netflix.com,2026-08-02 01:15:00,2026-08-02 02:54:00,1:39:00,Non-Productive
+User70,CodeChef,https://www.codechef.com,2026-08-02 01:30:00,2026-08-02 03:10:00,1:40:00,Productive
+User71,LeetCode,https://leetcode.com,2026-08-02 01:45:00,2026-08-02 03:26:00,1:41:00,Productive
+User72,GitHub,https://github.com,2026-08-02 02:00:00,2026-08-02 03:42:00,1:42:00,Productive
+User73,Visual Studio Code,https://code.visualstudio.com,2026-08-02 02:15:00,2026-08-02 03:58:00,1:43:00,Productive
+User74,Coursera,https://www.coursera.org,2026-08-02 02:30:00,2026-08-02 04:14:00,1:44:00,Productive
+User75,ChatGPT,https://chatgpt.com,2026-08-02 02:45:00,2026-08-02 04:30:00,1:45:00,Productive
+User76,YouTube,https://www.youtube.com,2026-08-02 03:00:00,2026-08-02 04:46:00,1:46:00,Non-Productive
+User77,Instagram,https://www.instagram.com,2026-08-02 03:15:00,2026-08-02 05:02:00,1:47:00,Non-Productive
+User78,Facebook,https://www.facebook.com,2026-08-02 03:30:00,2026-08-02 05:18:00,1:48:00,Non-Productive
+User79,Netflix,https://www.netflix.com,2026-08-02 03:45:00,2026-08-02 05:34:00,1:49:00,Non-Productive
+User80,CodeChef,https://www.codechef.com,2026-08-02 04:00:00,2026-08-02 05:50:00,1:50:00,Productive
+User81,LeetCode,https://leetcode.com,2026-08-02 04:15:00,2026-08-02 06:06:00,1:51:00,Productive
+User82,GitHub,https://github.com,2026-08-02 04:30:00,2026-08-02 06:22:00,1:52:00,Productive
+User83,Visual Studio Code,https://code.visualstudio.com,2026-08-02 04:45:00,2026-08-02 06:38:00,1:53:00,Productive
+User84,Coursera,https://www.coursera.org,2026-08-02 05:00:00,2026-08-02 06:54:00,1:54:00,Productive
+User85,ChatGPT,https://chatgpt.com,2026-08-02 05:15:00,2026-08-02 07:10:00,1:55:00,Productive
+User86,YouTube,https://www.youtube.com,2026-08-02 05:30:00,2026-08-02 07:26:00,1:56:00,Non-Productive
+User87,Instagram,https://www.instagram.com,2026-08-02 05:45:00,2026-08-02 07:42:00,1:57:00,Non-Productive
+User88,Facebook,https://www.facebook.com,2026-08-02 06:00:00,2026-08-02 07:58:00,1:58:00,Non-Productive
+User89,Netflix,https://www.netflix.com,2026-08-02 06:15:00,2026-08-02 08:14:00,1:59:00,Non-Productive
+User90,CodeChef,https://www.codechef.com,2026-08-02 06:30:00,2026-08-02 08:30:00,2:00:00,Productive
+User91,LeetCode,https://leetcode.com,2026-08-02 06:45:00,2026-08-02 07:15:00,0:30:00,Productive
+User92,GitHub,https://github.com,2026-08-02 07:00:00,2026-08-02 07:31:00,0:31:00,Productive
+User93,Visual Studio Code,https://code.visualstudio.com,2026-08-02 07:15:00,2026-08-02 07:47:00,0:32:00,Productive
+User94,Coursera,https://www.coursera.org,2026-08-02 07:30:00,2026-08-02 08:03:00,0:33:00,Productive
+User95,ChatGPT,https://chatgpt.com,2026-08-02 07:45:00,2026-08-02 08:19:00,0:34:00,Productive
+User96,YouTube,https://www.youtube.com,2026-08-02 08:00:00,2026-08-02 08:35:00,0:35:00,Non-Productive
+User97,Instagram,https://www.instagram.com,2026-08-02 08:15:00,2026-08-02 08:51:00,0:36:00,Non-Productive
+User98,Facebook,https://www.facebook.com,2026-08-02 08:30:00,2026-08-02 09:07:00,0:37:00,Non-Productive
+User99,Netflix,https://www.netflix.com,2026-08-02 08:45:00,2026-08-02 09:23:00,0:38:00,Non-Productive
+User100,CodeChef,https://www.codechef.com,2026-08-02 09:00:00,2026-08-02 09:39:00,0:39:00,Productive
+User101,LeetCode,https://leetcode.com,2026-08-02 09:15:00,2026-08-02 09:55:00,0:40:00,Productive
+User102,GitHub,https://github.com,2026-08-02 09:30:00,2026-08-02 10:11:00,0:41:00,Productive
+User103,Visual Studio Code,https://code.visualstudio.com,2026-08-02 09:45:00,2026-08-02 10:27:00,0:42:00,Productive
+User104,Coursera,https://www.coursera.org,2026-08-02 10:00:00,2026-08-02 10:43:00,0:43:00,Productive
+User105,ChatGPT,https://chatgpt.com,2026-08-02 10:15:00,2026-08-02 10:59:00,0:44:00,Productive
+User106,YouTube,https://www.youtube.com,2026-08-02 10:30:00,2026-08-02 11:15:00,0:45:00,Non-Productive
+User107,Instagram,https://www.instagram.com,2026-08-02 10:45:00,2026-08-02 11:31:00,0:46:00,Non-Productive
+User108,Facebook,https://www.facebook.com,2026-08-02 11:00:00,2026-08-02 11:47:00,0:47:00,Non-Productive
+User109,Netflix,https://www.netflix.com,2026-08-02 11:15:00,2026-08-02 12:03:00,0:48:00,Non-Productive
+User110,CodeChef,https://www.codechef.com,2026-08-02 11:30:00,2026-08-02 12:19:00,0:49:00,Productive
+User111,LeetCode,https://leetcode.com,2026-08-02 11:45:00,2026-08-02 12:35:00,0:50:00,Productive
+User112,GitHub,https://github.com,2026-08-02 12:00:00,2026-08-02 12:51:00,0:51:00,Productive
+User113,Visual Studio Code,https://code.visualstudio.com,2026-08-02 12:15:00,2026-08-02 13:07:00,0:52:00,Productive
+User114,Coursera,https://www.coursera.org,2026-08-02 12:30:00,2026-08-02 13:23:00,0:53:00,Productive
+User115,ChatGPT,https://chatgpt.com,2026-08-02 12:45:00,2026-08-02 13:39:00,0:54:00,Productive
+User116,YouTube,https://www.youtube.com,2026-08-02 13:00:00,2026-08-02 13:55:00,0:55:00,Non-Productive
+User117,Instagram,https://www.instagram.com,2026-08-02 13:15:00,2026-08-02 14:11:00,0:56:00,Non-Productive
+User118,Facebook,https://www.facebook.com,2026-08-02 13:30:00,2026-08-02 14:27:00,0:57:00,Non-Productive
+User119,Netflix,https://www.netflix.com,2026-08-02 13:45:00,2026-08-02 14:43:00,0:58:00,Non-Productive
+User120,CodeChef,https://www.codechef.com,2026-08-02 14:00:00,2026-08-02 14:59:00,0:59:00,Productive
+User121,LeetCode,https://leetcode.com,2026-08-02 14:15:00,2026-08-02 15:15:00,1:00:00,Productive
+User122,GitHub,https://github.com,2026-08-02 14:30:00,2026-08-02 15:31:00,1:01:00,Productive
+User123,Visual Studio Code,https://code.visualstudio.com,2026-08-02 14:45:00,2026-08-02 15:47:00,1:02:00,Productive
+User124,Coursera,https://www.coursera.org,2026-08-02 15:00:00,2026-08-02 16:03:00,1:03:00,Productive
+User125,ChatGPT,https://chatgpt.com,2026-08-02 15:15:00,2026-08-02 16:19:00,1:04:00,Productive
+User126,YouTube,https://www.youtube.com,2026-08-02 15:30:00,2026-08-02 16:35:00,1:05:00,Non-Productive
+User127,Instagram,https://www.instagram.com,2026-08-02 15:45:00,2026-08-02 16:51:00,1:06:00,Non-Productive
+User128,Facebook,https://www.facebook.com,2026-08-02 16:00:00,2026-08-02 17:07:00,1:07:00,Non-Productive
+User129,Netflix,https://www.netflix.com,2026-08-02 16:15:00,2026-08-02 17:23:00,1:08:00,Non-Productive
+User130,CodeChef,https://www.codechef.com,2026-08-02 16:30:00,2026-08-02 17:39:00,1:09:00,Productive
+User131,LeetCode,https://leetcode.com,2026-08-02 16:45:00,2026-08-02 17:55:00,1:10:00,Productive
+User132,GitHub,https://github.com,2026-08-02 17:00:00,2026-08-02 18:11:00,1:11:00,Productive
+User133,Visual Studio Code,https://code.visualstudio.com,2026-08-02 17:15:00,2026-08-02 18:27:00,1:12:00,Productive
+User134,Coursera,https://www.coursera.org,2026-08-02 17:30:00,2026-08-02 18:43:00,1:13:00,Productive
+User135,ChatGPT,https://chatgpt.com,2026-08-02 17:45:00,2026-08-02 18:59:00,1:14:00,Productive
+User136,YouTube,https://www.youtube.com,2026-08-02 18:00:00,2026-08-02 19:15:00,1:15:00,Non-Productive
+User137,Instagram,https://www.instagram.com,2026-08-02 18:15:00,2026-08-02 19:31:00,1:16:00,Non-Productive
+User138,Facebook,https://www.facebook.com,2026-08-02 18:30:00,2026-08-02 19:47:00,1:17:00,Non-Productive
+User139,Netflix,https://www.netflix.com,2026-08-02 18:45:00,2026-08-02 20:03:00,1:18:00,Non-Productive
+User140,CodeChef,https://www.codechef.com,2026-08-02 19:00:00,2026-08-02 20:19:00,1:19:00,Productive
+User141,LeetCode,https://leetcode.com,2026-08-02 19:15:00,2026-08-02 20:35:00,1:20:00,Productive
+User142,GitHub,https://github.com,2026-08-02 19:30:00,2026-08-02 20:51:00,1:21:00,Productive
+User143,Visual Studio Code,https://code.visualstudio.com,2026-08-02 19:45:00,2026-08-02 21:07:00,1:22:00,Productive
+User144,Coursera,https://www.coursera.org,2026-08-02 20:00:00,2026-08-02 21:23:00,1:23:00,Productive
+User145,ChatGPT,https://chatgpt.com,2026-08-02 20:15:00,2026-08-02 21:39:00,1:24:00,Productive
+User146,YouTube,https://www.youtube.com,2026-08-02 20:30:00,2026-08-02 21:55:00,1:25:00,Non-Productive
+User147,Instagram,https://www.instagram.com,2026-08-02 20:45:00,2026-08-02 22:11:00,1:26:00,Non-Productive
+User148,Facebook,https://www.facebook.com,2026-08-02 21:00:00,2026-08-02 22:27:00,1:27:00,Non-Productive
+User149,Netflix,https://www.netflix.com,2026-08-02 21:15:00,2026-08-02 22:43:00,1:28:00,Non-Productive
+User150,CodeChef,https://www.codechef.com,2026-08-02 21:30:00,2026-08-02 22:59:00,1:29:00,Productive
+User151,LeetCode,https://leetcode.com,2026-08-02 21:45:00,2026-08-02 23:15:00,1:30:00,Productive
+User152,GitHub,https://github.com,2026-08-02 22:00:00,2026-08-02 23:31:00,1:31:00,Productive
+User153,Visual Studio Code,https://code.visualstudio.com,2026-08-02 22:15:00,2026-08-02 23:47:00,1:32:00,Productive
+User154,Coursera,https://www.coursera.org,2026-08-02 22:30:00,2026-08-03 00:03:00,1:33:00,Productive
+User155,ChatGPT,https://chatgpt.com,2026-08-02 22:45:00,2026-08-03 00:19:00,1:34:00,Productive
+User156,YouTube,https://www.youtube.com,2026-08-02 23:00:00,2026-08-03 00:35:00,1:35:00,Non-Productive
+User157,Instagram,https://www.instagram.com,2026-08-02 23:15:00,2026-08-03 00:51:00,1:36:00,Non-Productive
+User158,Facebook,https://www.facebook.com,2026-08-02 23:30:00,2026-08-03 01:07:00,1:37:00,Non-Productive
+User159,Netflix,https://www.netflix.com,2026-08-02 23:45:00,2026-08-03 01:23:00,1:38:00,Non-Productive
+User160,CodeChef,https://www.codechef.com,2026-08-03 00:00:00,2026-08-03 01:39:00,1:39:00,Productive
+User161,LeetCode,https://leetcode.com,2026-08-03 00:15:00,2026-08-03 01:55:00,1:40:00,Productive
+User162,GitHub,https://github.com,2026-08-03 00:30:00,2026-08-03 02:11:00,1:41:00,Productive
+User163,Visual Studio Code,https://code.visualstudio.com,2026-08-03 00:45:00,2026-08-03 02:27:00,1:42:00,Productive
+User164,Coursera,https://www.coursera.org,2026-08-03 01:00:00,2026-08-03 02:43:00,1:43:00,Productive
+User165,ChatGPT,https://chatgpt.com,2026-08-03 01:15:00,2026-08-03 02:59:00,1:44:00,Productive
+User166,YouTube,https://www.youtube.com,2026-08-03 01:30:00,2026-08-03 03:15:00,1:45:00,Non-Productive
+User167,Instagram,https://www.instagram.com,2026-08-03 01:45:00,2026-08-03 03:31:00,1:46:00,Non-Productive
+User168,Facebook,https://www.facebook.com,2026-08-03 02:00:00,2026-08-03 03:47:00,1:47:00,Non-Productive
+User169,Netflix,https://www.netflix.com,2026-08-03 02:15:00,2026-08-03 04:03:00,1:48:00,Non-Productive
+User170,CodeChef,https://www.codechef.com,2026-08-03 02:30:00,2026-08-03 04:19:00,1:49:00,Productive
+User171,LeetCode,https://leetcode.com,2026-08-03 02:45:00,2026-08-03 04:35:00,1:50:00,Productive
+User172,GitHub,https://github.com,2026-08-03 03:00:00,2026-08-03 04:51:00,1:51:00,Productive
+User173,Visual Studio Code,https://code.visualstudio.com,2026-08-03 03:15:00,2026-08-03 05:07:00,1:52:00,Productive
+User174,Coursera,https://www.coursera.org,2026-08-03 03:30:00,2026-08-03 05:23:00,1:53:00,Productive
+User175,ChatGPT,https://chatgpt.com,2026-08-03 03:45:00,2026-08-03 05:39:00,1:54:00,Productive
+User176,YouTube,https://www.youtube.com,2026-08-03 04:00:00,2026-08-03 05:55:00,1:55:00,Non-Productive
+User177,Instagram,https://www.instagram.com,2026-08-03 04:15:00,2026-08-03 06:11:00,1:56:00,Non-Productive
+User178,Facebook,https://www.facebook.com,2026-08-03 04:30:00,2026-08-03 06:27:00,1:57:00,Non-Productive
+User179,Netflix,https://www.netflix.com,2026-08-03 04:45:00,2026-08-03 06:43:00,1:58:00,Non-Productive
+User180,CodeChef,https://www.codechef.com,2026-08-03 05:00:00,2026-08-03 06:59:00,1:59:00,Productive
+User181,LeetCode,https://leetcode.com,2026-08-03 05:15:00,2026-08-03 07:15:00,2:00:00,Productive
+User182,GitHub,https://github.com,2026-08-03 05:30:00,2026-08-03 06:00:00,0:30:00,Productive
+User183,Visual Studio Code,https://code.visualstudio.com,2026-08-03 05:45:00,2026-08-03 06:16:00,0:31:00,Productive
+User184,Coursera,https://www.coursera.org,2026-08-03 06:00:00,2026-08-03 06:32:00,0:32:00,Productive
+User185,ChatGPT,https://chatgpt.com,2026-08-03 06:15:00,2026-08-03 06:48:00,0:33:00,Productive
+User186,YouTube,https://www.youtube.com,2026-08-03 06:30:00,2026-08-03 07:04:00,0:34:00,Non-Productive
+User187,Instagram,https://www.instagram.com,2026-08-03 06:45:00,2026-08-03 07:20:00,0:35:00,Non-Productive
+User188,Facebook,https://www.facebook.com,2026-08-03 07:00:00,2026-08-03 07:36:00,0:36:00,Non-Productive
+User189,Netflix,https://www.netflix.com,2026-08-03 07:15:00,2026-08-03 07:52:00,0:37:00,Non-Productive
+User190,CodeChef,https://www.codechef.com,2026-08-03 07:30:00,2026-08-03 08:08:00,0:38:00,Productive
+User191,LeetCode,https://leetcode.com,2026-08-03 07:45:00,2026-08-03 08:24:00,0:39:00,Productive
+User192,GitHub,https://github.com,2026-08-03 08:00:00,2026-08-03 08:40:00,0:40:00,Productive
+User193,Visual Studio Code,https://code.visualstudio.com,2026-08-03 08:15:00,2026-08-03 08:56:00,0:41:00,Productive
+User194,Coursera,https://www.coursera.org,2026-08-03 08:30:00,2026-08-03 09:12:00,0:42:00,Productive
+User195,ChatGPT,https://chatgpt.com,2026-08-03 08:45:00,2026-08-03 09:28:00,0:43:00,Productive
+User196,YouTube,https://www.youtube.com,2026-08-03 09:00:00,2026-08-03 09:44:00,0:44:00,Non-Productive
+User197,Instagram,https://www.instagram.com,2026-08-03 09:15:00,2026-08-03 10:00:00,0:45:00,Non-Productive
+User198,Facebook,https://www.facebook.com,2026-08-03 09:30:00,2026-08-03 10:16:00,0:46:00,Non-Productive
+User199,Netflix,https://www.netflix.com,2026-08-03 09:45:00,2026-08-03 10:32:00,0:47:00,Non-Productive
+User200,CodeChef,https://www.codechef.com,2026-08-03 10:00:00,2026-08-03 10:48:00,0:48:00,Productive
+User201,LeetCode,https://leetcode.com,2026-08-03 10:15:00,2026-08-03 11:04:00,0:49:00,Productive
+User202,GitHub,https://github.com,2026-08-03 10:30:00,2026-08-03 11:20:00,0:50:00,Productive
+User203,Visual Studio Code,https://code.visualstudio.com,2026-08-03 10:45:00,2026-08-03 11:36:00,0:51:00,Productive
+User204,Coursera,https://www.coursera.org,2026-08-03 11:00:00,2026-08-03 11:52:00,0:52:00,Productive
+User205,ChatGPT,https://chatgpt.com,2026-08-03 11:15:00,2026-08-03 12:08:00,0:53:00,Productive
+User206,YouTube,https://www.youtube.com,2026-08-03 11:30:00,2026-08-03 12:24:00,0:54:00,Non-Productive
+User207,Instagram,https://www.instagram.com,2026-08-03 11:45:00,2026-08-03 12:40:00,0:55:00,Non-Productive
+User208,Facebook,https://www.facebook.com,2026-08-03 12:00:00,2026-08-03 12:56:00,0:56:00,Non-Productive
+User209,Netflix,https://www.netflix.com,2026-08-03 12:15:00,2026-08-03 13:12:00,0:57:00,Non-Productive
+User210,CodeChef,https://www.codechef.com,2026-08-03 12:30:00,2026-08-03 13:28:00,0:58:00,Productive
+User211,LeetCode,https://leetcode.com,2026-08-03 12:45:00,2026-08-03 13:44:00,0:59:00,Productive
+User212,GitHub,https://github.com,2026-08-03 13:00:00,2026-08-03 14:00:00,1:00:00,Productive
+User213,Visual Studio Code,https://code.visualstudio.com,2026-08-03 13:15:00,2026-08-03 14:16:00,1:01:00,Productive
+User214,Coursera,https://www.coursera.org,2026-08-03 13:30:00,2026-08-03 14:32:00,1:02:00,Productive
+User215,ChatGPT,https://chatgpt.com,2026-08-03 13:45:00,2026-08-03 14:48:00,1:03:00,Productive
+User216,YouTube,https://www.youtube.com,2026-08-03 14:00:00,2026-08-03 15:04:00,1:04:00,Non-Productive
+User217,Instagram,https://www.instagram.com,2026-08-03 14:15:00,2026-08-03 15:20:00,1:05:00,Non-Productive
+User218,Facebook,https://www.facebook.com,2026-08-03 14:30:00,2026-08-03 15:36:00,1:06:00,Non-Productive
+User219,Netflix,https://www.netflix.com,2026-08-03 14:45:00,2026-08-03 15:52:00,1:07:00,Non-Productive
+User220,CodeChef,https://www.codechef.com,2026-08-03 15:00:00,2026-08-03 16:08:00,1:08:00,Productive
+User221,LeetCode,https://leetcode.com,2026-08-03 15:15:00,2026-08-03 16:24:00,1:09:00,Productive
+User222,GitHub,https://github.com,2026-08-03 15:30:00,2026-08-03 16:40:00,1:10:00,Productive
+User223,Visual Studio Code,https://code.visualstudio.com,2026-08-03 15:45:00,2026-08-03 16:56:00,1:11:00,Productive
+User224,Coursera,https://www.coursera.org,2026-08-03 16:00:00,2026-08-03 17:12:00,1:12:00,Productive
+User225,ChatGPT,https://chatgpt.com,2026-08-03 16:15:00,2026-08-03 17:28:00,1:13:00,Productive
+User226,YouTube,https://www.youtube.com,2026-08-03 16:30:00,2026-08-03 17:44:00,1:14:00,Non-Productive
+User227,Instagram,https://www.instagram.com,2026-08-03 16:45:00,2026-08-03 18:00:00,1:15:00,Non-Productive
+User228,Facebook,https://www.facebook.com,2026-08-03 17:00:00,2026-08-03 18:16:00,1:16:00,Non-Productive
+User229,Netflix,https://www.netflix.com,2026-08-03 17:15:00,2026-08-03 18:32:00,1:17:00,Non-Productive
+User230,CodeChef,https://www.codechef.com,2026-08-03 17:30:00,2026-08-03 18:48:00,1:18:00,Productive
+User231,LeetCode,https://leetcode.com,2026-08-03 17:45:00,2026-08-03 19:04:00,1:19:00,Productive
+User232,GitHub,https://github.com,2026-08-03 18:00:00,2026-08-03 19:20:00,1:20:00,Productive
+User233,Visual Studio Code,https://code.visualstudio.com,2026-08-03 18:15:00,2026-08-03 19:36:00,1:21:00,Productive
+User234,Coursera,https://www.coursera.org,2026-08-03 18:30:00,2026-08-03 19:52:00,1:22:00,Productive
+User235,ChatGPT,https://chatgpt.com,2026-08-03 18:45:00,2026-08-03 20:08:00,1:23:00,Productive
+User236,YouTube,https://www.youtube.com,2026-08-03 19:00:00,2026-08-03 20:24:00,1:24:00,Non-Productive
+User237,Instagram,https://www.instagram.com,2026-08-03 19:15:00,2026-08-03 20:40:00,1:25:00,Non-Productive
+User238,Facebook,https://www.facebook.com,2026-08-03 19:30:00,2026-08-03 20:56:00,1:26:00,Non-Productive
+User239,Netflix,https://www.netflix.com,2026-08-03 19:45:00,2026-08-03 21:12:00,1:27:00,Non-Productive
+User240,CodeChef,https://www.codechef.com,2026-08-03 20:00:00,2026-08-03 21:28:00,1:28:00,Productive
+User241,LeetCode,https://leetcode.com,2026-08-03 20:15:00,2026-08-03 21:44:00,1:29:00,Productive
+User242,GitHub,https://github.com,2026-08-03 20:30:00,2026-08-03 22:00:00,1:30:00,Productive
+User243,Visual Studio Code,https://code.visualstudio.com,2026-08-03 20:45:00,2026-08-03 22:16:00,1:31:00,Productive
+User244,Coursera,https://www.coursera.org,2026-08-03 21:00:00,2026-08-03 22:32:00,1:32:00,Productive
+User245,ChatGPT,https://chatgpt.com,2026-08-03 21:15:00,2026-08-03 22:48:00,1:33:00,Productive
+User246,YouTube,https://www.youtube.com,2026-08-03 21:30:00,2026-08-03 23:04:00,1:34:00,Non-Productive
+User247,Instagram,https://www.instagram.com,2026-08-03 21:45:00,2026-08-03 23:20:00,1:35:00,Non-Productive
+User248,Facebook,https://www.facebook.com,2026-08-03 22:00:00,2026-08-03 23:36:00,1:36:00,Non-Productive
+User249,Netflix,https://www.netflix.com,2026-08-03 22:15:00,2026-08-03 23:52:00,1:37:00,Non-Productive
+User250,CodeChef,https://www.codechef.com,2026-08-03 22:30:00,2026-08-04 00:08:00,1:38:00,Productive
+User251,LeetCode,https://leetcode.com,2026-08-03 22:45:00,2026-08-04 00:24:00,1:39:00,Productive
+User252,GitHub,https://github.com,2026-08-03 23:00:00,2026-08-04 00:40:00,1:40:00,Productive
+User253,Visual Studio Code,https://code.visualstudio.com,2026-08-03 23:15:00,2026-08-04 00:56:00,1:41:00,Productive
+User254,Coursera,https://www.coursera.org,2026-08-03 23:30:00,2026-08-04 01:12:00,1:42:00,Productive
+User255,ChatGPT,https://chatgpt.com,2026-08-03 23:45:00,2026-08-04 01:28:00,1:43:00,Productive
+User256,YouTube,https://www.youtube.com,2026-08-04 00:00:00,2026-08-04 01:44:00,1:44:00,Non-Productive
+User257,Instagram,https://www.instagram.com,2026-08-04 00:15:00,2026-08-04 02:00:00,1:45:00,Non-Productive
+User258,Facebook,https://www.facebook.com,2026-08-04 00:30:00,2026-08-04 02:16:00,1:46:00,Non-Productive
+User259,Netflix,https://www.netflix.com,2026-08-04 00:45:00,2026-08-04 02:32:00,1:47:00,Non-Productive
+User260,CodeChef,https://www.codechef.com,2026-08-04 01:00:00,2026-08-04 02:48:00,1:48:00,Productive
+User261,LeetCode,https://leetcode.com,2026-08-04 01:15:00,2026-08-04 03:04:00,1:49:00,Productive
+User262,GitHub,https://github.com,2026-08-04 01:30:00,2026-08-04 03:20:00,1:50:00,Productive
+User263,Visual Studio Code,https://code.visualstudio.com,2026-08-04 01:45:00,2026-08-04 03:36:00,1:51:00,Productive
+User264,Coursera,https://www.coursera.org,2026-08-04 02:00:00,2026-08-04 03:52:00,1:52:00,Productive
+User265,ChatGPT,https://chatgpt.com,2026-08-04 02:15:00,2026-08-04 04:08:00,1:53:00,Productive
+User266,YouTube,https://www.youtube.com,2026-08-04 02:30:00,2026-08-04 04:24:00,1:54:00,Non-Productive
+User267,Instagram,https://www.instagram.com,2026-08-04 02:45:00,2026-08-04 04:40:00,1:55:00,Non-Productive
+User268,Facebook,https://www.facebook.com,2026-08-04 03:00:00,2026-08-04 04:56:00,1:56:00,Non-Productive
+User269,Netflix,https://www.netflix.com,2026-08-04 03:15:00,2026-08-04 05:12:00,1:57:00,Non-Productive
+User270,CodeChef,https://www.codechef.com,2026-08-04 03:30:00,2026-08-04 05:28:00,1:58:00,Productive
+User271,LeetCode,https://leetcode.com,2026-08-04 03:45:00,2026-08-04 05:44:00,1:59:00,Productive
+User272,GitHub,https://github.com,2026-08-04 04:00:00,2026-08-04 06:00:00,2:00:00,Productive
+User273,Visual Studio Code,https://code.visualstudio.com,2026-08-04 04:15:00,2026-08-04 04:45:00,0:30:00,Productive
+User274,Coursera,https://www.coursera.org,2026-08-04 04:30:00,2026-08-04 05:01:00,0:31:00,Productive
+User275,ChatGPT,https://chatgpt.com,2026-08-04 04:45:00,2026-08-04 05:17:00,0:32:00,Productive
+User276,YouTube,https://www.youtube.com,2026-08-04 05:00:00,2026-08-04 05:33:00,0:33:00,Non-Productive
+User277,Instagram,https://www.instagram.com,2026-08-04 05:15:00,2026-08-04 05:49:00,0:34:00,Non-Productive
+User278,Facebook,https://www.facebook.com,2026-08-04 05:30:00,2026-08-04 06:05:00,0:35:00,Non-Productive
+User279,Netflix,https://www.netflix.com,2026-08-04 05:45:00,2026-08-04 06:21:00,0:36:00,Non-Productive
+User280,CodeChef,https://www.codechef.com,2026-08-04 06:00:00,2026-08-04 06:37:00,0:37:00,Productive
+User281,LeetCode,https://leetcode.com,2026-08-04 06:15:00,2026-08-04 06:53:00,0:38:00,Productive
+User282,GitHub,https://github.com,2026-08-04 06:30:00,2026-08-04 07:09:00,0:39:00,Productive
+User283,Visual Studio Code,https://code.visualstudio.com,2026-08-04 06:45:00,2026-08-04 07:25:00,0:40:00,Productive
+User284,Coursera,https://www.coursera.org,2026-08-04 07:00:00,2026-08-04 07:41:00,0:41:00,Productive
+User285,ChatGPT,https://chatgpt.com,2026-08-04 07:15:00,2026-08-04 07:57:00,0:42:00,Productive
+User286,YouTube,https://www.youtube.com,2026-08-04 07:30:00,2026-08-04 08:13:00,0:43:00,Non-Productive
+User287,Instagram,https://www.instagram.com,2026-08-04 07:45:00,2026-08-04 08:29:00,0:44:00,Non-Productive
+User288,Facebook,https://www.facebook.com,2026-08-04 08:00:00,2026-08-04 08:45:00,0:45:00,Non-Productive
+User289,Netflix,https://www.netflix.com,2026-08-04 08:15:00,2026-08-04 09:01:00,0:46:00,Non-Productive
+User290,CodeChef,https://www.codechef.com,2026-08-04 08:30:00,2026-08-04 09:17:00,0:47:00,Productive
+User291,LeetCode,https://leetcode.com,2026-08-04 08:45:00,2026-08-04 09:33:00,0:48:00,Productive
+User292,GitHub,https://github.com,2026-08-04 09:00:00,2026-08-04 09:49:00,0:49:00,Productive
+User293,Visual Studio Code,https://code.visualstudio.com,2026-08-04 09:15:00,2026-08-04 10:05:00,0:50:00,Productive
+User294,Coursera,https://www.coursera.org,2026-08-04 09:30:00,2026-08-04 10:21:00,0:51:00,Productive
+User295,ChatGPT,https://chatgpt.com,2026-08-04 09:45:00,2026-08-04 10:37:00,0:52:00,Productive
+User296,YouTube,https://www.youtube.com,2026-08-04 10:00:00,2026-08-04 10:53:00,0:53:00,Non-Productive
+User297,Instagram,https://www.instagram.com,2026-08-04 10:15:00,2026-08-04 11:09:00,0:54:00,Non-Productive
+User298,Facebook,https://www.facebook.com,2026-08-04 10:30:00,2026-08-04 11:25:00,0:55:00,Non-Productive
+User299,Netflix,https://www.netflix.com,2026-08-04 10:45:00,2026-08-04 11:41:00,0:56:00,Non-Productive
+User300,CodeChef,https://www.codechef.com,2026-08-04 11:00:00,2026-08-04 11:57:00,0:57:00,Productive
+User301,LeetCode,https://leetcode.com,2026-08-04 11:15:00,2026-08-04 12:13:00,0:58:00,Productive
+User302,GitHub,https://github.com,2026-08-04 11:30:00,2026-08-04 12:29:00,0:59:00,Productive
+User303,Visual Studio Code,https://code.visualstudio.com,2026-08-04 11:45:00,2026-08-04 12:45:00,1:00:00,Productive
+User304,Coursera,https://www.coursera.org,2026-08-04 12:00:00,2026-08-04 13:01:00,1:01:00,Productive
+User305,ChatGPT,https://chatgpt.com,2026-08-04 12:15:00,2026-08-04 13:17:00,1:02:00,Productive
+User306,YouTube,https://www.youtube.com,2026-08-04 12:30:00,2026-08-04 13:33:00,1:03:00,Non-Productive
+User307,Instagram,https://www.instagram.com,2026-08-04 12:45:00,2026-08-04 13:49:00,1:04:00,Non-Productive
+User308,Facebook,https://www.facebook.com,2026-08-04 13:00:00,2026-08-04 14:05:00,1:05:00,Non-Productive
+User309,Netflix,https://www.netflix.com,2026-08-04 13:15:00,2026-08-04 14:21:00,1:06:00,Non-Productive
+User310,CodeChef,https://www.codechef.com,2026-08-04 13:30:00,2026-08-04 14:37:00,1:07:00,Productive
+User311,LeetCode,https://leetcode.com,2026-08-04 13:45:00,2026-08-04 14:53:00,1:08:00,Productive
+User312,GitHub,https://github.com,2026-08-04 14:00:00,2026-08-04 15:09:00,1:09:00,Productive
+User313,Visual Studio Code,https://code.visualstudio.com,2026-08-04 14:15:00,2026-08-04 15:25:00,1:10:00,Productive
+User314,Coursera,https://www.coursera.org,2026-08-04 14:30:00,2026-08-04 15:41:00,1:11:00,Productive
+User315,ChatGPT,https://chatgpt.com,2026-08-04 14:45:00,2026-08-04 15:57:00,1:12:00,Productive
+User316,YouTube,https://www.youtube.com,2026-08-04 15:00:00,2026-08-04 16:13:00,1:13:00,Non-Productive
+User317,Instagram,https://www.instagram.com,2026-08-04 15:15:00,2026-08-04 16:29:00,1:14:00,Non-Productive
+User318,Facebook,https://www.facebook.com,2026-08-04 15:30:00,2026-08-04 16:45:00,1:15:00,Non-Productive
+User319,Netflix,https://www.netflix.com,2026-08-04 15:45:00,2026-08-04 17:01:00,1:16:00,Non-Productive
+User320,CodeChef,https://www.codechef.com,2026-08-04 16:00:00,2026-08-04 17:17:00,1:17:00,Productive
+User321,LeetCode,https://leetcode.com,2026-08-04 16:15:00,2026-08-04 17:33:00,1:18:00,Productive
+User322,GitHub,https://github.com,2026-08-04 16:30:00,2026-08-04 17:49:00,1:19:00,Productive
+User323,Visual Studio Code,https://code.visualstudio.com,2026-08-04 16:45:00,2026-08-04 18:05:00,1:20:00,Productive
+User324,Coursera,https://www.coursera.org,2026-08-04 17:00:00,2026-08-04 18:21:00,1:21:00,Productive
+User325,ChatGPT,https://chatgpt.com,2026-08-04 17:15:00,2026-08-04 18:37:00,1:22:00,Productive
+User326,YouTube,https://www.youtube.com,2026-08-04 17:30:00,2026-08-04 18:53:00,1:23:00,Non-Productive
+User327,Instagram,https://www.instagram.com,2026-08-04 17:45:00,2026-08-04 19:09:00,1:24:00,Non-Productive
+User328,Facebook,https://www.facebook.com,2026-08-04 18:00:00,2026-08-04 19:25:00,1:25:00,Non-Productive
+User329,Netflix,https://www.netflix.com,2026-08-04 18:15:00,2026-08-04 19:41:00,1:26:00,Non-Productive
+User330,CodeChef,https://www.codechef.com,2026-08-04 18:30:00,2026-08-04 19:57:00,1:27:00,Productive
+User331,LeetCode,https://leetcode.com,2026-08-04 18:45:00,2026-08-04 20:13:00,1:28:00,Productive
+User332,GitHub,https://github.com,2026-08-04 19:00:00,2026-08-04 20:29:00,1:29:00,Productive
+User333,Visual Studio Code,https://code.visualstudio.com,2026-08-04 19:15:00,2026-08-04 20:45:00,1:30:00,Productive
+User334,Coursera,https://www.coursera.org,2026-08-04 19:30:00,2026-08-04 21:01:00,1:31:00,Productive
+User335,ChatGPT,https://chatgpt.com,2026-08-04 19:45:00,2026-08-04 21:17:00,1:32:00,Productive
+User336,YouTube,https://www.youtube.com,2026-08-04 20:00:00,2026-08-04 21:33:00,1:33:00,Non-Productive
+User337,Instagram,https://www.instagram.com,2026-08-04 20:15:00,2026-08-04 21:49:00,1:34:00,Non-Productive
+User338,Facebook,https://www.facebook.com,2026-08-04 20:30:00,2026-08-04 22:05:00,1:35:00,Non-Productive
+User339,Netflix,https://www.netflix.com,2026-08-04 20:45:00,2026-08-04 22:21:00,1:36:00,Non-Productive
+User340,CodeChef,https://www.codechef.com,2026-08-04 21:00:00,2026-08-04 22:37:00,1:37:00,Productive
+User341,LeetCode,https://leetcode.com,2026-08-04 21:15:00,2026-08-04 22:53:00,1:38:00,Productive
+User342,GitHub,https://github.com,2026-08-04 21:30:00,2026-08-04 23:09:00,1:39:00,Productive
+User343,Visual Studio Code,https://code.visualstudio.com,2026-08-04 21:45:00,2026-08-04 23:25:00,1:40:00,Productive
+User344,Coursera,https://www.coursera.org,2026-08-04 22:00:00,2026-08-04 23:41:00,1:41:00,Productive
+User345,ChatGPT,https://chatgpt.com,2026-08-04 22:15:00,2026-08-04 23:57:00,1:42:00,Productive
+User346,YouTube,https://www.youtube.com,2026-08-04 22:30:00,2026-08-05 00:13:00,1:43:00,Non-Productive
+User347,Instagram,https://www.instagram.com,2026-08-04 22:45:00,2026-08-05 00:29:00,1:44:00,Non-Productive
+User348,Facebook,https://www.facebook.com,2026-08-04 23:00:00,2026-08-05 00:45:00,1:45:00,Non-Productive
+User349,Netflix,https://www.netflix.com,2026-08-04 23:15:00,2026-08-05 01:01:00,1:46:00,Non-Productive
+User350,CodeChef,https://www.codechef.com,2026-08-04 23:30:00,2026-08-05 01:17:00,1:47:00,Productive
+User351,LeetCode,https://leetcode.com,2026-08-04 23:45:00,2026-08-05 01:33:00,1:48:00,Productive
+User352,GitHub,https://github.com,2026-08-05 00:00:00,2026-08-05 01:49:00,1:49:00,Productive
+User353,Visual Studio Code,https://code.visualstudio.com,2026-08-05 00:15:00,2026-08-05 02:05:00,1:50:00,Productive
+User354,Coursera,https://www.coursera.org,2026-08-05 00:30:00,2026-08-05 02:21:00,1:51:00,Productive
+User355,ChatGPT,https://chatgpt.com,2026-08-05 00:45:00,2026-08-05 02:37:00,1:52:00,Productive
+User356,YouTube,https://www.youtube.com,2026-08-05 01:00:00,2026-08-05 02:53:00,1:53:00,Non-Productive
+User357,Instagram,https://www.instagram.com,2026-08-05 01:15:00,2026-08-05 03:09:00,1:54:00,Non-Productive
+User358,Facebook,https://www.facebook.com,2026-08-05 01:30:00,2026-08-05 03:25:00,1:55:00,Non-Productive
+User359,Netflix,https://www.netflix.com,2026-08-05 01:45:00,2026-08-05 03:41:00,1:56:00,Non-Productive
+User360,CodeChef,https://www.codechef.com,2026-08-05 02:00:00,2026-08-05 03:57:00,1:57:00,Productive
+User361,LeetCode,https://leetcode.com,2026-08-05 02:15:00,2026-08-05 04:13:00,1:58:00,Productive
+User362,GitHub,https://github.com,2026-08-05 02:30:00,2026-08-05 04:29:00,1:59:00,Productive
+User363,Visual Studio Code,https://code.visualstudio.com,2026-08-05 02:45:00,2026-08-05 04:45:00,2:00:00,Productive
+User364,Coursera,https://www.coursera.org,2026-08-05 03:00:00,2026-08-05 03:30:00,0:30:00,Productive
+User365,ChatGPT,https://chatgpt.com,2026-08-05 03:15:00,2026-08-05 03:46:00,0:31:00,Productive
+User366,YouTube,https://www.youtube.com,2026-08-05 03:30:00,2026-08-05 04:02:00,0:32:00,Non-Productive
+User367,Instagram,https://www.instagram.com,2026-08-05 03:45:00,2026-08-05 04:18:00,0:33:00,Non-Productive
+User368,Facebook,https://www.facebook.com,2026-08-05 04:00:00,2026-08-05 04:34:00,0:34:00,Non-Productive
+User369,Netflix,https://www.netflix.com,2026-08-05 04:15:00,2026-08-05 04:50:00,0:35:00,Non-Productive
+User370,CodeChef,https://www.codechef.com,2026-08-05 04:30:00,2026-08-05 05:06:00,0:36:00,Productive
+User371,LeetCode,https://leetcode.com,2026-08-05 04:45:00,2026-08-05 05:22:00,0:37:00,Productive
+User372,GitHub,https://github.com,2026-08-05 05:00:00,2026-08-05 05:38:00,0:38:00,Productive
+User373,Visual Studio Code,https://code.visualstudio.com,2026-08-05 05:15:00,2026-08-05 05:54:00,0:39:00,Productive
+User374,Coursera,https://www.coursera.org,2026-08-05 05:30:00,2026-08-05 06:10:00,0:40:00,Productive
+User375,ChatGPT,https://chatgpt.com,2026-08-05 05:45:00,2026-08-05 06:26:00,0:41:00,Productive
+User376,YouTube,https://www.youtube.com,2026-08-05 06:00:00,2026-08-05 06:42:00,0:42:00,Non-Productive
+User377,Instagram,https://www.instagram.com,2026-08-05 06:15:00,2026-08-05 06:58:00,0:43:00,Non-Productive
+User378,Facebook,https://www.facebook.com,2026-08-05 06:30:00,2026-08-05 07:14:00,0:44:00,Non-Productive
+User379,Netflix,https://www.netflix.com,2026-08-05 06:45:00,2026-08-05 07:30:00,0:45:00,Non-Productive
+User380,CodeChef,https://www.codechef.com,2026-08-05 07:00:00,2026-08-05 07:46:00,0:46:00,Productive
+User381,LeetCode,https://leetcode.com,2026-08-05 07:15:00,2026-08-05 08:02:00,0:47:00,Productive
+User382,GitHub,https://github.com,2026-08-05 07:30:00,2026-08-05 08:18:00,0:48:00,Productive
+User383,Visual Studio Code,https://code.visualstudio.com,2026-08-05 07:45:00,2026-08-05 08:34:00,0:49:00,Productive
+User384,Coursera,https://www.coursera.org,2026-08-05 08:00:00,2026-08-05 08:50:00,0:50:00,Productive
+User385,ChatGPT,https://chatgpt.com,2026-08-05 08:15:00,2026-08-05 09:06:00,0:51:00,Productive
+User386,YouTube,https://www.youtube.com,2026-08-05 08:30:00,2026-08-05 09:22:00,0:52:00,Non-Productive
+User387,Instagram,https://www.instagram.com,2026-08-05 08:45:00,2026-08-05 09:38:00,0:53:00,Non-Productive
+User388,Facebook,https://www.facebook.com,2026-08-05 09:00:00,2026-08-05 09:54:00,0:54:00,Non-Productive
+User389,Netflix,https://www.netflix.com,2026-08-05 09:15:00,2026-08-05 10:10:00,0:55:00,Non-Productive
+User390,CodeChef,https://www.codechef.com,2026-08-05 09:30:00,2026-08-05 10:26:00,0:56:00,Productive
+User391,LeetCode,https://leetcode.com,2026-08-05 09:45:00,2026-08-05 10:42:00,0:57:00,Productive
+User392,GitHub,https://github.com,2026-08-05 10:00:00,2026-08-05 10:58:00,0:58:00,Productive
+User393,Visual Studio Code,https://code.visualstudio.com,2026-08-05 10:15:00,2026-08-05 11:14:00,0:59:00,Productive
+User394,Coursera,https://www.coursera.org,2026-08-05 10:30:00,2026-08-05 11:30:00,1:00:00,Productive
+User395,ChatGPT,https://chatgpt.com,2026-08-05 10:45:00,2026-08-05 11:46:00,1:01:00,Productive
+User396,YouTube,https://www.youtube.com,2026-08-05 11:00:00,2026-08-05 12:02:00,1:02:00,Non-Productive
+User397,Instagram,https://www.instagram.com,2026-08-05 11:15:00,2026-08-05 12:18:00,1:03:00,Non-Productive
+User398,Facebook,https://www.facebook.com,2026-08-05 11:30:00,2026-08-05 12:34:00,1:04:00,Non-Productive
+User399,Netflix,https://www.netflix.com,2026-08-05 11:45:00,2026-08-05 12:50:00,1:05:00,Non-Productive
+User400,CodeChef,https://www.codechef.com,2026-08-05 12:00:00,2026-08-05 13:06:00,1:06:00,Productive
+User401,LeetCode,https://leetcode.com,2026-08-05 12:15:00,2026-08-05 13:22:00,1:07:00,Productive
+User402,GitHub,https://github.com,2026-08-05 12:30:00,2026-08-05 13:38:00,1:08:00,Productive
+User403,Visual Studio Code,https://code.visualstudio.com,2026-08-05 12:45:00,2026-08-05 13:54:00,1:09:00,Productive
+User404,Coursera,https://www.coursera.org,2026-08-05 13:00:00,2026-08-05 14:10:00,1:10:00,Productive
+User405,ChatGPT,https://chatgpt.com,2026-08-05 13:15:00,2026-08-05 14:26:00,1:11:00,Productive
+User406,YouTube,https://www.youtube.com,2026-08-05 13:30:00,2026-08-05 14:42:00,1:12:00,Non-Productive
+User407,Instagram,https://www.instagram.com,2026-08-05 13:45:00,2026-08-05 14:58:00,1:13:00,Non-Productive
+User408,Facebook,https://www.facebook.com,2026-08-05 14:00:00,2026-08-05 15:14:00,1:14:00,Non-Productive
+User409,Netflix,https://www.netflix.com,2026-08-05 14:15:00,2026-08-05 15:30:00,1:15:00,Non-Productive
+User410,CodeChef,https://www.codechef.com,2026-08-05 14:30:00,2026-08-05 15:46:00,1:16:00,Productive
+User411,LeetCode,https://leetcode.com,2026-08-05 14:45:00,2026-08-05 16:02:00,1:17:00,Productive
+User412,GitHub,https://github.com,2026-08-05 15:00:00,2026-08-05 16:18:00,1:18:00,Productive
+User413,Visual Studio Code,https://code.visualstudio.com,2026-08-05 15:15:00,2026-08-05 16:34:00,1:19:00,Productive
+User414,Coursera,https://www.coursera.org,2026-08-05 15:30:00,2026-08-05 16:50:00,1:20:00,Productive
+User415,ChatGPT,https://chatgpt.com,2026-08-05 15:45:00,2026-08-05 17:06:00,1:21:00,Productive
+User416,YouTube,https://www.youtube.com,2026-08-05 16:00:00,2026-08-05 17:22:00,1:22:00,Non-Productive
+User417,Instagram,https://www.instagram.com,2026-08-05 16:15:00,2026-08-05 17:38:00,1:23:00,Non-Productive
+User418,Facebook,https://www.facebook.com,2026-08-05 16:30:00,2026-08-05 17:54:00,1:24:00,Non-Productive
+User419,Netflix,https://www.netflix.com,2026-08-05 16:45:00,2026-08-05 18:10:00,1:25:00,Non-Productive
+User420,CodeChef,https://www.codechef.com,2026-08-05 17:00:00,2026-08-05 18:26:00,1:26:00,Productive
+User421,LeetCode,https://leetcode.com,2026-08-05 17:15:00,2026-08-05 18:42:00,1:27:00,Productive
+User422,GitHub,https://github.com,2026-08-05 17:30:00,2026-08-05 18:58:00,1:28:00,Productive
+User423,Visual Studio Code,https://code.visualstudio.com,2026-08-05 17:45:00,2026-08-05 19:14:00,1:29:00,Productive
+User424,Coursera,https://www.coursera.org,2026-08-05 18:00:00,2026-08-05 19:30:00,1:30:00,Productive
+User425,ChatGPT,https://chatgpt.com,2026-08-05 18:15:00,2026-08-05 19:46:00,1:31:00,Productive
+User426,YouTube,https://www.youtube.com,2026-08-05 18:30:00,2026-08-05 20:02:00,1:32:00,Non-Productive
+User427,Instagram,https://www.instagram.com,2026-08-05 18:45:00,2026-08-05 20:18:00,1:33:00,Non-Productive
+User428,Facebook,https://www.facebook.com,2026-08-05 19:00:00,2026-08-05 20:34:00,1:34:00,Non-Productive
+User429,Netflix,https://www.netflix.com,2026-08-05 19:15:00,2026-08-05 20:50:00,1:35:00,Non-Productive
+User430,CodeChef,https://www.codechef.com,2026-08-05 19:30:00,2026-08-05 21:06:00,1:36:00,Productive
+User431,LeetCode,https://leetcode.com,2026-08-05 19:45:00,2026-08-05 21:22:00,1:37:00,Productive
+User432,GitHub,https://github.com,2026-08-05 20:00:00,2026-08-05 21:38:00,1:38:00,Productive
+User433,Visual Studio Code,https://code.visualstudio.com,2026-08-05 20:15:00,2026-08-05 21:54:00,1:39:00,Productive
+User434,Coursera,https://www.coursera.org,2026-08-05 20:30:00,2026-08-05 22:10:00,1:40:00,Productive
+User435,ChatGPT,https://chatgpt.com,2026-08-05 20:45:00,2026-08-05 22:26:00,1:41:00,Productive
+User436,YouTube,https://www.youtube.com,2026-08-05 21:00:00,2026-08-05 22:42:00,1:42:00,Non-Productive
+User437,Instagram,https://www.instagram.com,2026-08-05 21:15:00,2026-08-05 22:58:00,1:43:00,Non-Productive
+User438,Facebook,https://www.facebook.com,2026-08-05 21:30:00,2026-08-05 23:14:00,1:44:00,Non-Productive
+User439,Netflix,https://www.netflix.com,2026-08-05 21:45:00,2026-08-05 23:30:00,1:45:00,Non-Productive
+User440,CodeChef,https://www.codechef.com,2026-08-05 22:00:00,2026-08-05 23:46:00,1:46:00,Productive
+User441,LeetCode,https://leetcode.com,2026-08-05 22:15:00,2026-08-06 00:02:00,1:47:00,Productive
+User442,GitHub,https://github.com,2026-08-05 22:30:00,2026-08-06 00:18:00,1:48:00,Productive
+User443,Visual Studio Code,https://code.visualstudio.com,2026-08-05 22:45:00,2026-08-06 00:34:00,1:49:00,Productive
+User444,Coursera,https://www.coursera.org,2026-08-05 23:00:00,2026-08-06 00:50:00,1:50:00,Productive
+User445,ChatGPT,https://chatgpt.com,2026-08-05 23:15:00,2026-08-06 01:06:00,1:51:00,Productive
+User446,YouTube,https://www.youtube.com,2026-08-05 23:30:00,2026-08-06 01:22:00,1:52:00,Non-Productive
+User447,Instagram,https://www.instagram.com,2026-08-05 23:45:00,2026-08-06 01:38:00,1:53:00,Non-Productive
+User448,Facebook,https://www.facebook.com,2026-08-06 00:00:00,2026-08-06 01:54:00,1:54:00,Non-Productive
+User449,Netflix,https://www.netflix.com,2026-08-06 00:15:00,2026-08-06 02:10:00,1:55:00,Non-Productive
+User450,CodeChef,https://www.codechef.com,2026-08-06 00:30:00,2026-08-06 02:26:00,1:56:00,Productive
+User451,LeetCode,https://leetcode.com,2026-08-06 00:45:00,2026-08-06 02:42:00,1:57:00,Productive
+User452,GitHub,https://github.com,2026-08-06 01:00:00,2026-08-06 02:58:00,1:58:00,Productive
+User453,Visual Studio Code,https://code.visualstudio.com,2026-08-06 01:15:00,2026-08-06 03:14:00,1:59:00,Productive
+User454,Coursera,https://www.coursera.org,2026-08-06 01:30:00,2026-08-06 03:30:00,2:00:00,Productive
+User455,ChatGPT,https://chatgpt.com,2026-08-06 01:45:00,2026-08-06 02:15:00,0:30:00,Productive
+User456,YouTube,https://www.youtube.com,2026-08-06 02:00:00,2026-08-06 02:31:00,0:31:00,Non-Productive
+User457,Instagram,https://www.instagram.com,2026-08-06 02:15:00,2026-08-06 02:47:00,0:32:00,Non-Productive
+User458,Facebook,https://www.facebook.com,2026-08-06 02:30:00,2026-08-06 03:03:00,0:33:00,Non-Productive
+User459,Netflix,https://www.netflix.com,2026-08-06 02:45:00,2026-08-06 03:19:00,0:34:00,Non-Productive
+User460,CodeChef,https://www.codechef.com,2026-08-06 03:00:00,2026-08-06 03:35:00,0:35:00,Productive
+User461,LeetCode,https://leetcode.com,2026-08-06 03:15:00,2026-08-06 03:51:00,0:36:00,Productive
+User462,GitHub,https://github.com,2026-08-06 03:30:00,2026-08-06 04:07:00,0:37:00,Productive
+User463,Visual Studio Code,https://code.visualstudio.com,2026-08-06 03:45:00,2026-08-06 04:23:00,0:38:00,Productive
+User464,Coursera,https://www.coursera.org,2026-08-06 04:00:00,2026-08-06 04:39:00,0:39:00,Productive
+User465,ChatGPT,https://chatgpt.com,2026-08-06 04:15:00,2026-08-06 04:55:00,0:40:00,Productive
+User466,YouTube,https://www.youtube.com,2026-08-06 04:30:00,2026-08-06 05:11:00,0:41:00,Non-Productive
+User467,Instagram,https://www.instagram.com,2026-08-06 04:45:00,2026-08-06 05:27:00,0:42:00,Non-Productive
+User468,Facebook,https://www.facebook.com,2026-08-06 05:00:00,2026-08-06 05:43:00,0:43:00,Non-Productive
+User469,Netflix,https://www.netflix.com,2026-08-06 05:15:00,2026-08-06 05:59:00,0:44:00,Non-Productive
+User470,CodeChef,https://www.codechef.com,2026-08-06 05:30:00,2026-08-06 06:15:00,0:45:00,Productive
+User471,LeetCode,https://leetcode.com,2026-08-06 05:45:00,2026-08-06 06:31:00,0:46:00,Productive
+User472,GitHub,https://github.com,2026-08-06 06:00:00,2026-08-06 06:47:00,0:47:00,Productive
+User473,Visual Studio Code,https://code.visualstudio.com,2026-08-06 06:15:00,2026-08-06 07:03:00,0:48:00,Productive
+User474,Coursera,https://www.coursera.org,2026-08-06 06:30:00,2026-08-06 07:19:00,0:49:00,Productive
+User475,ChatGPT,https://chatgpt.com,2026-08-06 06:45:00,2026-08-06 07:35:00,0:50:00,Productive
+User476,YouTube,https://www.youtube.com,2026-08-06 07:00:00,2026-08-06 07:51:00,0:51:00,Non-Productive
+User477,Instagram,https://www.instagram.com,2026-08-06 07:15:00,2026-08-06 08:07:00,0:52:00,Non-Productive
+User478,Facebook,https://www.facebook.com,2026-08-06 07:30:00,2026-08-06 08:23:00,0:53:00,Non-Productive
+User479,Netflix,https://www.netflix.com,2026-08-06 07:45:00,2026-08-06 08:39:00,0:54:00,Non-Productive
+User480,CodeChef,https://www.codechef.com,2026-08-06 08:00:00,2026-08-06 08:55:00,0:55:00,Productive
+User481,LeetCode,https://leetcode.com,2026-08-06 08:15:00,2026-08-06 09:11:00,0:56:00,Productive
+User482,GitHub,https://github.com,2026-08-06 08:30:00,2026-08-06 09:27:00,0:57:00,Productive
+User483,Visual Studio Code,https://code.visualstudio.com,2026-08-06 08:45:00,2026-08-06 09:43:00,0:58:00,Productive
+User484,Coursera,https://www.coursera.org,2026-08-06 09:00:00,2026-08-06 09:59:00,0:59:00,Productive
+User485,ChatGPT,https://chatgpt.com,2026-08-06 09:15:00,2026-08-06 10:15:00,1:00:00,Productive
+User486,YouTube,https://www.youtube.com,2026-08-06 09:30:00,2026-08-06 10:31:00,1:01:00,Non-Productive
+User487,Instagram,https://www.instagram.com,2026-08-06 09:45:00,2026-08-06 10:47:00,1:02:00,Non-Productive
+User488,Facebook,https://www.facebook.com,2026-08-06 10:00:00,2026-08-06 11:03:00,1:03:00,Non-Productive
+User489,Netflix,https://www.netflix.com,2026-08-06 10:15:00,2026-08-06 11:19:00,1:04:00,Non-Productive
+User490,CodeChef,https://www.codechef.com,2026-08-06 10:30:00,2026-08-06 11:35:00,1:05:00,Productive
+User491,LeetCode,https://leetcode.com,2026-08-06 10:45:00,2026-08-06 11:51:00,1:06:00,Productive
+User492,GitHub,https://github.com,2026-08-06 11:00:00,2026-08-06 12:07:00,1:07:00,Productive
+User493,Visual Studio Code,https://code.visualstudio.com,2026-08-06 11:15:00,2026-08-06 12:23:00,1:08:00,Productive
+User494,Coursera,https://www.coursera.org,2026-08-06 11:30:00,2026-08-06 12:39:00,1:09:00,Productive
+User495,ChatGPT,https://chatgpt.com,2026-08-06 11:45:00,2026-08-06 12:55:00,1:10:00,Productive
+User496,YouTube,https://www.youtube.com,2026-08-06 12:00:00,2026-08-06 13:11:00,1:11:00,Non-Productive
+User497,Instagram,https://www.instagram.com,2026-08-06 12:15:00,2026-08-06 13:27:00,1:12:00,Non-Productive
+User498,Facebook,https://www.facebook.com,2026-08-06 12:30:00,2026-08-06 13:43:00,1:13:00,Non-Productive
+User499,Netflix,https://www.netflix.com,2026-08-06 12:45:00,2026-08-06 13:59:00,1:14:00,Non-Productive
+User500,CodeChef,https://www.codechef.com,2026-08-06 13:00:00,2026-08-06 14:15:00,1:15:00,Productive
+User501,LeetCode,https://leetcode.com,2026-08-06 13:15:00,2026-08-06 14:31:00,1:16:00,Productive
+User502,GitHub,https://github.com,2026-08-06 13:30:00,2026-08-06 14:47:00,1:17:00,Productive
+User503,Visual Studio Code,https://code.visualstudio.com,2026-08-06 13:45:00,2026-08-06 15:03:00,1:18:00,Productive
+User504,Coursera,https://www.coursera.org,2026-08-06 14:00:00,2026-08-06 15:19:00,1:19:00,Productive
+User505,ChatGPT,https://chatgpt.com,2026-08-06 14:15:00,2026-08-06 15:35:00,1:20:00,Productive
+User506,YouTube,https://www.youtube.com,2026-08-06 14:30:00,2026-08-06 15:51:00,1:21:00,Non-Productive
+User507,Instagram,https://www.instagram.com,2026-08-06 14:45:00,2026-08-06 16:07:00,1:22:00,Non-Productive
+User508,Facebook,https://www.facebook.com,2026-08-06 15:00:00,2026-08-06 16:23:00,1:23:00,Non-Productive
+User509,Netflix,https://www.netflix.com,2026-08-06 15:15:00,2026-08-06 16:39:00,1:24:00,Non-Productive
+User510,CodeChef,https://www.codechef.com,2026-08-06 15:30:00,2026-08-06 16:55:00,1:25:00,Productive
+User511,LeetCode,https://leetcode.com,2026-08-06 15:45:00,2026-08-06 17:11:00,1:26:00,Productive
+User512,GitHub,https://github.com,2026-08-06 16:00:00,2026-08-06 17:27:00,1:27:00,Productive
+User513,Visual Studio Code,https://code.visualstudio.com,2026-08-06 16:15:00,2026-08-06 17:43:00,1:28:00,Productive
+User514,Coursera,https://www.coursera.org,2026-08-06 16:30:00,2026-08-06 17:59:00,1:29:00,Productive
+User515,ChatGPT,https://chatgpt.com,2026-08-06 16:45:00,2026-08-06 18:15:00,1:30:00,Productive
+User516,YouTube,https://www.youtube.com,2026-08-06 17:00:00,2026-08-06 18:31:00,1:31:00,Non-Productive
+User517,Instagram,https://www.instagram.com,2026-08-06 17:15:00,2026-08-06 18:47:00,1:32:00,Non-Productive
+User518,Facebook,https://www.facebook.com,2026-08-06 17:30:00,2026-08-06 19:03:00,1:33:00,Non-Productive
+User519,Netflix,https://www.netflix.com,2026-08-06 17:45:00,2026-08-06 19:19:00,1:34:00,Non-Productive
+User520,CodeChef,https://www.codechef.com,2026-08-06 18:00:00,2026-08-06 19:35:00,1:35:00,Productive
+User521,LeetCode,https://leetcode.com,2026-08-06 18:15:00,2026-08-06 19:51:00,1:36:00,Productive
+User522,GitHub,https://github.com,2026-08-06 18:30:00,2026-08-06 20:07:00,1:37:00,Productive
+User523,Visual Studio Code,https://code.visualstudio.com,2026-08-06 18:45:00,2026-08-06 20:23:00,1:38:00,Productive
+User524,Coursera,https://www.coursera.org,2026-08-06 19:00:00,2026-08-06 20:39:00,1:39:00,Productive
+User525,ChatGPT,https://chatgpt.com,2026-08-06 19:15:00,2026-08-06 20:55:00,1:40:00,Productive
+User526,YouTube,https://www.youtube.com,2026-08-06 19:30:00,2026-08-06 21:11:00,1:41:00,Non-Productive
+User527,Instagram,https://www.instagram.com,2026-08-06 19:45:00,2026-08-06 21:27:00,1:42:00,Non-Productive
+User528,Facebook,https://www.facebook.com,2026-08-06 20:00:00,2026-08-06 21:43:00,1:43:00,Non-Productive
+User529,Netflix,https://www.netflix.com,2026-08-06 20:15:00,2026-08-06 21:59:00,1:44:00,Non-Productive
+User530,CodeChef,https://www.codechef.com,2026-08-06 20:30:00,2026-08-06 22:15:00,1:45:00,Productive
+User531,LeetCode,https://leetcode.com,2026-08-06 20:45:00,2026-08-06 22:31:00,1:46:00,Productive
+User532,GitHub,https://github.com,2026-08-06 21:00:00,2026-08-06 22:47:00,1:47:00,Productive
+User533,Visual Studio Code,https://code.visualstudio.com,2026-08-06 21:15:00,2026-08-06 23:03:00,1:48:00,Productive
+User534,Coursera,https://www.coursera.org,2026-08-06 21:30:00,2026-08-06 23:19:00,1:49:00,Productive
+User535,ChatGPT,https://chatgpt.com,2026-08-06 21:45:00,2026-08-06 23:35:00,1:50:00,Productive
+User536,YouTube,https://www.youtube.com,2026-08-06 22:00:00,2026-08-06 23:51:00,1:51:00,Non-Productive
+User537,Instagram,https://www.instagram.com,2026-08-06 22:15:00,2026-08-07 00:07:00,1:52:00,Non-Productive
+User538,Facebook,https://www.facebook.com,2026-08-06 22:30:00,2026-08-07 00:23:00,1:53:00,Non-Productive
+User539,Netflix,https://www.netflix.com,2026-08-06 22:45:00,2026-08-07 00:39:00,1:54:00,Non-Productive
+User540,CodeChef,https://www.codechef.com,2026-08-06 23:00:00,2026-08-07 00:55:00,1:55:00,Productive
+User541,LeetCode,https://leetcode.com,2026-08-06 23:15:00,2026-08-07 01:11:00,1:56:00,Productive
+User542,GitHub,https://github.com,2026-08-06 23:30:00,2026-08-07 01:27:00,1:57:00,Productive
+User543,Visual Studio Code,https://code.visualstudio.com,2026-08-06 23:45:00,2026-08-07 01:43:00,1:58:00,Productive
+User544,Coursera,https://www.coursera.org,2026-08-07 00:00:00,2026-08-07 01:59:00,1:59:00,Productive
+User545,ChatGPT,https://chatgpt.com,2026-08-07 00:15:00,2026-08-07 02:15:00,2:00:00,Productive
+User546,YouTube,https://www.youtube.com,2026-08-07 00:30:00,2026-08-07 01:00:00,0:30:00,Non-Productive
+User547,Instagram,https://www.instagram.com,2026-08-07 00:45:00,2026-08-07 01:16:00,0:31:00,Non-Productive
+User548,Facebook,https://www.facebook.com,2026-08-07 01:00:00,2026-08-07 01:32:00,0:32:00,Non-Productive
+User549,Netflix,https://www.netflix.com,2026-08-07 01:15:00,2026-08-07 01:48:00,0:33:00,Non-Productive
+User550,CodeChef,https://www.codechef.com,2026-08-07 01:30:00,2026-08-07 02:04:00,0:34:00,Productive
+User551,LeetCode,https://leetcode.com,2026-08-07 01:45:00,2026-08-07 02:20:00,0:35:00,Productive
+User552,GitHub,https://github.com,2026-08-07 02:00:00,2026-08-07 02:36:00,0:36:00,Productive
+User553,Visual Studio Code,https://code.visualstudio.com,2026-08-07 02:15:00,2026-08-07 02:52:00,0:37:00,Productive
+User554,Coursera,https://www.coursera.org,2026-08-07 02:30:00,2026-08-07 03:08:00,0:38:00,Productive
+User555,ChatGPT,https://chatgpt.com,2026-08-07 02:45:00,2026-08-07 03:24:00,0:39:00,Productive
+User556,YouTube,https://www.youtube.com,2026-08-07 03:00:00,2026-08-07 03:40:00,0:40:00,Non-Productive
+User557,Instagram,https://www.instagram.com,2026-08-07 03:15:00,2026-08-07 03:56:00,0:41:00,Non-Productive
+User558,Facebook,https://www.facebook.com,2026-08-07 03:30:00,2026-08-07 04:12:00,0:42:00,Non-Productive
+User559,Netflix,https://www.netflix.com,2026-08-07 03:45:00,2026-08-07 04:28:00,0:43:00,Non-Productive
+User560,CodeChef,https://www.codechef.com,2026-08-07 04:00:00,2026-08-07 04:44:00,0:44:00,Productive
+User561,LeetCode,https://leetcode.com,2026-08-07 04:15:00,2026-08-07 05:00:00,0:45:00,Productive
+User562,GitHub,https://github.com,2026-08-07 04:30:00,2026-08-07 05:16:00,0:46:00,Productive
+User563,Visual Studio Code,https://code.visualstudio.com,2026-08-07 04:45:00,2026-08-07 05:32:00,0:47:00,Productive
+User564,Coursera,https://www.coursera.org,2026-08-07 05:00:00,2026-08-07 05:48:00,0:48:00,Productive
+User565,ChatGPT,https://chatgpt.com,2026-08-07 05:15:00,2026-08-07 06:04:00,0:49:00,Productive
+User566,YouTube,https://www.youtube.com,2026-08-07 05:30:00,2026-08-07 06:20:00,0:50:00,Non-Productive
+User567,Instagram,https://www.instagram.com,2026-08-07 05:45:00,2026-08-07 06:36:00,0:51:00,Non-Productive
+User568,Facebook,https://www.facebook.com,2026-08-07 06:00:00,2026-08-07 06:52:00,0:52:00,Non-Productive
+User569,Netflix,https://www.netflix.com,2026-08-07 06:15:00,2026-08-07 07:08:00,0:53:00,Non-Productive
+User570,CodeChef,https://www.codechef.com,2026-08-07 06:30:00,2026-08-07 07:24:00,0:54:00,Productive
+User571,LeetCode,https://leetcode.com,2026-08-07 06:45:00,2026-08-07 07:40:00,0:55:00,Productive
+User572,GitHub,https://github.com,2026-08-07 07:00:00,2026-08-07 07:56:00,0:56:00,Productive
+User573,Visual Studio Code,https://code.visualstudio.com,2026-08-07 07:15:00,2026-08-07 08:12:00,0:57:00,Productive
+User574,Coursera,https://www.coursera.org,2026-08-07 07:30:00,2026-08-07 08:28:00,0:58:00,Productive
+User575,ChatGPT,https://chatgpt.com,2026-08-07 07:45:00,2026-08-07 08:44:00,0:59:00,Productive
+User576,YouTube,https://www.youtube.com,2026-08-07 08:00:00,2026-08-07 09:00:00,1:00:00,Non-Productive
+User577,Instagram,https://www.instagram.com,2026-08-07 08:15:00,2026-08-07 09:16:00,1:01:00,Non-Productive
+User578,Facebook,https://www.facebook.com,2026-08-07 08:30:00,2026-08-07 09:32:00,1:02:00,Non-Productive
+User579,Netflix,https://www.netflix.com,2026-08-07 08:45:00,2026-08-07 09:48:00,1:03:00,Non-Productive
+User580,CodeChef,https://www.codechef.com,2026-08-07 09:00:00,2026-08-07 10:04:00,1:04:00,Productive
+User581,LeetCode,https://leetcode.com,2026-08-07 09:15:00,2026-08-07 10:20:00,1:05:00,Productive
+User582,GitHub,https://github.com,2026-08-07 09:30:00,2026-08-07 10:36:00,1:06:00,Productive
+User583,Visual Studio Code,https://code.visualstudio.com,2026-08-07 09:45:00,2026-08-07 10:52:00,1:07:00,Productive
+User584,Coursera,https://www.coursera.org,2026-08-07 10:00:00,2026-08-07 11:08:00,1:08:00,Productive
+User585,ChatGPT,https://chatgpt.com,2026-08-07 10:15:00,2026-08-07 11:24:00,1:09:00,Productive
+User586,YouTube,https://www.youtube.com,2026-08-07 10:30:00,2026-08-07 11:40:00,1:10:00,Non-Productive
+User587,Instagram,https://www.instagram.com,2026-08-07 10:45:00,2026-08-07 11:56:00,1:11:00,Non-Productive
+User588,Facebook,https://www.facebook.com,2026-08-07 11:00:00,2026-08-07 12:12:00,1:12:00,Non-Productive
+User589,Netflix,https://www.netflix.com,2026-08-07 11:15:00,2026-08-07 12:28:00,1:13:00,Non-Productive
+User590,CodeChef,https://www.codechef.com,2026-08-07 11:30:00,2026-08-07 12:44:00,1:14:00,Productive
+User591,LeetCode,https://leetcode.com,2026-08-07 11:45:00,2026-08-07 13:00:00,1:15:00,Productive
+User592,GitHub,https://github.com,2026-08-07 12:00:00,2026-08-07 13:16:00,1:16:00,Productive
+User593,Visual Studio Code,https://code.visualstudio.com,2026-08-07 12:15:00,2026-08-07 13:32:00,1:17:00,Productive
+User594,Coursera,https://www.coursera.org,2026-08-07 12:30:00,2026-08-07 13:48:00,1:18:00,Productive
+User595,ChatGPT,https://chatgpt.com,2026-08-07 12:45:00,2026-08-07 14:04:00,1:19:00,Productive
+User596,YouTube,https://www.youtube.com,2026-08-07 13:00:00,2026-08-07 14:20:00,1:20:00,Non-Productive
+User597,Instagram,https://www.instagram.com,2026-08-07 13:15:00,2026-08-07 14:36:00,1:21:00,Non-Productive
+User598,Facebook,https://www.facebook.com,2026-08-07 13:30:00,2026-08-07 14:52:00,1:22:00,Non-Productive
+User599,Netflix,https://www.netflix.com,2026-08-07 13:45:00,2026-08-07 15:08:00,1:23:00,Non-Productive
+User600,CodeChef,https://www.codechef.com,2026-08-07 14:00:00,2026-08-07 15:24:00,1:24:00,Productive
+User601,LeetCode,https://leetcode.com,2026-08-07 14:15:00,2026-08-07 15:40:00,1:25:00,Productive
+User602,GitHub,https://github.com,2026-08-07 14:30:00,2026-08-07 15:56:00,1:26:00,Productive
+User603,Visual Studio Code,https://code.visualstudio.com,2026-08-07 14:45:00,2026-08-07 16:12:00,1:27:00,Productive
+User604,Coursera,https://www.coursera.org,2026-08-07 15:00:00,2026-08-07 16:28:00,1:28:00,Productive
+User605,ChatGPT,https://chatgpt.com,2026-08-07 15:15:00,2026-08-07 16:44:00,1:29:00,Productive
+User606,YouTube,https://www.youtube.com,2026-08-07 15:30:00,2026-08-07 17:00:00,1:30:00,Non-Productive
+User607,Instagram,https://www.instagram.com,2026-08-07 15:45:00,2026-08-07 17:16:00,1:31:00,Non-Productive
+User608,Facebook,https://www.facebook.com,2026-08-07 16:00:00,2026-08-07 17:32:00,1:32:00,Non-Productive
+User609,Netflix,https://www.netflix.com,2026-08-07 16:15:00,2026-08-07 17:48:00,1:33:00,Non-Productive
+User610,CodeChef,https://www.codechef.com,2026-08-07 16:30:00,2026-08-07 18:04:00,1:34:00,Productive
+User611,LeetCode,https://leetcode.com,2026-08-07 16:45:00,2026-08-07 18:20:00,1:35:00,Productive
+User612,GitHub,https://github.com,2026-08-07 17:00:00,2026-08-07 18:36:00,1:36:00,Productive
+User613,Visual Studio Code,https://code.visualstudio.com,2026-08-07 17:15:00,2026-08-07 18:52:00,1:37:00,Productive
+User614,Coursera,https://www.coursera.org,2026-08-07 17:30:00,2026-08-07 19:08:00,1:38:00,Productive
+User615,ChatGPT,https://chatgpt.com,2026-08-07 17:45:00,2026-08-07 19:24:00,1:39:00,Productive
+User616,YouTube,https://www.youtube.com,2026-08-07 18:00:00,2026-08-07 19:40:00,1:40:00,Non-Productive
+User617,Instagram,https://www.instagram.com,2026-08-07 18:15:00,2026-08-07 19:56:00,1:41:00,Non-Productive
+User618,Facebook,https://www.facebook.com,2026-08-07 18:30:00,2026-08-07 20:12:00,1:42:00,Non-Productive
+User619,Netflix,https://www.netflix.com,2026-08-07 18:45:00,2026-08-07 20:28:00,1:43:00,Non-Productive
+User620,CodeChef,https://www.codechef.com,2026-08-07 19:00:00,2026-08-07 20:44:00,1:44:00,Productive
+User621,LeetCode,https://leetcode.com,2026-08-07 19:15:00,2026-08-07 21:00:00,1:45:00,Productive
+User622,GitHub,https://github.com,2026-08-07 19:30:00,2026-08-07 21:16:00,1:46:00,Productive
+User623,Visual Studio Code,https://code.visualstudio.com,2026-08-07 19:45:00,2026-08-07 21:32:00,1:47:00,Productive
+User624,Coursera,https://www.coursera.org,2026-08-07 20:00:00,2026-08-07 21:48:00,1:48:00,Productive
+User625,ChatGPT,https://chatgpt.com,2026-08-07 20:15:00,2026-08-07 22:04:00,1:49:00,Productive
+User626,YouTube,https://www.youtube.com,2026-08-07 20:30:00,2026-08-07 22:20:00,1:50:00,Non-Productive
+User627,Instagram,https://www.instagram.com,2026-08-07 20:45:00,2026-08-07 22:36:00,1:51:00,Non-Productive
+User628,Facebook,https://www.facebook.com,2026-08-07 21:00:00,2026-08-07 22:52:00,1:52:00,Non-Productive
+User629,Netflix,https://www.netflix.com,2026-08-07 21:15:00,2026-08-07 23:08:00,1:53:00,Non-Productive
+User630,CodeChef,https://www.codechef.com,2026-08-07 21:30:00,2026-08-07 23:24:00,1:54:00,Productive
+User631,LeetCode,https://leetcode.com,2026-08-07 21:45:00,2026-08-07 23:40:00,1:55:00,Productive
+User632,GitHub,https://github.com,2026-08-07 22:00:00,2026-08-07 23:56:00,1:56:00,Productive
+User633,Visual Studio Code,https://code.visualstudio.com,2026-08-07 22:15:00,2026-08-08 00:12:00,1:57:00,Productive
+User634,Coursera,https://www.coursera.org,2026-08-07 22:30:00,2026-08-08 00:28:00,1:58:00,Productive
+User635,ChatGPT,https://chatgpt.com,2026-08-07 22:45:00,2026-08-08 00:44:00,1:59:00,Productive
+User636,YouTube,https://www.youtube.com,2026-08-07 23:00:00,2026-08-08 01:00:00,2:00:00,Non-Productive
+User637,Instagram,https://www.instagram.com,2026-08-07 23:15:00,2026-08-07 23:45:00,0:30:00,Non-Productive
+User638,Facebook,https://www.facebook.com,2026-08-07 23:30:00,2026-08-08 00:01:00,0:31:00,Non-Productive
+User639,Netflix,https://www.netflix.com,2026-08-07 23:45:00,2026-08-08 00:17:00,0:32:00,Non-Productive
+User640,CodeChef,https://www.codechef.com,2026-08-08 00:00:00,2026-08-08 00:33:00,0:33:00,Productive
+User641,LeetCode,https://leetcode.com,2026-08-08 00:15:00,2026-08-08 00:49:00,0:34:00,Productive
+User642,GitHub,https://github.com,2026-08-08 00:30:00,2026-08-08 01:05:00,0:35:00,Productive
+User643,Visual Studio Code,https://code.visualstudio.com,2026-08-08 00:45:00,2026-08-08 01:21:00,0:36:00,Productive
+User644,Coursera,https://www.coursera.org,2026-08-08 01:00:00,2026-08-08 01:37:00,0:37:00,Productive
+User645,ChatGPT,https://chatgpt.com,2026-08-08 01:15:00,2026-08-08 01:53:00,0:38:00,Productive
+User646,YouTube,https://www.youtube.com,2026-08-08 01:30:00,2026-08-08 02:09:00,0:39:00,Non-Productive
+User647,Instagram,https://www.instagram.com,2026-08-08 01:45:00,2026-08-08 02:25:00,0:40:00,Non-Productive
+User648,Facebook,https://www.facebook.com,2026-08-08 02:00:00,2026-08-08 02:41:00,0:41:00,Non-Productive
+User649,Netflix,https://www.netflix.com,2026-08-08 02:15:00,2026-08-08 02:57:00,0:42:00,Non-Productive
+User650,CodeChef,https://www.codechef.com,2026-08-08 02:30:00,2026-08-08 03:13:00,0:43:00,Productive
+User651,LeetCode,https://leetcode.com,2026-08-08 02:45:00,2026-08-08 03:29:00,0:44:00,Productive
+User652,GitHub,https://github.com,2026-08-08 03:00:00,2026-08-08 03:45:00,0:45:00,Productive
+User653,Visual Studio Code,https://code.visualstudio.com,2026-08-08 03:15:00,2026-08-08 04:01:00,0:46:00,Productive
+User654,Coursera,https://www.coursera.org,2026-08-08 03:30:00,2026-08-08 04:17:00,0:47:00,Productive
+User655,ChatGPT,https://chatgpt.com,2026-08-08 03:45:00,2026-08-08 04:33:00,0:48:00,Productive
+User656,YouTube,https://www.youtube.com,2026-08-08 04:00:00,2026-08-08 04:49:00,0:49:00,Non-Productive
+User657,Instagram,https://www.instagram.com,2026-08-08 04:15:00,2026-08-08 05:05:00,0:50:00,Non-Productive
+User658,Facebook,https://www.facebook.com,2026-08-08 04:30:00,2026-08-08 05:21:00,0:51:00,Non-Productive
+User659,Netflix,https://www.netflix.com,2026-08-08 04:45:00,2026-08-08 05:37:00,0:52:00,Non-Productive
+User660,CodeChef,https://www.codechef.com,2026-08-08 05:00:00,2026-08-08 05:53:00,0:53:00,Productive
+User661,LeetCode,https://leetcode.com,2026-08-08 05:15:00,2026-08-08 06:09:00,0:54:00,Productive
+User662,GitHub,https://github.com,2026-08-08 05:30:00,2026-08-08 06:25:00,0:55:00,Productive
+User663,Visual Studio Code,https://code.visualstudio.com,2026-08-08 05:45:00,2026-08-08 06:41:00,0:56:00,Productive
+User664,Coursera,https://www.coursera.org,2026-08-08 06:00:00,2026-08-08 06:57:00,0:57:00,Productive
+User665,ChatGPT,https://chatgpt.com,2026-08-08 06:15:00,2026-08-08 07:13:00,0:58:00,Productive
+User666,YouTube,https://www.youtube.com,2026-08-08 06:30:00,2026-08-08 07:29:00,0:59:00,Non-Productive
+User667,Instagram,https://www.instagram.com,2026-08-08 06:45:00,2026-08-08 07:45:00,1:00:00,Non-Productive
+User668,Facebook,https://www.facebook.com,2026-08-08 07:00:00,2026-08-08 08:01:00,1:01:00,Non-Productive
+User669,Netflix,https://www.netflix.com,2026-08-08 07:15:00,2026-08-08 08:17:00,1:02:00,Non-Productive
+User670,CodeChef,https://www.codechef.com,2026-08-08 07:30:00,2026-08-08 08:33:00,1:03:00,Productive
+User671,LeetCode,https://leetcode.com,2026-08-08 07:45:00,2026-08-08 08:49:00,1:04:00,Productive
+User672,GitHub,https://github.com,2026-08-08 08:00:00,2026-08-08 09:05:00,1:05:00,Productive
+User673,Visual Studio Code,https://code.visualstudio.com,2026-08-08 08:15:00,2026-08-08 09:21:00,1:06:00,Productive
+User674,Coursera,https://www.coursera.org,2026-08-08 08:30:00,2026-08-08 09:37:00,1:07:00,Productive
+User675,ChatGPT,https://chatgpt.com,2026-08-08 08:45:00,2026-08-08 09:53:00,1:08:00,Productive
+User676,YouTube,https://www.youtube.com,2026-08-08 09:00:00,2026-08-08 10:09:00,1:09:00,Non-Productive
+User677,Instagram,https://www.instagram.com,2026-08-08 09:15:00,2026-08-08 10:25:00,1:10:00,Non-Productive
+User678,Facebook,https://www.facebook.com,2026-08-08 09:30:00,2026-08-08 10:41:00,1:11:00,Non-Productive
+User679,Netflix,https://www.netflix.com,2026-08-08 09:45:00,2026-08-08 10:57:00,1:12:00,Non-Productive
+User680,CodeChef,https://www.codechef.com,2026-08-08 10:00:00,2026-08-08 11:13:00,1:13:00,Productive
+User681,LeetCode,https://leetcode.com,2026-08-08 10:15:00,2026-08-08 11:29:00,1:14:00,Productive
+User682,GitHub,https://github.com,2026-08-08 10:30:00,2026-08-08 11:45:00,1:15:00,Productive
+User683,Visual Studio Code,https://code.visualstudio.com,2026-08-08 10:45:00,2026-08-08 12:01:00,1:16:00,Productive
+User684,Coursera,https://www.coursera.org,2026-08-08 11:00:00,2026-08-08 12:17:00,1:17:00,Productive
+User685,ChatGPT,https://chatgpt.com,2026-08-08 11:15:00,2026-08-08 12:33:00,1:18:00,Productive
+User686,YouTube,https://www.youtube.com,2026-08-08 11:30:00,2026-08-08 12:49:00,1:19:00,Non-Productive
+User687,Instagram,https://www.instagram.com,2026-08-08 11:45:00,2026-08-08 13:05:00,1:20:00,Non-Productive
+User688,Facebook,https://www.facebook.com,2026-08-08 12:00:00,2026-08-08 13:21:00,1:21:00,Non-Productive
+User689,Netflix,https://www.netflix.com,2026-08-08 12:15:00,2026-08-08 13:37:00,1:22:00,Non-Productive
+User690,CodeChef,https://www.codechef.com,2026-08-08 12:30:00,2026-08-08 13:53:00,1:23:00,Productive
+User691,LeetCode,https://leetcode.com,2026-08-08 12:45:00,2026-08-08 14:09:00,1:24:00,Productive
+User692,GitHub,https://github.com,2026-08-08 13:00:00,2026-08-08 14:25:00,1:25:00,Productive
+User693,Visual Studio Code,https://code.visualstudio.com,2026-08-08 13:15:00,2026-08-08 14:41:00,1:26:00,Productive
+User694,Coursera,https://www.coursera.org,2026-08-08 13:30:00,2026-08-08 14:57:00,1:27:00,Productive
+User695,ChatGPT,https://chatgpt.com,2026-08-08 13:45:00,2026-08-08 15:13:00,1:28:00,Productive
+User696,YouTube,https://www.youtube.com,2026-08-08 14:00:00,2026-08-08 15:29:00,1:29:00,Non-Productive
+User697,Instagram,https://www.instagram.com,2026-08-08 14:15:00,2026-08-08 15:45:00,1:30:00,Non-Productive
+User698,Facebook,https://www.facebook.com,2026-08-08 14:30:00,2026-08-08 16:01:00,1:31:00,Non-Productive
+User699,Netflix,https://www.netflix.com,2026-08-08 14:45:00,2026-08-08 16:17:00,1:32:00,Non-Productive
+User700,CodeChef,https://www.codechef.com,2026-08-08 15:00:00,2026-08-08 16:33:00,1:33:00,Productive
+User701,LeetCode,https://leetcode.com,2026-08-08 15:15:00,2026-08-08 16:49:00,1:34:00,Productive
+User702,GitHub,https://github.com,2026-08-08 15:30:00,2026-08-08 17:05:00,1:35:00,Productive
+User703,Visual Studio Code,https://code.visualstudio.com,2026-08-08 15:45:00,2026-08-08 17:21:00,1:36:00,Productive
+User704,Coursera,https://www.coursera.org,2026-08-08 16:00:00,2026-08-08 17:37:00,1:37:00,Productive
+User705,ChatGPT,https://chatgpt.com,2026-08-08 16:15:00,2026-08-08 17:53:00,1:38:00,Productive
+User706,YouTube,https://www.youtube.com,2026-08-08 16:30:00,2026-08-08 18:09:00,1:39:00,Non-Productive
+User707,Instagram,https://www.instagram.com,2026-08-08 16:45:00,2026-08-08 18:25:00,1:40:00,Non-Productive
+User708,Facebook,https://www.facebook.com,2026-08-08 17:00:00,2026-08-08 18:41:00,1:41:00,Non-Productive
+User709,Netflix,https://www.netflix.com,2026-08-08 17:15:00,2026-08-08 18:57:00,1:42:00,Non-Productive
+User710,CodeChef,https://www.codechef.com,2026-08-08 17:30:00,2026-08-08 19:13:00,1:43:00,Productive
+User711,LeetCode,https://leetcode.com,2026-08-08 17:45:00,2026-08-08 19:29:00,1:44:00,Productive
+User712,GitHub,https://github.com,2026-08-08 18:00:00,2026-08-08 19:45:00,1:45:00,Productive
+User713,Visual Studio Code,https://code.visualstudio.com,2026-08-08 18:15:00,2026-08-08 20:01:00,1:46:00,Productive
+User714,Coursera,https://www.coursera.org,2026-08-08 18:30:00,2026-08-08 20:17:00,1:47:00,Productive
+User715,ChatGPT,https://chatgpt.com,2026-08-08 18:45:00,2026-08-08 20:33:00,1:48:00,Productive
+User716,YouTube,https://www.youtube.com,2026-08-08 19:00:00,2026-08-08 20:49:00,1:49:00,Non-Productive
+User717,Instagram,https://www.instagram.com,2026-08-08 19:15:00,2026-08-08 21:05:00,1:50:00,Non-Productive
+User718,Facebook,https://www.facebook.com,2026-08-08 19:30:00,2026-08-08 21:21:00,1:51:00,Non-Productive
+User719,Netflix,https://www.netflix.com,2026-08-08 19:45:00,2026-08-08 21:37:00,1:52:00,Non-Productive
+User720,CodeChef,https://www.codechef.com,2026-08-08 20:00:00,2026-08-08 21:53:00,1:53:00,Productive
+User721,LeetCode,https://leetcode.com,2026-08-08 20:15:00,2026-08-08 22:09:00,1:54:00,Productive
+User722,GitHub,https://github.com,2026-08-08 20:30:00,2026-08-08 22:25:00,1:55:00,Productive
+User723,Visual Studio Code,https://code.visualstudio.com,2026-08-08 20:45:00,2026-08-08 22:41:00,1:56:00,Productive
+User724,Coursera,https://www.coursera.org,2026-08-08 21:00:00,2026-08-08 22:57:00,1:57:00,Productive
+User725,ChatGPT,https://chatgpt.com,2026-08-08 21:15:00,2026-08-08 23:13:00,1:58:00,Productive
+User726,YouTube,https://www.youtube.com,2026-08-08 21:30:00,2026-08-08 23:29:00,1:59:00,Non-Productive
+User727,Instagram,https://www.instagram.com,2026-08-08 21:45:00,2026-08-08 23:45:00,2:00:00,Non-Productive
+User728,Facebook,https://www.facebook.com,2026-08-08 22:00:00,2026-08-08 22:30:00,0:30:00,Non-Productive
+User729,Netflix,https://www.netflix.com,2026-08-08 22:15:00,2026-08-08 22:46:00,0:31:00,Non-Productive
+User730,CodeChef,https://www.codechef.com,2026-08-08 22:30:00,2026-08-08 23:02:00,0:32:00,Productive
+User731,LeetCode,https://leetcode.com,2026-08-08 22:45:00,2026-08-08 23:18:00,0:33:00,Productive
+User732,GitHub,https://github.com,2026-08-08 23:00:00,2026-08-08 23:34:00,0:34:00,Productive
+User733,Visual Studio Code,https://code.visualstudio.com,2026-08-08 23:15:00,2026-08-08 23:50:00,0:35:00,Productive
+User734,Coursera,https://www.coursera.org,2026-08-08 23:30:00,2026-08-09 00:06:00,0:36:00,Productive
+User735,ChatGPT,https://chatgpt.com,2026-08-08 23:45:00,2026-08-09 00:22:00,0:37:00,Productive
+User736,YouTube,https://www.youtube.com,2026-08-09 00:00:00,2026-08-09 00:38:00,0:38:00,Non-Productive
+User737,Instagram,https://www.instagram.com,2026-08-09 00:15:00,2026-08-09 00:54:00,0:39:00,Non-Productive
+User738,Facebook,https://www.facebook.com,2026-08-09 00:30:00,2026-08-09 01:10:00,0:40:00,Non-Productive
+User739,Netflix,https://www.netflix.com,2026-08-09 00:45:00,2026-08-09 01:26:00,0:41:00,Non-Productive
+User740,CodeChef,https://www.codechef.com,2026-08-09 01:00:00,2026-08-09 01:42:00,0:42:00,Productive
+User741,LeetCode,https://leetcode.com,2026-08-09 01:15:00,2026-08-09 01:58:00,0:43:00,Productive
+User742,GitHub,https://github.com,2026-08-09 01:30:00,2026-08-09 02:14:00,0:44:00,Productive
+User743,Visual Studio Code,https://code.visualstudio.com,2026-08-09 01:45:00,2026-08-09 02:30:00,0:45:00,Productive
+User744,Coursera,https://www.coursera.org,2026-08-09 02:00:00,2026-08-09 02:46:00,0:46:00,Productive
+User745,ChatGPT,https://chatgpt.com,2026-08-09 02:15:00,2026-08-09 03:02:00,0:47:00,Productive
+User746,YouTube,https://www.youtube.com,2026-08-09 02:30:00,2026-08-09 03:18:00,0:48:00,Non-Productive
+User747,Instagram,https://www.instagram.com,2026-08-09 02:45:00,2026-08-09 03:34:00,0:49:00,Non-Productive
+User748,Facebook,https://www.facebook.com,2026-08-09 03:00:00,2026-08-09 03:50:00,0:50:00,Non-Productive
+User749,Netflix,https://www.netflix.com,2026-08-09 03:15:00,2026-08-09 04:06:00,0:51:00,Non-Productive
+User750,CodeChef,https://www.codechef.com,2026-08-09 03:30:00,2026-08-09 04:22:00,0:52:00,Productive
+User751,LeetCode,https://leetcode.com,2026-08-09 03:45:00,2026-08-09 04:38:00,0:53:00,Productive
+User752,GitHub,https://github.com,2026-08-09 04:00:00,2026-08-09 04:54:00,0:54:00,Productive
+User753,Visual Studio Code,https://code.visualstudio.com,2026-08-09 04:15:00,2026-08-09 05:10:00,0:55:00,Productive
+User754,Coursera,https://www.coursera.org,2026-08-09 04:30:00,2026-08-09 05:26:00,0:56:00,Productive
+User755,ChatGPT,https://chatgpt.com,2026-08-09 04:45:00,2026-08-09 05:42:00,0:57:00,Productive
+User756,YouTube,https://www.youtube.com,2026-08-09 05:00:00,2026-08-09 05:58:00,0:58:00,Non-Productive
+User757,Instagram,https://www.instagram.com,2026-08-09 05:15:00,2026-08-09 06:14:00,0:59:00,Non-Productive
+User758,Facebook,https://www.facebook.com,2026-08-09 05:30:00,2026-08-09 06:30:00,1:00:00,Non-Productive
+User759,Netflix,https://www.netflix.com,2026-08-09 05:45:00,2026-08-09 06:46:00,1:01:00,Non-Productive
+User760,CodeChef,https://www.codechef.com,2026-08-09 06:00:00,2026-08-09 07:02:00,1:02:00,Productive
+User761,LeetCode,https://leetcode.com,2026-08-09 06:15:00,2026-08-09 07:18:00,1:03:00,Productive
+User762,GitHub,https://github.com,2026-08-09 06:30:00,2026-08-09 07:34:00,1:04:00,Productive
+User763,Visual Studio Code,https://code.visualstudio.com,2026-08-09 06:45:00,2026-08-09 07:50:00,1:05:00,Productive
+User764,Coursera,https://www.coursera.org,2026-08-09 07:00:00,2026-08-09 08:06:00,1:06:00,Productive
+User765,ChatGPT,https://chatgpt.com,2026-08-09 07:15:00,2026-08-09 08:22:00,1:07:00,Productive
+User766,YouTube,https://www.youtube.com,2026-08-09 07:30:00,2026-08-09 08:38:00,1:08:00,Non-Productive
+User767,Instagram,https://www.instagram.com,2026-08-09 07:45:00,2026-08-09 08:54:00,1:09:00,Non-Productive
+User768,Facebook,https://www.facebook.com,2026-08-09 08:00:00,2026-08-09 09:10:00,1:10:00,Non-Productive
+User769,Netflix,https://www.netflix.com,2026-08-09 08:15:00,2026-08-09 09:26:00,1:11:00,Non-Productive
+User770,CodeChef,https://www.codechef.com,2026-08-09 08:30:00,2026-08-09 09:42:00,1:12:00,Productive
+User771,LeetCode,https://leetcode.com,2026-08-09 08:45:00,2026-08-09 09:58:00,1:13:00,Productive
+User772,GitHub,https://github.com,2026-08-09 09:00:00,2026-08-09 10:14:00,1:14:00,Productive
+User773,Visual Studio Code,https://code.visualstudio.com,2026-08-09 09:15:00,2026-08-09 10:30:00,1:15:00,Productive
+User774,Coursera,https://www.coursera.org,2026-08-09 09:30:00,2026-08-09 10:46:00,1:16:00,Productive
+User775,ChatGPT,https://chatgpt.com,2026-08-09 09:45:00,2026-08-09 11:02:00,1:17:00,Productive
+User776,YouTube,https://www.youtube.com,2026-08-09 10:00:00,2026-08-09 11:18:00,1:18:00,Non-Productive
+User777,Instagram,https://www.instagram.com,2026-08-09 10:15:00,2026-08-09 11:34:00,1:19:00,Non-Productive
+User778,Facebook,https://www.facebook.com,2026-08-09 10:30:00,2026-08-09 11:50:00,1:20:00,Non-Productive
+User779,Netflix,https://www.netflix.com,2026-08-09 10:45:00,2026-08-09 12:06:00,1:21:00,Non-Productive
+User780,CodeChef,https://www.codechef.com,2026-08-09 11:00:00,2026-08-09 12:22:00,1:22:00,Productive
+User781,LeetCode,https://leetcode.com,2026-08-09 11:15:00,2026-08-09 12:38:00,1:23:00,Productive
+User782,GitHub,https://github.com,2026-08-09 11:30:00,2026-08-09 12:54:00,1:24:00,Productive
+User783,Visual Studio Code,https://code.visualstudio.com,2026-08-09 11:45:00,2026-08-09 13:10:00,1:25:00,Productive
+User784,Coursera,https://www.coursera.org,2026-08-09 12:00:00,2026-08-09 13:26:00,1:26:00,Productive
+User785,ChatGPT,https://chatgpt.com,2026-08-09 12:15:00,2026-08-09 13:42:00,1:27:00,Productive
+User786,YouTube,https://www.youtube.com,2026-08-09 12:30:00,2026-08-09 13:58:00,1:28:00,Non-Productive
+User787,Instagram,https://www.instagram.com,2026-08-09 12:45:00,2026-08-09 14:14:00,1:29:00,Non-Productive
+User788,Facebook,https://www.facebook.com,2026-08-09 13:00:00,2026-08-09 14:30:00,1:30:00,Non-Productive
+User789,Netflix,https://www.netflix.com,2026-08-09 13:15:00,2026-08-09 14:46:00,1:31:00,Non-Productive
+User790,CodeChef,https://www.codechef.com,2026-08-09 13:30:00,2026-08-09 15:02:00,1:32:00,Productive
+User791,LeetCode,https://leetcode.com,2026-08-09 13:45:00,2026-08-09 15:18:00,1:33:00,Productive
+User792,GitHub,https://github.com,2026-08-09 14:00:00,2026-08-09 15:34:00,1:34:00,Productive
+User793,Visual Studio Code,https://code.visualstudio.com,2026-08-09 14:15:00,2026-08-09 15:50:00,1:35:00,Productive
+User794,Coursera,https://www.coursera.org,2026-08-09 14:30:00,2026-08-09 16:06:00,1:36:00,Productive
+User795,ChatGPT,https://chatgpt.com,2026-08-09 14:45:00,2026-08-09 16:22:00,1:37:00,Productive
+User796,YouTube,https://www.youtube.com,2026-08-09 15:00:00,2026-08-09 16:38:00,1:38:00,Non-Productive
+User797,Instagram,https://www.instagram.com,2026-08-09 15:15:00,2026-08-09 16:54:00,1:39:00,Non-Productive
+User798,Facebook,https://www.facebook.com,2026-08-09 15:30:00,2026-08-09 17:10:00,1:40:00,Non-Productive
+User799,Netflix,https://www.netflix.com,2026-08-09 15:45:00,2026-08-09 17:26:00,1:41:00,Non-Productive
+User800,CodeChef,https://www.codechef.com,2026-08-09 16:00:00,2026-08-09 17:42:00,1:42:00,Productive
+User801,LeetCode,https://leetcode.com,2026-08-09 16:15:00,2026-08-09 17:58:00,1:43:00,Productive
+User802,GitHub,https://github.com,2026-08-09 16:30:00,2026-08-09 18:14:00,1:44:00,Productive
+User803,Visual Studio Code,https://code.visualstudio.com,2026-08-09 16:45:00,2026-08-09 18:30:00,1:45:00,Productive
+User804,Coursera,https://www.coursera.org,2026-08-09 17:00:00,2026-08-09 18:46:00,1:46:00,Productive
+User805,ChatGPT,https://chatgpt.com,2026-08-09 17:15:00,2026-08-09 19:02:00,1:47:00,Productive
+User806,YouTube,https://www.youtube.com,2026-08-09 17:30:00,2026-08-09 19:18:00,1:48:00,Non-Productive
+User807,Instagram,https://www.instagram.com,2026-08-09 17:45:00,2026-08-09 19:34:00,1:49:00,Non-Productive
+User808,Facebook,https://www.facebook.com,2026-08-09 18:00:00,2026-08-09 19:50:00,1:50:00,Non-Productive
+User809,Netflix,https://www.netflix.com,2026-08-09 18:15:00,2026-08-09 20:06:00,1:51:00,Non-Productive
+User810,CodeChef,https://www.codechef.com,2026-08-09 18:30:00,2026-08-09 20:22:00,1:52:00,Productive
+User811,LeetCode,https://leetcode.com,2026-08-09 18:45:00,2026-08-09 20:38:00,1:53:00,Productive
+User812,GitHub,https://github.com,2026-08-09 19:00:00,2026-08-09 20:54:00,1:54:00,Productive
+User813,Visual Studio Code,https://code.visualstudio.com,2026-08-09 19:15:00,2026-08-09 21:10:00,1:55:00,Productive
+User814,Coursera,https://www.coursera.org,2026-08-09 19:30:00,2026-08-09 21:26:00,1:56:00,Productive
+User815,ChatGPT,https://chatgpt.com,2026-08-09 19:45:00,2026-08-09 21:42:00,1:57:00,Productive
+User816,YouTube,https://www.youtube.com,2026-08-09 20:00:00,2026-08-09 21:58:00,1:58:00,Non-Productive
+User817,Instagram,https://www.instagram.com,2026-08-09 20:15:00,2026-08-09 22:14:00,1:59:00,Non-Productive
+User818,Facebook,https://www.facebook.com,2026-08-09 20:30:00,2026-08-09 22:30:00,2:00:00,Non-Productive
+User819,Netflix,https://www.netflix.com,2026-08-09 20:45:00,2026-08-09 21:15:00,0:30:00,Non-Productive
+User820,CodeChef,https://www.codechef.com,2026-08-09 21:00:00,2026-08-09 21:31:00,0:31:00,Productive
+User821,LeetCode,https://leetcode.com,2026-08-09 21:15:00,2026-08-09 21:47:00,0:32:00,Productive
+User822,GitHub,https://github.com,2026-08-09 21:30:00,2026-08-09 22:03:00,0:33:00,Productive
+User823,Visual Studio Code,https://code.visualstudio.com,2026-08-09 21:45:00,2026-08-09 22:19:00,0:34:00,Productive
+User824,Coursera,https://www.coursera.org,2026-08-09 22:00:00,2026-08-09 22:35:00,0:35:00,Productive
+User825,ChatGPT,https://chatgpt.com,2026-08-09 22:15:00,2026-08-09 22:51:00,0:36:00,Productive
+User826,YouTube,https://www.youtube.com,2026-08-09 22:30:00,2026-08-09 23:07:00,0:37:00,Non-Productive
+User827,Instagram,https://www.instagram.com,2026-08-09 22:45:00,2026-08-09 23:23:00,0:38:00,Non-Productive
+User828,Facebook,https://www.facebook.com,2026-08-09 23:00:00,2026-08-09 23:39:00,0:39:00,Non-Productive
+User829,Netflix,https://www.netflix.com,2026-08-09 23:15:00,2026-08-09 23:55:00,0:40:00,Non-Productive
+User830,CodeChef,https://www.codechef.com,2026-08-09 23:30:00,2026-08-10 00:11:00,0:41:00,Productive
+User831,LeetCode,https://leetcode.com,2026-08-09 23:45:00,2026-08-10 00:27:00,0:42:00,Productive
+User832,GitHub,https://github.com,2026-08-10 00:00:00,2026-08-10 00:43:00,0:43:00,Productive
+User833,Visual Studio Code,https://code.visualstudio.com,2026-08-10 00:15:00,2026-08-10 00:59:00,0:44:00,Productive
+User834,Coursera,https://www.coursera.org,2026-08-10 00:30:00,2026-08-10 01:15:00,0:45:00,Productive
+User835,ChatGPT,https://chatgpt.com,2026-08-10 00:45:00,2026-08-10 01:31:00,0:46:00,Productive
+User836,YouTube,https://www.youtube.com,2026-08-10 01:00:00,2026-08-10 01:47:00,0:47:00,Non-Productive
+User837,Instagram,https://www.instagram.com,2026-08-10 01:15:00,2026-08-10 02:03:00,0:48:00,Non-Productive
+User838,Facebook,https://www.facebook.com,2026-08-10 01:30:00,2026-08-10 02:19:00,0:49:00,Non-Productive
+User839,Netflix,https://www.netflix.com,2026-08-10 01:45:00,2026-08-10 02:35:00,0:50:00,Non-Productive
+User840,CodeChef,https://www.codechef.com,2026-08-10 02:00:00,2026-08-10 02:51:00,0:51:00,Productive
+User841,LeetCode,https://leetcode.com,2026-08-10 02:15:00,2026-08-10 03:07:00,0:52:00,Productive
+User842,GitHub,https://github.com,2026-08-10 02:30:00,2026-08-10 03:23:00,0:53:00,Productive
+User843,Visual Studio Code,https://code.visualstudio.com,2026-08-10 02:45:00,2026-08-10 03:39:00,0:54:00,Productive
+User844,Coursera,https://www.coursera.org,2026-08-10 03:00:00,2026-08-10 03:55:00,0:55:00,Productive
+User845,ChatGPT,https://chatgpt.com,2026-08-10 03:15:00,2026-08-10 04:11:00,0:56:00,Productive
+User846,YouTube,https://www.youtube.com,2026-08-10 03:30:00,2026-08-10 04:27:00,0:57:00,Non-Productive
+User847,Instagram,https://www.instagram.com,2026-08-10 03:45:00,2026-08-10 04:43:00,0:58:00,Non-Productive
+User848,Facebook,https://www.facebook.com,2026-08-10 04:00:00,2026-08-10 04:59:00,0:59:00,Non-Productive
+User849,Netflix,https://www.netflix.com,2026-08-10 04:15:00,2026-08-10 05:15:00,1:00:00,Non-Productive
+User850,CodeChef,https://www.codechef.com,2026-08-10 04:30:00,2026-08-10 05:31:00,1:01:00,Productive
+User851,LeetCode,https://leetcode.com,2026-08-10 04:45:00,2026-08-10 05:47:00,1:02:00,Productive
+User852,GitHub,https://github.com,2026-08-10 05:00:00,2026-08-10 06:03:00,1:03:00,Productive
+User853,Visual Studio Code,https://code.visualstudio.com,2026-08-10 05:15:00,2026-08-10 06:19:00,1:04:00,Productive
+User854,Coursera,https://www.coursera.org,2026-08-10 05:30:00,2026-08-10 06:35:00,1:05:00,Productive
+User855,ChatGPT,https://chatgpt.com,2026-08-10 05:45:00,2026-08-10 06:51:00,1:06:00,Productive
+User856,YouTube,https://www.youtube.com,2026-08-10 06:00:00,2026-08-10 07:07:00,1:07:00,Non-Productive
+User857,Instagram,https://www.instagram.com,2026-08-10 06:15:00,2026-08-10 07:23:00,1:08:00,Non-Productive
+User858,Facebook,https://www.facebook.com,2026-08-10 06:30:00,2026-08-10 07:39:00,1:09:00,Non-Productive
+User859,Netflix,https://www.netflix.com,2026-08-10 06:45:00,2026-08-10 07:55:00,1:10:00,Non-Productive
+User860,CodeChef,https://www.codechef.com,2026-08-10 07:00:00,2026-08-10 08:11:00,1:11:00,Productive
+User861,LeetCode,https://leetcode.com,2026-08-10 07:15:00,2026-08-10 08:27:00,1:12:00,Productive
+User862,GitHub,https://github.com,2026-08-10 07:30:00,2026-08-10 08:43:00,1:13:00,Productive
+User863,Visual Studio Code,https://code.visualstudio.com,2026-08-10 07:45:00,2026-08-10 08:59:00,1:14:00,Productive
+User864,Coursera,https://www.coursera.org,2026-08-10 08:00:00,2026-08-10 09:15:00,1:15:00,Productive
+User865,ChatGPT,https://chatgpt.com,2026-08-10 08:15:00,2026-08-10 09:31:00,1:16:00,Productive
+User866,YouTube,https://www.youtube.com,2026-08-10 08:30:00,2026-08-10 09:47:00,1:17:00,Non-Productive
+User867,Instagram,https://www.instagram.com,2026-08-10 08:45:00,2026-08-10 10:03:00,1:18:00,Non-Productive
+User868,Facebook,https://www.facebook.com,2026-08-10 09:00:00,2026-08-10 10:19:00,1:19:00,Non-Productive
+User869,Netflix,https://www.netflix.com,2026-08-10 09:15:00,2026-08-10 10:35:00,1:20:00,Non-Productive
+User870,CodeChef,https://www.codechef.com,2026-08-10 09:30:00,2026-08-10 10:51:00,1:21:00,Productive
+User871,LeetCode,https://leetcode.com,2026-08-10 09:45:00,2026-08-10 11:07:00,1:22:00,Productive
+User872,GitHub,https://github.com,2026-08-10 10:00:00,2026-08-10 11:23:00,1:23:00,Productive
+User873,Visual Studio Code,https://code.visualstudio.com,2026-08-10 10:15:00,2026-08-10 11:39:00,1:24:00,Productive
+User874,Coursera,https://www.coursera.org,2026-08-10 10:30:00,2026-08-10 11:55:00,1:25:00,Productive
+User875,ChatGPT,https://chatgpt.com,2026-08-10 10:45:00,2026-08-10 12:11:00,1:26:00,Productive
+User876,YouTube,https://www.youtube.com,2026-08-10 11:00:00,2026-08-10 12:27:00,1:27:00,Non-Productive
+User877,Instagram,https://www.instagram.com,2026-08-10 11:15:00,2026-08-10 12:43:00,1:28:00,Non-Productive
+User878,Facebook,https://www.facebook.com,2026-08-10 11:30:00,2026-08-10 12:59:00,1:29:00,Non-Productive
+User879,Netflix,https://www.netflix.com,2026-08-10 11:45:00,2026-08-10 13:15:00,1:30:00,Non-Productive
+User880,CodeChef,https://www.codechef.com,2026-08-10 12:00:00,2026-08-10 13:31:00,1:31:00,Productive
+User881,LeetCode,https://leetcode.com,2026-08-10 12:15:00,2026-08-10 13:47:00,1:32:00,Productive
+User882,GitHub,https://github.com,2026-08-10 12:30:00,2026-08-10 14:03:00,1:33:00,Productive
+User883,Visual Studio Code,https://code.visualstudio.com,2026-08-10 12:45:00,2026-08-10 14:19:00,1:34:00,Productive
+User884,Coursera,https://www.coursera.org,2026-08-10 13:00:00,2026-08-10 14:35:00,1:35:00,Productive
+User885,ChatGPT,https://chatgpt.com,2026-08-10 13:15:00,2026-08-10 14:51:00,1:36:00,Productive
+User886,YouTube,https://www.youtube.com,2026-08-10 13:30:00,2026-08-10 15:07:00,1:37:00,Non-Productive
+User887,Instagram,https://www.instagram.com,2026-08-10 13:45:00,2026-08-10 15:23:00,1:38:00,Non-Productive
+User888,Facebook,https://www.facebook.com,2026-08-10 14:00:00,2026-08-10 15:39:00,1:39:00,Non-Productive
+User889,Netflix,https://www.netflix.com,2026-08-10 14:15:00,2026-08-10 15:55:00,1:40:00,Non-Productive
+User890,CodeChef,https://www.codechef.com,2026-08-10 14:30:00,2026-08-10 16:11:00,1:41:00,Productive
+User891,LeetCode,https://leetcode.com,2026-08-10 14:45:00,2026-08-10 16:27:00,1:42:00,Productive
+User892,GitHub,https://github.com,2026-08-10 15:00:00,2026-08-10 16:43:00,1:43:00,Productive
+User893,Visual Studio Code,https://code.visualstudio.com,2026-08-10 15:15:00,2026-08-10 16:59:00,1:44:00,Productive
+User894,Coursera,https://www.coursera.org,2026-08-10 15:30:00,2026-08-10 17:15:00,1:45:00,Productive
+User895,ChatGPT,https://chatgpt.com,2026-08-10 15:45:00,2026-08-10 17:31:00,1:46:00,Productive
+User896,YouTube,https://www.youtube.com,2026-08-10 16:00:00,2026-08-10 17:47:00,1:47:00,Non-Productive
+User897,Instagram,https://www.instagram.com,2026-08-10 16:15:00,2026-08-10 18:03:00,1:48:00,Non-Productive
+User898,Facebook,https://www.facebook.com,2026-08-10 16:30:00,2026-08-10 18:19:00,1:49:00,Non-Productive
+User899,Netflix,https://www.netflix.com,2026-08-10 16:45:00,2026-08-10 18:35:00,1:50:00,Non-Productive
+User900,CodeChef,https://www.codechef.com,2026-08-10 17:00:00,2026-08-10 18:51:00,1:51:00,Productive
+User901,LeetCode,https://leetcode.com,2026-08-10 17:15:00,2026-08-10 19:07:00,1:52:00,Productive
+User902,GitHub,https://github.com,2026-08-10 17:30:00,2026-08-10 19:23:00,1:53:00,Productive
+User903,Visual Studio Code,https://code.visualstudio.com,2026-08-10 17:45:00,2026-08-10 19:39:00,1:54:00,Productive
+User904,Coursera,https://www.coursera.org,2026-08-10 18:00:00,2026-08-10 19:55:00,1:55:00,Productive
+User905,ChatGPT,https://chatgpt.com,2026-08-10 18:15:00,2026-08-10 20:11:00,1:56:00,Productive
+User906,YouTube,https://www.youtube.com,2026-08-10 18:30:00,2026-08-10 20:27:00,1:57:00,Non-Productive
+User907,Instagram,https://www.instagram.com,2026-08-10 18:45:00,2026-08-10 20:43:00,1:58:00,Non-Productive
+User908,Facebook,https://www.facebook.com,2026-08-10 19:00:00,2026-08-10 20:59:00,1:59:00,Non-Productive
+User909,Netflix,https://www.netflix.com,2026-08-10 19:15:00,2026-08-10 21:15:00,2:00:00,Non-Productive
+User910,CodeChef,https://www.codechef.com,2026-08-10 19:30:00,2026-08-10 20:00:00,0:30:00,Productive
+User911,LeetCode,https://leetcode.com,2026-08-10 19:45:00,2026-08-10 20:16:00,0:31:00,Productive
+User912,GitHub,https://github.com,2026-08-10 20:00:00,2026-08-10 20:32:00,0:32:00,Productive
+User913,Visual Studio Code,https://code.visualstudio.com,2026-08-10 20:15:00,2026-08-10 20:48:00,0:33:00,Productive
+User914,Coursera,https://www.coursera.org,2026-08-10 20:30:00,2026-08-10 21:04:00,0:34:00,Productive
+User915,ChatGPT,https://chatgpt.com,2026-08-10 20:45:00,2026-08-10 21:20:00,0:35:00,Productive
+User916,YouTube,https://www.youtube.com,2026-08-10 21:00:00,2026-08-10 21:36:00,0:36:00,Non-Productive
+User917,Instagram,https://www.instagram.com,2026-08-10 21:15:00,2026-08-10 21:52:00,0:37:00,Non-Productive
+User918,Facebook,https://www.facebook.com,2026-08-10 21:30:00,2026-08-10 22:08:00,0:38:00,Non-Productive
+User919,Netflix,https://www.netflix.com,2026-08-10 21:45:00,2026-08-10 22:24:00,0:39:00,Non-Productive
+User920,CodeChef,https://www.codechef.com,2026-08-10 22:00:00,2026-08-10 22:40:00,0:40:00,Productive
+User921,LeetCode,https://leetcode.com,2026-08-10 22:15:00,2026-08-10 22:56:00,0:41:00,Productive
+User922,GitHub,https://github.com,2026-08-10 22:30:00,2026-08-10 23:12:00,0:42:00,Productive
+User923,Visual Studio Code,https://code.visualstudio.com,2026-08-10 22:45:00,2026-08-10 23:28:00,0:43:00,Productive
+User924,Coursera,https://www.coursera.org,2026-08-10 23:00:00,2026-08-10 23:44:00,0:44:00,Productive
+User925,ChatGPT,https://chatgpt.com,2026-08-10 23:15:00,2026-08-11 00:00:00,0:45:00,Productive
+User926,YouTube,https://www.youtube.com,2026-08-10 23:30:00,2026-08-11 00:16:00,0:46:00,Non-Productive
+User927,Instagram,https://www.instagram.com,2026-08-10 23:45:00,2026-08-11 00:32:00,0:47:00,Non-Productive
+User928,Facebook,https://www.facebook.com,2026-08-11 00:00:00,2026-08-11 00:48:00,0:48:00,Non-Productive
+User929,Netflix,https://www.netflix.com,2026-08-11 00:15:00,2026-08-11 01:04:00,0:49:00,Non-Productive
+User930,CodeChef,https://www.codechef.com,2026-08-11 00:30:00,2026-08-11 01:20:00,0:50:00,Productive
+User931,LeetCode,https://leetcode.com,2026-08-11 00:45:00,2026-08-11 01:36:00,0:51:00,Productive
+User932,GitHub,https://github.com,2026-08-11 01:00:00,2026-08-11 01:52:00,0:52:00,Productive
+User933,Visual Studio Code,https://code.visualstudio.com,2026-08-11 01:15:00,2026-08-11 02:08:00,0:53:00,Productive
+User934,Coursera,https://www.coursera.org,2026-08-11 01:30:00,2026-08-11 02:24:00,0:54:00,Productive
+User935,ChatGPT,https://chatgpt.com,2026-08-11 01:45:00,2026-08-11 02:40:00,0:55:00,Productive
+User936,YouTube,https://www.youtube.com,2026-08-11 02:00:00,2026-08-11 02:56:00,0:56:00,Non-Productive
+User937,Instagram,https://www.instagram.com,2026-08-11 02:15:00,2026-08-11 03:12:00,0:57:00,Non-Productive
+User938,Facebook,https://www.facebook.com,2026-08-11 02:30:00,2026-08-11 03:28:00,0:58:00,Non-Productive
+User939,Netflix,https://www.netflix.com,2026-08-11 02:45:00,2026-08-11 03:44:00,0:59:00,Non-Productive
+User940,CodeChef,https://www.codechef.com,2026-08-11 03:00:00,2026-08-11 04:00:00,1:00:00,Productive
+User941,LeetCode,https://leetcode.com,2026-08-11 03:15:00,2026-08-11 04:16:00,1:01:00,Productive
+User942,GitHub,https://github.com,2026-08-11 03:30:00,2026-08-11 04:32:00,1:02:00,Productive
+User943,Visual Studio Code,https://code.visualstudio.com,2026-08-11 03:45:00,2026-08-11 04:48:00,1:03:00,Productive
+User944,Coursera,https://www.coursera.org,2026-08-11 04:00:00,2026-08-11 05:04:00,1:04:00,Productive
+User945,ChatGPT,https://chatgpt.com,2026-08-11 04:15:00,2026-08-11 05:20:00,1:05:00,Productive
+User946,YouTube,https://www.youtube.com,2026-08-11 04:30:00,2026-08-11 05:36:00,1:06:00,Non-Productive
+User947,Instagram,https://www.instagram.com,2026-08-11 04:45:00,2026-08-11 05:52:00,1:07:00,Non-Productive
+User948,Facebook,https://www.facebook.com,2026-08-11 05:00:00,2026-08-11 06:08:00,1:08:00,Non-Productive
+User949,Netflix,https://www.netflix.com,2026-08-11 05:15:00,2026-08-11 06:24:00,1:09:00,Non-Productive
+User950,CodeChef,https://www.codechef.com,2026-08-11 05:30:00,2026-08-11 06:40:00,1:10:00,Productive
+User951,LeetCode,https://leetcode.com,2026-08-11 05:45:00,2026-08-11 06:56:00,1:11:00,Productive
+User952,GitHub,https://github.com,2026-08-11 06:00:00,2026-08-11 07:12:00,1:12:00,Productive
+User953,Visual Studio Code,https://code.visualstudio.com,2026-08-11 06:15:00,2026-08-11 07:28:00,1:13:00,Productive
+User954,Coursera,https://www.coursera.org,2026-08-11 06:30:00,2026-08-11 07:44:00,1:14:00,Productive
+User955,ChatGPT,https://chatgpt.com,2026-08-11 06:45:00,2026-08-11 08:00:00,1:15:00,Productive
+User956,YouTube,https://www.youtube.com,2026-08-11 07:00:00,2026-08-11 08:16:00,1:16:00,Non-Productive
+User957,Instagram,https://www.instagram.com,2026-08-11 07:15:00,2026-08-11 08:32:00,1:17:00,Non-Productive
+User958,Facebook,https://www.facebook.com,2026-08-11 07:30:00,2026-08-11 08:48:00,1:18:00,Non-Productive
+User959,Netflix,https://www.netflix.com,2026-08-11 07:45:00,2026-08-11 09:04:00,1:19:00,Non-Productive
+User960,CodeChef,https://www.codechef.com,2026-08-11 08:00:00,2026-08-11 09:20:00,1:20:00,Productive
+User961,LeetCode,https://leetcode.com,2026-08-11 08:15:00,2026-08-11 09:36:00,1:21:00,Productive
+User962,GitHub,https://github.com,2026-08-11 08:30:00,2026-08-11 09:52:00,1:22:00,Productive
+User963,Visual Studio Code,https://code.visualstudio.com,2026-08-11 08:45:00,2026-08-11 10:08:00,1:23:00,Productive
+User964,Coursera,https://www.coursera.org,2026-08-11 09:00:00,2026-08-11 10:24:00,1:24:00,Productive
+User965,ChatGPT,https://chatgpt.com,2026-08-11 09:15:00,2026-08-11 10:40:00,1:25:00,Productive
+User966,YouTube,https://www.youtube.com,2026-08-11 09:30:00,2026-08-11 10:56:00,1:26:00,Non-Productive
+User967,Instagram,https://www.instagram.com,2026-08-11 09:45:00,2026-08-11 11:12:00,1:27:00,Non-Productive
+User968,Facebook,https://www.facebook.com,2026-08-11 10:00:00,2026-08-11 11:28:00,1:28:00,Non-Productive
+User969,Netflix,https://www.netflix.com,2026-08-11 10:15:00,2026-08-11 11:44:00,1:29:00,Non-Productive
+User970,CodeChef,https://www.codechef.com,2026-08-11 10:30:00,2026-08-11 12:00:00,1:30:00,Productive
+User971,LeetCode,https://leetcode.com,2026-08-11 10:45:00,2026-08-11 12:16:00,1:31:00,Productive
+User972,GitHub,https://github.com,2026-08-11 11:00:00,2026-08-11 12:32:00,1:32:00,Productive
+User973,Visual Studio Code,https://code.visualstudio.com,2026-08-11 11:15:00,2026-08-11 12:48:00,1:33:00,Productive
+User974,Coursera,https://www.coursera.org,2026-08-11 11:30:00,2026-08-11 13:04:00,1:34:00,Productive
+User975,ChatGPT,https://chatgpt.com,2026-08-11 11:45:00,2026-08-11 13:20:00,1:35:00,Productive
+User976,YouTube,https://www.youtube.com,2026-08-11 12:00:00,2026-08-11 13:36:00,1:36:00,Non-Productive
+User977,Instagram,https://www.instagram.com,2026-08-11 12:15:00,2026-08-11 13:52:00,1:37:00,Non-Productive
+User978,Facebook,https://www.facebook.com,2026-08-11 12:30:00,2026-08-11 14:08:00,1:38:00,Non-Productive
+User979,Netflix,https://www.netflix.com,2026-08-11 12:45:00,2026-08-11 14:24:00,1:39:00,Non-Productive
+User980,CodeChef,https://www.codechef.com,2026-08-11 13:00:00,2026-08-11 14:40:00,1:40:00,Productive
+User981,LeetCode,https://leetcode.com,2026-08-11 13:15:00,2026-08-11 14:56:00,1:41:00,Productive
+User982,GitHub,https://github.com,2026-08-11 13:30:00,2026-08-11 15:12:00,1:42:00,Productive
+User983,Visual Studio Code,https://code.visualstudio.com,2026-08-11 13:45:00,2026-08-11 15:28:00,1:43:00,Productive
+User984,Coursera,https://www.coursera.org,2026-08-11 14:00:00,2026-08-11 15:44:00,1:44:00,Productive
+User985,ChatGPT,https://chatgpt.com,2026-08-11 14:15:00,2026-08-11 16:00:00,1:45:00,Productive
+User986,YouTube,https://www.youtube.com,2026-08-11 14:30:00,2026-08-11 16:16:00,1:46:00,Non-Productive
+User987,Instagram,https://www.instagram.com,2026-08-11 14:45:00,2026-08-11 16:32:00,1:47:00,Non-Productive
+User988,Facebook,https://www.facebook.com,2026-08-11 15:00:00,2026-08-11 16:48:00,1:48:00,Non-Productive
+User989,Netflix,https://www.netflix.com,2026-08-11 15:15:00,2026-08-11 17:04:00,1:49:00,Non-Productive
+User990,CodeChef,https://www.codechef.com,2026-08-11 15:30:00,2026-08-11 17:20:00,1:50:00,Productive
+User991,LeetCode,https://leetcode.com,2026-08-11 15:45:00,2026-08-11 17:36:00,1:51:00,Productive
+User992,GitHub,https://github.com,2026-08-11 16:00:00,2026-08-11 17:52:00,1:52:00,Productive
+User993,Visual Studio Code,https://code.visualstudio.com,2026-08-11 16:15:00,2026-08-11 18:08:00,1:53:00,Productive
+User994,Coursera,https://www.coursera.org,2026-08-11 16:30:00,2026-08-11 18:24:00,1:54:00,Productive
+User995,ChatGPT,https://chatgpt.com,2026-08-11 16:45:00,2026-08-11 18:40:00,1:55:00,Productive
+User996,YouTube,https://www.youtube.com,2026-08-11 17:00:00,2026-08-11 18:56:00,1:56:00,Non-Productive
+User997,Instagram,https://www.instagram.com,2026-08-11 17:15:00,2026-08-11 19:12:00,1:57:00,Non-Productive
+User998,Facebook,https://www.facebook.com,2026-08-11 17:30:00,2026-08-11 19:28:00,1:58:00,Non-Productive
+User999,Netflix,https://www.netflix.com,2026-08-11 17:45:00,2026-08-11 19:44:00,1:59:00,Non-Productive
+User1000,CodeChef,https://www.codechef.com,2026-08-11 18:00:00,2026-08-11 20:00:00,2:00:00,Productive
+User1001,LeetCode,https://leetcode.com,2026-08-11 18:15:00,2026-08-11 18:45:00,0:30:00,Productive
+User1002,GitHub,https://github.com,2026-08-11 18:30:00,2026-08-11 19:01:00,0:31:00,Productive
+User1003,Visual Studio Code,https://code.visualstudio.com,2026-08-11 18:45:00,2026-08-11 19:17:00,0:32:00,Productive
+User1004,Coursera,https://www.coursera.org,2026-08-11 19:00:00,2026-08-11 19:33:00,0:33:00,Productive
+User1005,ChatGPT,https://chatgpt.com,2026-08-11 19:15:00,2026-08-11 19:49:00,0:34:00,Productive
+User1006,YouTube,https://www.youtube.com,2026-08-11 19:30:00,2026-08-11 20:05:00,0:35:00,Non-Productive
+User1007,Instagram,https://www.instagram.com,2026-08-11 19:45:00,2026-08-11 20:21:00,0:36:00,Non-Productive
+User1008,Facebook,https://www.facebook.com,2026-08-11 20:00:00,2026-08-11 20:37:00,0:37:00,Non-Productive
+User1009,Netflix,https://www.netflix.com,2026-08-11 20:15:00,2026-08-11 20:53:00,0:38:00,Non-Productive
+User1010,CodeChef,https://www.codechef.com,2026-08-11 20:30:00,2026-08-11 21:09:00,0:39:00,Productive
+User1011,LeetCode,https://leetcode.com,2026-08-11 20:45:00,2026-08-11 21:25:00,0:40:00,Productive
+User1012,GitHub,https://github.com,2026-08-11 21:00:00,2026-08-11 21:41:00,0:41:00,Productive
+User1013,Visual Studio Code,https://code.visualstudio.com,2026-08-11 21:15:00,2026-08-11 21:57:00,0:42:00,Productive
+User1014,Coursera,https://www.coursera.org,2026-08-11 21:30:00,2026-08-11 22:13:00,0:43:00,Productive
+User1015,ChatGPT,https://chatgpt.com,2026-08-11 21:45:00,2026-08-11 22:29:00,0:44:00,Productive
+User1016,YouTube,https://www.youtube.com,2026-08-11 22:00:00,2026-08-11 22:45:00,0:45:00,Non-Productive
+User1017,Instagram,https://www.instagram.com,2026-08-11 22:15:00,2026-08-11 23:01:00,0:46:00,Non-Productive
+User1018,Facebook,https://www.facebook.com,2026-08-11 22:30:00,2026-08-11 23:17:00,0:47:00,Non-Productive
+User1019,Netflix,https://www.netflix.com,2026-08-11 22:45:00,2026-08-11 23:33:00,0:48:00,Non-Productive
+User1020,CodeChef,https://www.codechef.com,2026-08-11 23:00:00,2026-08-11 23:49:00,0:49:00,Productive
+User1021,LeetCode,https://leetcode.com,2026-08-11 23:15:00,2026-08-12 00:05:00,0:50:00,Productive
+User1022,GitHub,https://github.com,2026-08-11 23:30:00,2026-08-12 00:21:00,0:51:00,Productive
+User1023,Visual Studio Code,https://code.visualstudio.com,2026-08-11 23:45:00,2026-08-12 00:37:00,0:52:00,Productive
+User1024,Coursera,https://www.coursera.org,2026-08-12 00:00:00,2026-08-12 00:53:00,0:53:00,Productive
+User1025,ChatGPT,https://chatgpt.com,2026-08-12 00:15:00,2026-08-12 01:09:00,0:54:00,Productive
+User1026,YouTube,https://www.youtube.com,2026-08-12 00:30:00,2026-08-12 01:25:00,0:55:00,Non-Productive
+User1027,Instagram,https://www.instagram.com,2026-08-12 00:45:00,2026-08-12 01:41:00,0:56:00,Non-Productive
+User1028,Facebook,https://www.facebook.com,2026-08-12 01:00:00,2026-08-12 01:57:00,0:57:00,Non-Productive
+User1029,Netflix,https://www.netflix.com,2026-08-12 01:15:00,2026-08-12 02:13:00,0:58:00,Non-Productive
+User1030,CodeChef,https://www.codechef.com,2026-08-12 01:30:00,2026-08-12 02:29:00,0:59:00,Productive
+User1031,LeetCode,https://leetcode.com,2026-08-12 01:45:00,2026-08-12 02:45:00,1:00:00,Productive
+User1032,GitHub,https://github.com,2026-08-12 02:00:00,2026-08-12 03:01:00,1:01:00,Productive
+User1033,Visual Studio Code,https://code.visualstudio.com,2026-08-12 02:15:00,2026-08-12 03:17:00,1:02:00,Productive
+User1034,Coursera,https://www.coursera.org,2026-08-12 02:30:00,2026-08-12 03:33:00,1:03:00,Productive
+User1035,ChatGPT,https://chatgpt.com,2026-08-12 02:45:00,2026-08-12 03:49:00,1:04:00,Productive
+User1036,YouTube,https://www.youtube.com,2026-08-12 03:00:00,2026-08-12 04:05:00,1:05:00,Non-Productive
+User1037,Instagram,https://www.instagram.com,2026-08-12 03:15:00,2026-08-12 04:21:00,1:06:00,Non-Productive
+User1038,Facebook,https://www.facebook.com,2026-08-12 03:30:00,2026-08-12 04:37:00,1:07:00,Non-Productive
+User1039,Netflix,https://www.netflix.com,2026-08-12 03:45:00,2026-08-12 04:53:00,1:08:00,Non-Productive
+User1040,CodeChef,https://www.codechef.com,2026-08-12 04:00:00,2026-08-12 05:09:00,1:09:00,Productive
+User1041,LeetCode,https://leetcode.com,2026-08-12 04:15:00,2026-08-12 05:25:00,1:10:00,Productive
+User1042,GitHub,https://github.com,2026-08-12 04:30:00,2026-08-12 05:41:00,1:11:00,Productive
+User1043,Visual Studio Code,https://code.visualstudio.com,2026-08-12 04:45:00,2026-08-12 05:57:00,1:12:00,Productive
+User1044,Coursera,https://www.coursera.org,2026-08-12 05:00:00,2026-08-12 06:13:00,1:13:00,Productive
+User1045,ChatGPT,https://chatgpt.com,2026-08-12 05:15:00,2026-08-12 06:29:00,1:14:00,Productive
+User1046,YouTube,https://www.youtube.com,2026-08-12 05:30:00,2026-08-12 06:45:00,1:15:00,Non-Productive
+User1047,Instagram,https://www.instagram.com,2026-08-12 05:45:00,2026-08-12 07:01:00,1:16:00,Non-Productive
+User1048,Facebook,https://www.facebook.com,2026-08-12 06:00:00,2026-08-12 07:17:00,1:17:00,Non-Productive
+User1049,Netflix,https://www.netflix.com,2026-08-12 06:15:00,2026-08-12 07:33:00,1:18:00,Non-Productive
+User1050,CodeChef,https://www.codechef.com,2026-08-12 06:30:00,2026-08-12 07:49:00,1:19:00,Productive
+User1051,LeetCode,https://leetcode.com,2026-08-12 06:45:00,2026-08-12 08:05:00,1:20:00,Productive
+User1052,GitHub,https://github.com,2026-08-12 07:00:00,2026-08-12 08:21:00,1:21:00,Productive
+User1053,Visual Studio Code,https://code.visualstudio.com,2026-08-12 07:15:00,2026-08-12 08:37:00,1:22:00,Productive
+User1054,Coursera,https://www.coursera.org,2026-08-12 07:30:00,2026-08-12 08:53:00,1:23:00,Productive
+User1055,ChatGPT,https://chatgpt.com,2026-08-12 07:45:00,2026-08-12 09:09:00,1:24:00,Productive
+User1056,YouTube,https://www.youtube.com,2026-08-12 08:00:00,2026-08-12 09:25:00,1:25:00,Non-Productive
+User1057,Instagram,https://www.instagram.com,2026-08-12 08:15:00,2026-08-12 09:41:00,1:26:00,Non-Productive
+User1058,Facebook,https://www.facebook.com,2026-08-12 08:30:00,2026-08-12 09:57:00,1:27:00,Non-Productive
+User1059,Netflix,https://www.netflix.com,2026-08-12 08:45:00,2026-08-12 10:13:00,1:28:00,Non-Productive
+User1060,CodeChef,https://www.codechef.com,2026-08-12 09:00:00,2026-08-12 10:29:00,1:29:00,Productive
+User1061,LeetCode,https://leetcode.com,2026-08-12 09:15:00,2026-08-12 10:45:00,1:30:00,Productive
+User1062,GitHub,https://github.com,2026-08-12 09:30:00,2026-08-12 11:01:00,1:31:00,Productive
+User1063,Visual Studio Code,https://code.visualstudio.com,2026-08-12 09:45:00,2026-08-12 11:17:00,1:32:00,Productive
+User1064,Coursera,https://www.coursera.org,2026-08-12 10:00:00,2026-08-12 11:33:00,1:33:00,Productive
+User1065,ChatGPT,https://chatgpt.com,2026-08-12 10:15:00,2026-08-12 11:49:00,1:34:00,Productive
+User1066,YouTube,https://www.youtube.com,2026-08-12 10:30:00,2026-08-12 12:05:00,1:35:00,Non-Productive
+User1067,Instagram,https://www.instagram.com,2026-08-12 10:45:00,2026-08-12 12:21:00,1:36:00,Non-Productive
+User1068,Facebook,https://www.facebook.com,2026-08-12 11:00:00,2026-08-12 12:37:00,1:37:00,Non-Productive
+User1069,Netflix,https://www.netflix.com,2026-08-12 11:15:00,2026-08-12 12:53:00,1:38:00,Non-Productive
+User1070,CodeChef,https://www.codechef.com,2026-08-12 11:30:00,2026-08-12 13:09:00,1:39:00,Productive
+User1071,LeetCode,https://leetcode.com,2026-08-12 11:45:00,2026-08-12 13:25:00,1:40:00,Productive
+User1072,GitHub,https://github.com,2026-08-12 12:00:00,2026-08-12 13:41:00,1:41:00,Productive
+User1073,Visual Studio Code,https://code.visualstudio.com,2026-08-12 12:15:00,2026-08-12 13:57:00,1:42:00,Productive
+User1074,Coursera,https://www.coursera.org,2026-08-12 12:30:00,2026-08-12 14:13:00,1:43:00,Productive
+User1075,ChatGPT,https://chatgpt.com,2026-08-12 12:45:00,2026-08-12 14:29:00,1:44:00,Productive
+User1076,YouTube,https://www.youtube.com,2026-08-12 13:00:00,2026-08-12 14:45:00,1:45:00,Non-Productive
+User1077,Instagram,https://www.instagram.com,2026-08-12 13:15:00,2026-08-12 15:01:00,1:46:00,Non-Productive
+User1078,Facebook,https://www.facebook.com,2026-08-12 13:30:00,2026-08-12 15:17:00,1:47:00,Non-Productive
+User1079,Netflix,https://www.netflix.com,2026-08-12 13:45:00,2026-08-12 15:33:00,1:48:00,Non-Productive
+User1080,CodeChef,https://www.codechef.com,2026-08-12 14:00:00,2026-08-12 15:49:00,1:49:00,Productive
+User1081,LeetCode,https://leetcode.com,2026-08-12 14:15:00,2026-08-12 16:05:00,1:50:00,Productive
+User1082,GitHub,https://github.com,2026-08-12 14:30:00,2026-08-12 16:21:00,1:51:00,Productive
+User1083,Visual Studio Code,https://code.visualstudio.com,2026-08-12 14:45:00,2026-08-12 16:37:00,1:52:00,Productive
+User1084,Coursera,https://www.coursera.org,2026-08-12 15:00:00,2026-08-12 16:53:00,1:53:00,Productive
+User1085,ChatGPT,https://chatgpt.com,2026-08-12 15:15:00,2026-08-12 17:09:00,1:54:00,Productive
+User1086,YouTube,https://www.youtube.com,2026-08-12 15:30:00,2026-08-12 17:25:00,1:55:00,Non-Productive
+User1087,Instagram,https://www.instagram.com,2026-08-12 15:45:00,2026-08-12 17:41:00,1:56:00,Non-Productive
+User1088,Facebook,https://www.facebook.com,2026-08-12 16:00:00,2026-08-12 17:57:00,1:57:00,Non-Productive
+User1089,Netflix,https://www.netflix.com,2026-08-12 16:15:00,2026-08-12 18:13:00,1:58:00,Non-Productive
+User1090,CodeChef,https://www.codechef.com,2026-08-12 16:30:00,2026-08-12 18:29:00,1:59:00,Productive
+User1091,LeetCode,https://leetcode.com,2026-08-12 16:45:00,2026-08-12 18:45:00,2:00:00,Productive
+User1092,GitHub,https://github.com,2026-08-12 17:00:00,2026-08-12 17:30:00,0:30:00,Productive
+User1093,Visual Studio Code,https://code.visualstudio.com,2026-08-12 17:15:00,2026-08-12 17:46:00,0:31:00,Productive
+User1094,Coursera,https://www.coursera.org,2026-08-12 17:30:00,2026-08-12 18:02:00,0:32:00,Productive
+User1095,ChatGPT,https://chatgpt.com,2026-08-12 17:45:00,2026-08-12 18:18:00,0:33:00,Productive
+User1096,YouTube,https://www.youtube.com,2026-08-12 18:00:00,2026-08-12 18:34:00,0:34:00,Non-Productive
+User1097,Instagram,https://www.instagram.com,2026-08-12 18:15:00,2026-08-12 18:50:00,0:35:00,Non-Productive
+User1098,Facebook,https://www.facebook.com,2026-08-12 18:30:00,2026-08-12 19:06:00,0:36:00,Non-Productive
+User1099,Netflix,https://www.netflix.com,2026-08-12 18:45:00,2026-08-12 19:22:00,0:37:00,Non-Productive
+User1100,CodeChef,https://www.codechef.com,2026-08-12 19:00:00,2026-08-12 19:38:00,0:38:00,Productive
+User1101,LeetCode,https://leetcode.com,2026-08-12 19:15:00,2026-08-12 19:54:00,0:39:00,Productive
+User1102,GitHub,https://github.com,2026-08-12 19:30:00,2026-08-12 20:10:00,0:40:00,Productive
+User1103,Visual Studio Code,https://code.visualstudio.com,2026-08-12 19:45:00,2026-08-12 20:26:00,0:41:00,Productive
+User1104,Coursera,https://www.coursera.org,2026-08-12 20:00:00,2026-08-12 20:42:00,0:42:00,Productive
+User1105,ChatGPT,https://chatgpt.com,2026-08-12 20:15:00,2026-08-12 20:58:00,0:43:00,Productive
+User1106,YouTube,https://www.youtube.com,2026-08-12 20:30:00,2026-08-12 21:14:00,0:44:00,Non-Productive
+User1107,Instagram,https://www.instagram.com,2026-08-12 20:45:00,2026-08-12 21:30:00,0:45:00,Non-Productive
+User1108,Facebook,https://www.facebook.com,2026-08-12 21:00:00,2026-08-12 21:46:00,0:46:00,Non-Productive
+User1109,Netflix,https://www.netflix.com,2026-08-12 21:15:00,2026-08-12 22:02:00,0:47:00,Non-Productive
+User1110,CodeChef,https://www.codechef.com,2026-08-12 21:30:00,2026-08-12 22:18:00,0:48:00,Productive
+User1111,LeetCode,https://leetcode.com,2026-08-12 21:45:00,2026-08-12 22:34:00,0:49:00,Productive
+User1112,GitHub,https://github.com,2026-08-12 22:00:00,2026-08-12 22:50:00,0:50:00,Productive
+User1113,Visual Studio Code,https://code.visualstudio.com,2026-08-12 22:15:00,2026-08-12 23:06:00,0:51:00,Productive
+User1114,Coursera,https://www.coursera.org,2026-08-12 22:30:00,2026-08-12 23:22:00,0:52:00,Productive
+User1115,ChatGPT,https://chatgpt.com,2026-08-12 22:45:00,2026-08-12 23:38:00,0:53:00,Productive
+User1116,YouTube,https://www.youtube.com,2026-08-12 23:00:00,2026-08-12 23:54:00,0:54:00,Non-Productive
+User1117,Instagram,https://www.instagram.com,2026-08-12 23:15:00,2026-08-13 00:10:00,0:55:00,Non-Productive
+User1118,Facebook,https://www.facebook.com,2026-08-12 23:30:00,2026-08-13 00:26:00,0:56:00,Non-Productive
+User1119,Netflix,https://www.netflix.com,2026-08-12 23:45:00,2026-08-13 00:42:00,0:57:00,Non-Productive
+User1120,CodeChef,https://www.codechef.com,2026-08-13 00:00:00,2026-08-13 00:58:00,0:58:00,Productive
+User1121,LeetCode,https://leetcode.com,2026-08-13 00:15:00,2026-08-13 01:14:00,0:59:00,Productive
+User1122,GitHub,https://github.com,2026-08-13 00:30:00,2026-08-13 01:30:00,1:00:00,Productive
+User1123,Visual Studio Code,https://code.visualstudio.com,2026-08-13 00:45:00,2026-08-13 01:46:00,1:01:00,Productive
+User1124,Coursera,https://www.coursera.org,2026-08-13 01:00:00,2026-08-13 02:02:00,1:02:00,Productive
+User1125,ChatGPT,https://chatgpt.com,2026-08-13 01:15:00,2026-08-13 02:18:00,1:03:00,Productive
+User1126,YouTube,https://www.youtube.com,2026-08-13 01:30:00,2026-08-13 02:34:00,1:04:00,Non-Productive
+User1127,Instagram,https://www.instagram.com,2026-08-13 01:45:00,2026-08-13 02:50:00,1:05:00,Non-Productive
+User1128,Facebook,https://www.facebook.com,2026-08-13 02:00:00,2026-08-13 03:06:00,1:06:00,Non-Productive
+User1129,Netflix,https://www.netflix.com,2026-08-13 02:15:00,2026-08-13 03:22:00,1:07:00,Non-Productive
+User1130,CodeChef,https://www.codechef.com,2026-08-13 02:30:00,2026-08-13 03:38:00,1:08:00,Productive
+User1131,LeetCode,https://leetcode.com,2026-08-13 02:45:00,2026-08-13 03:54:00,1:09:00,Productive
+User1132,GitHub,https://github.com,2026-08-13 03:00:00,2026-08-13 04:10:00,1:10:00,Productive
+User1133,Visual Studio Code,https://code.visualstudio.com,2026-08-13 03:15:00,2026-08-13 04:26:00,1:11:00,Productive
+User1134,Coursera,https://www.coursera.org,2026-08-13 03:30:00,2026-08-13 04:42:00,1:12:00,Productive
+User1135,ChatGPT,https://chatgpt.com,2026-08-13 03:45:00,2026-08-13 04:58:00,1:13:00,Productive
+User1136,YouTube,https://www.youtube.com,2026-08-13 04:00:00,2026-08-13 05:14:00,1:14:00,Non-Productive
+User1137,Instagram,https://www.instagram.com,2026-08-13 04:15:00,2026-08-13 05:30:00,1:15:00,Non-Productive
+User1138,Facebook,https://www.facebook.com,2026-08-13 04:30:00,2026-08-13 05:46:00,1:16:00,Non-Productive
+User1139,Netflix,https://www.netflix.com,2026-08-13 04:45:00,2026-08-13 06:02:00,1:17:00,Non-Productive
+User1140,CodeChef,https://www.codechef.com,2026-08-13 05:00:00,2026-08-13 06:18:00,1:18:00,Productive
+User1141,LeetCode,https://leetcode.com,2026-08-13 05:15:00,2026-08-13 06:34:00,1:19:00,Productive
+User1142,GitHub,https://github.com,2026-08-13 05:30:00,2026-08-13 06:50:00,1:20:00,Productive
+User1143,Visual Studio Code,https://code.visualstudio.com,2026-08-13 05:45:00,2026-08-13 07:06:00,1:21:00,Productive
+User1144,Coursera,https://www.coursera.org,2026-08-13 06:00:00,2026-08-13 07:22:00,1:22:00,Productive
+User1145,ChatGPT,https://chatgpt.com,2026-08-13 06:15:00,2026-08-13 07:38:00,1:23:00,Productive
+User1146,YouTube,https://www.youtube.com,2026-08-13 06:30:00,2026-08-13 07:54:00,1:24:00,Non-Productive
+User1147,Instagram,https://www.instagram.com,2026-08-13 06:45:00,2026-08-13 08:10:00,1:25:00,Non-Productive
+User1148,Facebook,https://www.facebook.com,2026-08-13 07:00:00,2026-08-13 08:26:00,1:26:00,Non-Productive
+User1149,Netflix,https://www.netflix.com,2026-08-13 07:15:00,2026-08-13 08:42:00,1:27:00,Non-Productive
+User1150,CodeChef,https://www.codechef.com,2026-08-13 07:30:00,2026-08-13 08:58:00,1:28:00,Productive
+User1151,LeetCode,https://leetcode.com,2026-08-13 07:45:00,2026-08-13 09:14:00,1:29:00,Productive
+User1152,GitHub,https://github.com,2026-08-13 08:00:00,2026-08-13 09:30:00,1:30:00,Productive
+User1153,Visual Studio Code,https://code.visualstudio.com,2026-08-13 08:15:00,2026-08-13 09:46:00,1:31:00,Productive
+User1154,Coursera,https://www.coursera.org,2026-08-13 08:30:00,2026-08-13 10:02:00,1:32:00,Productive
+User1155,ChatGPT,https://chatgpt.com,2026-08-13 08:45:00,2026-08-13 10:18:00,1:33:00,Productive
+User1156,YouTube,https://www.youtube.com,2026-08-13 09:00:00,2026-08-13 10:34:00,1:34:00,Non-Productive
+User1157,Instagram,https://www.instagram.com,2026-08-13 09:15:00,2026-08-13 10:50:00,1:35:00,Non-Productive
+User1158,Facebook,https://www.facebook.com,2026-08-13 09:30:00,2026-08-13 11:06:00,1:36:00,Non-Productive
+User1159,Netflix,https://www.netflix.com,2026-08-13 09:45:00,2026-08-13 11:22:00,1:37:00,Non-Productive
+User1160,CodeChef,https://www.codechef.com,2026-08-13 10:00:00,2026-08-13 11:38:00,1:38:00,Productive
+User1161,LeetCode,https://leetcode.com,2026-08-13 10:15:00,2026-08-13 11:54:00,1:39:00,Productive
+User1162,GitHub,https://github.com,2026-08-13 10:30:00,2026-08-13 12:10:00,1:40:00,Productive
+User1163,Visual Studio Code,https://code.visualstudio.com,2026-08-13 10:45:00,2026-08-13 12:26:00,1:41:00,Productive
+User1164,Coursera,https://www.coursera.org,2026-08-13 11:00:00,2026-08-13 12:42:00,1:42:00,Productive
+User1165,ChatGPT,https://chatgpt.com,2026-08-13 11:15:00,2026-08-13 12:58:00,1:43:00,Productive
+User1166,YouTube,https://www.youtube.com,2026-08-13 11:30:00,2026-08-13 13:14:00,1:44:00,Non-Productive
+User1167,Instagram,https://www.instagram.com,2026-08-13 11:45:00,2026-08-13 13:30:00,1:45:00,Non-Productive
+User1168,Facebook,https://www.facebook.com,2026-08-13 12:00:00,2026-08-13 13:46:00,1:46:00,Non-Productive
+User1169,Netflix,https://www.netflix.com,2026-08-13 12:15:00,2026-08-13 14:02:00,1:47:00,Non-Productive
+User1170,CodeChef,https://www.codechef.com,2026-08-13 12:30:00,2026-08-13 14:18:00,1:48:00,Productive
+User1171,LeetCode,https://leetcode.com,2026-08-13 12:45:00,2026-08-13 14:34:00,1:49:00,Productive
+User1172,GitHub,https://github.com,2026-08-13 13:00:00,2026-08-13 14:50:00,1:50:00,Productive
+User1173,Visual Studio Code,https://code.visualstudio.com,2026-08-13 13:15:00,2026-08-13 15:06:00,1:51:00,Productive
+User1174,Coursera,https://www.coursera.org,2026-08-13 13:30:00,2026-08-13 15:22:00,1:52:00,Productive
+User1175,ChatGPT,https://chatgpt.com,2026-08-13 13:45:00,2026-08-13 15:38:00,1:53:00,Productive
+User1176,YouTube,https://www.youtube.com,2026-08-13 14:00:00,2026-08-13 15:54:00,1:54:00,Non-Productive
+User1177,Instagram,https://www.instagram.com,2026-08-13 14:15:00,2026-08-13 16:10:00,1:55:00,Non-Productive
+User1178,Facebook,https://www.facebook.com,2026-08-13 14:30:00,2026-08-13 16:26:00,1:56:00,Non-Productive
+User1179,Netflix,https://www.netflix.com,2026-08-13 14:45:00,2026-08-13 16:42:00,1:57:00,Non-Productive
+User1180,CodeChef,https://www.codechef.com,2026-08-13 15:00:00,2026-08-13 16:58:00,1:58:00,Productive
+User1181,LeetCode,https://leetcode.com,2026-08-13 15:15:00,2026-08-13 17:14:00,1:59:00,Productive
+User1182,GitHub,https://github.com,2026-08-13 15:30:00,2026-08-13 17:30:00,2:00:00,Productive
+User1183,Visual Studio Code,https://code.visualstudio.com,2026-08-13 15:45:00,2026-08-13 16:15:00,0:30:00,Productive
+User1184,Coursera,https://www.coursera.org,2026-08-13 16:00:00,2026-08-13 16:31:00,0:31:00,Productive
+User1185,ChatGPT,https://chatgpt.com,2026-08-13 16:15:00,2026-08-13 16:47:00,0:32:00,Productive
+User1186,YouTube,https://www.youtube.com,2026-08-13 16:30:00,2026-08-13 17:03:00,0:33:00,Non-Productive
+User1187,Instagram,https://www.instagram.com,2026-08-13 16:45:00,2026-08-13 17:19:00,0:34:00,Non-Productive
+User1188,Facebook,https://www.facebook.com,2026-08-13 17:00:00,2026-08-13 17:35:00,0:35:00,Non-Productive
+User1189,Netflix,https://www.netflix.com,2026-08-13 17:15:00,2026-08-13 17:51:00,0:36:00,Non-Productive
+User1190,CodeChef,https://www.codechef.com,2026-08-13 17:30:00,2026-08-13 18:07:00,0:37:00,Productive
+User1191,LeetCode,https://leetcode.com,2026-08-13 17:45:00,2026-08-13 18:23:00,0:38:00,Productive
+User1192,GitHub,https://github.com,2026-08-13 18:00:00,2026-08-13 18:39:00,0:39:00,Productive
+User1193,Visual Studio Code,https://code.visualstudio.com,2026-08-13 18:15:00,2026-08-13 18:55:00,0:40:00,Productive
+User1194,Coursera,https://www.coursera.org,2026-08-13 18:30:00,2026-08-13 19:11:00,0:41:00,Productive
+User1195,ChatGPT,https://chatgpt.com,2026-08-13 18:45:00,2026-08-13 19:27:00,0:42:00,Productive
+User1196,YouTube,https://www.youtube.com,2026-08-13 19:00:00,2026-08-13 19:43:00,0:43:00,Non-Productive
+User1197,Instagram,https://www.instagram.com,2026-08-13 19:15:00,2026-08-13 19:59:00,0:44:00,Non-Productive
+User1198,Facebook,https://www.facebook.com,2026-08-13 19:30:00,2026-08-13 20:15:00,0:45:00,Non-Productive
+User1199,Netflix,https://www.netflix.com,2026-08-13 19:45:00,2026-08-13 20:31:00,0:46:00,Non-Productive
+User1200,CodeChef,https://www.codechef.com,2026-08-13 20:00:00,2026-08-13 20:47:00,0:47:00,Productive
+User1201,LeetCode,https://leetcode.com,2026-08-13 20:15:00,2026-08-13 21:03:00,0:48:00,Productive
+User1202,GitHub,https://github.com,2026-08-13 20:30:00,2026-08-13 21:19:00,0:49:00,Productive
+User1203,Visual Studio Code,https://code.visualstudio.com,2026-08-13 20:45:00,2026-08-13 21:35:00,0:50:00,Productive
+User1204,Coursera,https://www.coursera.org,2026-08-13 21:00:00,2026-08-13 21:51:00,0:51:00,Productive
+User1205,ChatGPT,https://chatgpt.com,2026-08-13 21:15:00,2026-08-13 22:07:00,0:52:00,Productive
+User1206,YouTube,https://www.youtube.com,2026-08-13 21:30:00,2026-08-13 22:23:00,0:53:00,Non-Productive
+User1207,Instagram,https://www.instagram.com,2026-08-13 21:45:00,2026-08-13 22:39:00,0:54:00,Non-Productive
+User1208,Facebook,https://www.facebook.com,2026-08-13 22:00:00,2026-08-13 22:55:00,0:55:00,Non-Productive
+User1209,Netflix,https://www.netflix.com,2026-08-13 22:15:00,2026-08-13 23:11:00,0:56:00,Non-Productive
+User1210,CodeChef,https://www.codechef.com,2026-08-13 22:30:00,2026-08-13 23:27:00,0:57:00,Productive
+User1211,LeetCode,https://leetcode.com,2026-08-13 22:45:00,2026-08-13 23:43:00,0:58:00,Productive
+User1212,GitHub,https://github.com,2026-08-13 23:00:00,2026-08-13 23:59:00,0:59:00,Productive
+User1213,Visual Studio Code,https://code.visualstudio.com,2026-08-13 23:15:00,2026-08-14 00:15:00,1:00:00,Productive
+User1214,Coursera,https://www.coursera.org,2026-08-13 23:30:00,2026-08-14 00:31:00,1:01:00,Productive
+User1215,ChatGPT,https://chatgpt.com,2026-08-13 23:45:00,2026-08-14 00:47:00,1:02:00,Productive
+User1216,YouTube,https://www.youtube.com,2026-08-14 00:00:00,2026-08-14 01:03:00,1:03:00,Non-Productive
+User1217,Instagram,https://www.instagram.com,2026-08-14 00:15:00,2026-08-14 01:19:00,1:04:00,Non-Productive
+User1218,Facebook,https://www.facebook.com,2026-08-14 00:30:00,2026-08-14 01:35:00,1:05:00,Non-Productive
+User1219,Netflix,https://www.netflix.com,2026-08-14 00:45:00,2026-08-14 01:51:00,1:06:00,Non-Productive
+User1220,CodeChef,https://www.codechef.com,2026-08-14 01:00:00,2026-08-14 02:07:00,1:07:00,Productive
+User1221,LeetCode,https://leetcode.com,2026-08-14 01:15:00,2026-08-14 02:23:00,1:08:00,Productive
+User1222,GitHub,https://github.com,2026-08-14 01:30:00,2026-08-14 02:39:00,1:09:00,Productive
+User1223,Visual Studio Code,https://code.visualstudio.com,2026-08-14 01:45:00,2026-08-14 02:55:00,1:10:00,Productive
+User1224,Coursera,https://www.coursera.org,2026-08-14 02:00:00,2026-08-14 03:11:00,1:11:00,Productive
+User1225,ChatGPT,https://chatgpt.com,2026-08-14 02:15:00,2026-08-14 03:27:00,1:12:00,Productive
+User1226,YouTube,https://www.youtube.com,2026-08-14 02:30:00,2026-08-14 03:43:00,1:13:00,Non-Productive
+User1227,Instagram,https://www.instagram.com,2026-08-14 02:45:00,2026-08-14 03:59:00,1:14:00,Non-Productive
+User1228,Facebook,https://www.facebook.com,2026-08-14 03:00:00,2026-08-14 04:15:00,1:15:00,Non-Productive
+User1229,Netflix,https://www.netflix.com,2026-08-14 03:15:00,2026-08-14 04:31:00,1:16:00,Non-Productive
+User1230,CodeChef,https://www.codechef.com,2026-08-14 03:30:00,2026-08-14 04:47:00,1:17:00,Productive
+User1231,LeetCode,https://leetcode.com,2026-08-14 03:45:00,2026-08-14 05:03:00,1:18:00,Productive
+User1232,GitHub,https://github.com,2026-08-14 04:00:00,2026-08-14 05:19:00,1:19:00,Productive
+User1233,Visual Studio Code,https://code.visualstudio.com,2026-08-14 04:15:00,2026-08-14 05:35:00,1:20:00,Productive
+User1234,Coursera,https://www.coursera.org,2026-08-14 04:30:00,2026-08-14 05:51:00,1:21:00,Productive
+User1235,ChatGPT,https://chatgpt.com,2026-08-14 04:45:00,2026-08-14 06:07:00,1:22:00,Productive
+User1236,YouTube,https://www.youtube.com,2026-08-14 05:00:00,2026-08-14 06:23:00,1:23:00,Non-Productive
+User1237,Instagram,https://www.instagram.com,2026-08-14 05:15:00,2026-08-14 06:39:00,1:24:00,Non-Productive
+User1238,Facebook,https://www.facebook.com,2026-08-14 05:30:00,2026-08-14 06:55:00,1:25:00,Non-Productive
+User1239,Netflix,https://www.netflix.com,2026-08-14 05:45:00,2026-08-14 07:11:00,1:26:00,Non-Productive
+User1240,CodeChef,https://www.codechef.com,2026-08-14 06:00:00,2026-08-14 07:27:00,1:27:00,Productive
+User1241,LeetCode,https://leetcode.com,2026-08-14 06:15:00,2026-08-14 07:43:00,1:28:00,Productive
+User1242,GitHub,https://github.com,2026-08-14 06:30:00,2026-08-14 07:59:00,1:29:00,Productive
+User1243,Visual Studio Code,https://code.visualstudio.com,2026-08-14 06:45:00,2026-08-14 08:15:00,1:30:00,Productive
+User1244,Coursera,https://www.coursera.org,2026-08-14 07:00:00,2026-08-14 08:31:00,1:31:00,Productive
+User1245,ChatGPT,https://chatgpt.com,2026-08-14 07:15:00,2026-08-14 08:47:00,1:32:00,Productive
+User1246,YouTube,https://www.youtube.com,2026-08-14 07:30:00,2026-08-14 09:03:00,1:33:00,Non-Productive
+User1247,Instagram,https://www.instagram.com,2026-08-14 07:45:00,2026-08-14 09:19:00,1:34:00,Non-Productive
+User1248,Facebook,https://www.facebook.com,2026-08-14 08:00:00,2026-08-14 09:35:00,1:35:00,Non-Productive
+User1249,Netflix,https://www.netflix.com,2026-08-14 08:15:00,2026-08-14 09:51:00,1:36:00,Non-Productive
+User1250,CodeChef,https://www.codechef.com,2026-08-14 08:30:00,2026-08-14 10:07:00,1:37:00,Productive
+User1251,LeetCode,https://leetcode.com,2026-08-14 08:45:00,2026-08-14 10:23:00,1:38:00,Productive
+User1252,GitHub,https://github.com,2026-08-14 09:00:00,2026-08-14 10:39:00,1:39:00,Productive
+User1253,Visual Studio Code,https://code.visualstudio.com,2026-08-14 09:15:00,2026-08-14 10:55:00,1:40:00,Productive
+User1254,Coursera,https://www.coursera.org,2026-08-14 09:30:00,2026-08-14 11:11:00,1:41:00,Productive
+User1255,ChatGPT,https://chatgpt.com,2026-08-14 09:45:00,2026-08-14 11:27:00,1:42:00,Productive
+User1256,YouTube,https://www.youtube.com,2026-08-14 10:00:00,2026-08-14 11:43:00,1:43:00,Non-Productive
+User1257,Instagram,https://www.instagram.com,2026-08-14 10:15:00,2026-08-14 11:59:00,1:44:00,Non-Productive
+User1258,Facebook,https://www.facebook.com,2026-08-14 10:30:00,2026-08-14 12:15:00,1:45:00,Non-Productive
+User1259,Netflix,https://www.netflix.com,2026-08-14 10:45:00,2026-08-14 12:31:00,1:46:00,Non-Productive
+User1260,CodeChef,https://www.codechef.com,2026-08-14 11:00:00,2026-08-14 12:47:00,1:47:00,Productive
+User1261,LeetCode,https://leetcode.com,2026-08-14 11:15:00,2026-08-14 13:03:00,1:48:00,Productive
+User1262,GitHub,https://github.com,2026-08-14 11:30:00,2026-08-14 13:19:00,1:49:00,Productive
+User1263,Visual Studio Code,https://code.visualstudio.com,2026-08-14 11:45:00,2026-08-14 13:35:00,1:50:00,Productive
+User1264,Coursera,https://www.coursera.org,2026-08-14 12:00:00,2026-08-14 13:51:00,1:51:00,Productive
+User1265,ChatGPT,https://chatgpt.com,2026-08-14 12:15:00,2026-08-14 14:07:00,1:52:00,Productive
+User1266,YouTube,https://www.youtube.com,2026-08-14 12:30:00,2026-08-14 14:23:00,1:53:00,Non-Productive
+User1267,Instagram,https://www.instagram.com,2026-08-14 12:45:00,2026-08-14 14:39:00,1:54:00,Non-Productive
+User1268,Facebook,https://www.facebook.com,2026-08-14 13:00:00,2026-08-14 14:55:00,1:55:00,Non-Productive
+User1269,Netflix,https://www.netflix.com,2026-08-14 13:15:00,2026-08-14 15:11:00,1:56:00,Non-Productive
+User1270,CodeChef,https://www.codechef.com,2026-08-14 13:30:00,2026-08-14 15:27:00,1:57:00,Productive
+User1271,LeetCode,https://leetcode.com,2026-08-14 13:45:00,2026-08-14 15:43:00,1:58:00,Productive
+User1272,GitHub,https://github.com,2026-08-14 14:00:00,2026-08-14 15:59:00,1:59:00,Productive
+User1273,Visual Studio Code,https://code.visualstudio.com,2026-08-14 14:15:00,2026-08-14 16:15:00,2:00:00,Productive
+User1274,Coursera,https://www.coursera.org,2026-08-14 14:30:00,2026-08-14 15:00:00,0:30:00,Productive
+User1275,ChatGPT,https://chatgpt.com,2026-08-14 14:45:00,2026-08-14 15:16:00,0:31:00,Productive
+User1276,YouTube,https://www.youtube.com,2026-08-14 15:00:00,2026-08-14 15:32:00,0:32:00,Non-Productive
+User1277,Instagram,https://www.instagram.com,2026-08-14 15:15:00,2026-08-14 15:48:00,0:33:00,Non-Productive
+User1278,Facebook,https://www.facebook.com,2026-08-14 15:30:00,2026-08-14 16:04:00,0:34:00,Non-Productive
+User1279,Netflix,https://www.netflix.com,2026-08-14 15:45:00,2026-08-14 16:20:00,0:35:00,Non-Productive
+User1280,CodeChef,https://www.codechef.com,2026-08-14 16:00:00,2026-08-14 16:36:00,0:36:00,Productive
+User1281,LeetCode,https://leetcode.com,2026-08-14 16:15:00,2026-08-14 16:52:00,0:37:00,Productive
+User1282,GitHub,https://github.com,2026-08-14 16:30:00,2026-08-14 17:08:00,0:38:00,Productive
+User1283,Visual Studio Code,https://code.visualstudio.com,2026-08-14 16:45:00,2026-08-14 17:24:00,0:39:00,Productive
+User1284,Coursera,https://www.coursera.org,2026-08-14 17:00:00,2026-08-14 17:40:00,0:40:00,Productive
+User1285,ChatGPT,https://chatgpt.com,2026-08-14 17:15:00,2026-08-14 17:56:00,0:41:00,Productive
+User1286,YouTube,https://www.youtube.com,2026-08-14 17:30:00,2026-08-14 18:12:00,0:42:00,Non-Productive
+User1287,Instagram,https://www.instagram.com,2026-08-14 17:45:00,2026-08-14 18:28:00,0:43:00,Non-Productive
+User1288,Facebook,https://www.facebook.com,2026-08-14 18:00:00,2026-08-14 18:44:00,0:44:00,Non-Productive
+User1289,Netflix,https://www.netflix.com,2026-08-14 18:15:00,2026-08-14 19:00:00,0:45:00,Non-Productive
+User1290,CodeChef,https://www.codechef.com,2026-08-14 18:30:00,2026-08-14 19:16:00,0:46:00,Productive
+User1291,LeetCode,https://leetcode.com,2026-08-14 18:45:00,2026-08-14 19:32:00,0:47:00,Productive
+User1292,GitHub,https://github.com,2026-08-14 19:00:00,2026-08-14 19:48:00,0:48:00,Productive
+User1293,Visual Studio Code,https://code.visualstudio.com,2026-08-14 19:15:00,2026-08-14 20:04:00,0:49:00,Productive
+User1294,Coursera,https://www.coursera.org,2026-08-14 19:30:00,2026-08-14 20:20:00,0:50:00,Productive
+User1295,ChatGPT,https://chatgpt.com,2026-08-14 19:45:00,2026-08-14 20:36:00,0:51:00,Productive
+User1296,YouTube,https://www.youtube.com,2026-08-14 20:00:00,2026-08-14 20:52:00,0:52:00,Non-Productive
+User1297,Instagram,https://www.instagram.com,2026-08-14 20:15:00,2026-08-14 21:08:00,0:53:00,Non-Productive
+User1298,Facebook,https://www.facebook.com,2026-08-14 20:30:00,2026-08-14 21:24:00,0:54:00,Non-Productive
+User1299,Netflix,https://www.netflix.com,2026-08-14 20:45:00,2026-08-14 21:40:00,0:55:00,Non-Productive
+User1300,CodeChef,https://www.codechef.com,2026-08-14 21:00:00,2026-08-14 21:56:00,0:56:00,Productive
+User1301,LeetCode,https://leetcode.com,2026-08-14 21:15:00,2026-08-14 22:12:00,0:57:00,Productive
+User1302,GitHub,https://github.com,2026-08-14 21:30:00,2026-08-14 22:28:00,0:58:00,Productive
+User1303,Visual Studio Code,https://code.visualstudio.com,2026-08-14 21:45:00,2026-08-14 22:44:00,0:59:00,Productive
+User1304,Coursera,https://www.coursera.org,2026-08-14 22:00:00,2026-08-14 23:00:00,1:00:00,Productive
+User1305,ChatGPT,https://chatgpt.com,2026-08-14 22:15:00,2026-08-14 23:16:00,1:01:00,Productive
+User1306,YouTube,https://www.youtube.com,2026-08-14 22:30:00,2026-08-14 23:32:00,1:02:00,Non-Productive
+User1307,Instagram,https://www.instagram.com,2026-08-14 22:45:00,2026-08-14 23:48:00,1:03:00,Non-Productive
+User1308,Facebook,https://www.facebook.com,2026-08-14 23:00:00,2026-08-15 00:04:00,1:04:00,Non-Productive
+User1309,Netflix,https://www.netflix.com,2026-08-14 23:15:00,2026-08-15 00:20:00,1:05:00,Non-Productive
+User1310,CodeChef,https://www.codechef.com,2026-08-14 23:30:00,2026-08-15 00:36:00,1:06:00,Productive
+User1311,LeetCode,https://leetcode.com,2026-08-14 23:45:00,2026-08-15 00:52:00,1:07:00,Productive
+User1312,GitHub,https://github.com,2026-08-15 00:00:00,2026-08-15 01:08:00,1:08:00,Productive
+User1313,Visual Studio Code,https://code.visualstudio.com,2026-08-15 00:15:00,2026-08-15 01:24:00,1:09:00,Productive
+User1314,Coursera,https://www.coursera.org,2026-08-15 00:30:00,2026-08-15 01:40:00,1:10:00,Productive
+User1315,ChatGPT,https://chatgpt.com,2026-08-15 00:45:00,2026-08-15 01:56:00,1:11:00,Productive
+User1316,YouTube,https://www.youtube.com,2026-08-15 01:00:00,2026-08-15 02:12:00,1:12:00,Non-Productive
+User1317,Instagram,https://www.instagram.com,2026-08-15 01:15:00,2026-08-15 02:28:00,1:13:00,Non-Productive
+User1318,Facebook,https://www.facebook.com,2026-08-15 01:30:00,2026-08-15 02:44:00,1:14:00,Non-Productive
+User1319,Netflix,https://www.netflix.com,2026-08-15 01:45:00,2026-08-15 03:00:00,1:15:00,Non-Productive
+User1320,CodeChef,https://www.codechef.com,2026-08-15 02:00:00,2026-08-15 03:16:00,1:16:00,Productive
+User1321,LeetCode,https://leetcode.com,2026-08-15 02:15:00,2026-08-15 03:32:00,1:17:00,Productive
+User1322,GitHub,https://github.com,2026-08-15 02:30:00,2026-08-15 03:48:00,1:18:00,Productive
+User1323,Visual Studio Code,https://code.visualstudio.com,2026-08-15 02:45:00,2026-08-15 04:04:00,1:19:00,Productive
+User1324,Coursera,https://www.coursera.org,2026-08-15 03:00:00,2026-08-15 04:20:00,1:20:00,Productive
+User1325,ChatGPT,https://chatgpt.com,2026-08-15 03:15:00,2026-08-15 04:36:00,1:21:00,Productive
+User1326,YouTube,https://www.youtube.com,2026-08-15 03:30:00,2026-08-15 04:52:00,1:22:00,Non-Productive
+User1327,Instagram,https://www.instagram.com,2026-08-15 03:45:00,2026-08-15 05:08:00,1:23:00,Non-Productive
+User1328,Facebook,https://www.facebook.com,2026-08-15 04:00:00,2026-08-15 05:24:00,1:24:00,Non-Productive
+User1329,Netflix,https://www.netflix.com,2026-08-15 04:15:00,2026-08-15 05:40:00,1:25:00,Non-Productive
+User1330,CodeChef,https://www.codechef.com,2026-08-15 04:30:00,2026-08-15 05:56:00,1:26:00,Productive
+User1331,LeetCode,https://leetcode.com,2026-08-15 04:45:00,2026-08-15 06:12:00,1:27:00,Productive
+User1332,GitHub,https://github.com,2026-08-15 05:00:00,2026-08-15 06:28:00,1:28:00,Productive
+User1333,Visual Studio Code,https://code.visualstudio.com,2026-08-15 05:15:00,2026-08-15 06:44:00,1:29:00,Productive
+User1334,Coursera,https://www.coursera.org,2026-08-15 05:30:00,2026-08-15 07:00:00,1:30:00,Productive
+User1335,ChatGPT,https://chatgpt.com,2026-08-15 05:45:00,2026-08-15 07:16:00,1:31:00,Productive
+User1336,YouTube,https://www.youtube.com,2026-08-15 06:00:00,2026-08-15 07:32:00,1:32:00,Non-Productive
+User1337,Instagram,https://www.instagram.com,2026-08-15 06:15:00,2026-08-15 07:48:00,1:33:00,Non-Productive
+User1338,Facebook,https://www.facebook.com,2026-08-15 06:30:00,2026-08-15 08:04:00,1:34:00,Non-Productive
+User1339,Netflix,https://www.netflix.com,2026-08-15 06:45:00,2026-08-15 08:20:00,1:35:00,Non-Productive
+User1340,CodeChef,https://www.codechef.com,2026-08-15 07:00:00,2026-08-15 08:36:00,1:36:00,Productive
+User1341,LeetCode,https://leetcode.com,2026-08-15 07:15:00,2026-08-15 08:52:00,1:37:00,Productive
+User1342,GitHub,https://github.com,2026-08-15 07:30:00,2026-08-15 09:08:00,1:38:00,Productive
+User1343,Visual Studio Code,https://code.visualstudio.com,2026-08-15 07:45:00,2026-08-15 09:24:00,1:39:00,Productive
+User1344,Coursera,https://www.coursera.org,2026-08-15 08:00:00,2026-08-15 09:40:00,1:40:00,Productive
+User1345,ChatGPT,https://chatgpt.com,2026-08-15 08:15:00,2026-08-15 09:56:00,1:41:00,Productive
+User1346,YouTube,https://www.youtube.com,2026-08-15 08:30:00,2026-08-15 10:12:00,1:42:00,Non-Productive
+User1347,Instagram,https://www.instagram.com,2026-08-15 08:45:00,2026-08-15 10:28:00,1:43:00,Non-Productive
+User1348,Facebook,https://www.facebook.com,2026-08-15 09:00:00,2026-08-15 10:44:00,1:44:00,Non-Productive
+User1349,Netflix,https://www.netflix.com,2026-08-15 09:15:00,2026-08-15 11:00:00,1:45:00,Non-Productive
+User1350,CodeChef,https://www.codechef.com,2026-08-15 09:30:00,2026-08-15 11:16:00,1:46:00,Productive
+User1351,LeetCode,https://leetcode.com,2026-08-15 09:45:00,2026-08-15 11:32:00,1:47:00,Productive
+User1352,GitHub,https://github.com,2026-08-15 10:00:00,2026-08-15 11:48:00,1:48:00,Productive
+User1353,Visual Studio Code,https://code.visualstudio.com,2026-08-15 10:15:00,2026-08-15 12:04:00,1:49:00,Productive
+User1354,Coursera,https://www.coursera.org,2026-08-15 10:30:00,2026-08-15 12:20:00,1:50:00,Productive
+User1355,ChatGPT,https://chatgpt.com,2026-08-15 10:45:00,2026-08-15 12:36:00,1:51:00,Productive
+User1356,YouTube,https://www.youtube.com,2026-08-15 11:00:00,2026-08-15 12:52:00,1:52:00,Non-Productive
+User1357,Instagram,https://www.instagram.com,2026-08-15 11:15:00,2026-08-15 13:08:00,1:53:00,Non-Productive
+User1358,Facebook,https://www.facebook.com,2026-08-15 11:30:00,2026-08-15 13:24:00,1:54:00,Non-Productive
+User1359,Netflix,https://www.netflix.com,2026-08-15 11:45:00,2026-08-15 13:40:00,1:55:00,Non-Productive
+User1360,CodeChef,https://www.codechef.com,2026-08-15 12:00:00,2026-08-15 13:56:00,1:56:00,Productive
+User1361,LeetCode,https://leetcode.com,2026-08-15 12:15:00,2026-08-15 14:12:00,1:57:00,Productive
+User1362,GitHub,https://github.com,2026-08-15 12:30:00,2026-08-15 14:28:00,1:58:00,Productive
+User1363,Visual Studio Code,https://code.visualstudio.com,2026-08-15 12:45:00,2026-08-15 14:44:00,1:59:00,Productive
+User1364,Coursera,https://www.coursera.org,2026-08-15 13:00:00,2026-08-15 15:00:00,2:00:00,Productive
+User1365,ChatGPT,https://chatgpt.com,2026-08-15 13:15:00,2026-08-15 13:45:00,0:30:00,Productive
+User1366,YouTube,https://www.youtube.com,2026-08-15 13:30:00,2026-08-15 14:01:00,0:31:00,Non-Productive
+User1367,Instagram,https://www.instagram.com,2026-08-15 13:45:00,2026-08-15 14:17:00,0:32:00,Non-Productive
+User1368,Facebook,https://www.facebook.com,2026-08-15 14:00:00,2026-08-15 14:33:00,0:33:00,Non-Productive
+User1369,Netflix,https://www.netflix.com,2026-08-15 14:15:00,2026-08-15 14:49:00,0:34:00,Non-Productive
+User1370,CodeChef,https://www.codechef.com,2026-08-15 14:30:00,2026-08-15 15:05:00,0:35:00,Productive
+User1371,LeetCode,https://leetcode.com,2026-08-15 14:45:00,2026-08-15 15:21:00,0:36:00,Productive
+User1372,GitHub,https://github.com,2026-08-15 15:00:00,2026-08-15 15:37:00,0:37:00,Productive
+User1373,Visual Studio Code,https://code.visualstudio.com,2026-08-15 15:15:00,2026-08-15 15:53:00,0:38:00,Productive
+User1374,Coursera,https://www.coursera.org,2026-08-15 15:30:00,2026-08-15 16:09:00,0:39:00,Productive
+User1375,ChatGPT,https://chatgpt.com,2026-08-15 15:45:00,2026-08-15 16:25:00,0:40:00,Productive
+User1376,YouTube,https://www.youtube.com,2026-08-15 16:00:00,2026-08-15 16:41:00,0:41:00,Non-Productive
+User1377,Instagram,https://www.instagram.com,2026-08-15 16:15:00,2026-08-15 16:57:00,0:42:00,Non-Productive
+User1378,Facebook,https://www.facebook.com,2026-08-15 16:30:00,2026-08-15 17:13:00,0:43:00,Non-Productive
+User1379,Netflix,https://www.netflix.com,2026-08-15 16:45:00,2026-08-15 17:29:00,0:44:00,Non-Productive
+User1380,CodeChef,https://www.codechef.com,2026-08-15 17:00:00,2026-08-15 17:45:00,0:45:00,Productive
+User1381,LeetCode,https://leetcode.com,2026-08-15 17:15:00,2026-08-15 18:01:00,0:46:00,Productive
+User1382,GitHub,https://github.com,2026-08-15 17:30:00,2026-08-15 18:17:00,0:47:00,Productive
+User1383,Visual Studio Code,https://code.visualstudio.com,2026-08-15 17:45:00,2026-08-15 18:33:00,0:48:00,Productive
+User1384,Coursera,https://www.coursera.org,2026-08-15 18:00:00,2026-08-15 18:49:00,0:49:00,Productive
+User1385,ChatGPT,https://chatgpt.com,2026-08-15 18:15:00,2026-08-15 19:05:00,0:50:00,Productive
+User1386,YouTube,https://www.youtube.com,2026-08-15 18:30:00,2026-08-15 19:21:00,0:51:00,Non-Productive
+User1387,Instagram,https://www.instagram.com,2026-08-15 18:45:00,2026-08-15 19:37:00,0:52:00,Non-Productive
+User1388,Facebook,https://www.facebook.com,2026-08-15 19:00:00,2026-08-15 19:53:00,0:53:00,Non-Productive
+User1389,Netflix,https://www.netflix.com,2026-08-15 19:15:00,2026-08-15 20:09:00,0:54:00,Non-Productive
+User1390,CodeChef,https://www.codechef.com,2026-08-15 19:30:00,2026-08-15 20:25:00,0:55:00,Productive
+User1391,LeetCode,https://leetcode.com,2026-08-15 19:45:00,2026-08-15 20:41:00,0:56:00,Productive
+User1392,GitHub,https://github.com,2026-08-15 20:00:00,2026-08-15 20:57:00,0:57:00,Productive
+User1393,Visual Studio Code,https://code.visualstudio.com,2026-08-15 20:15:00,2026-08-15 21:13:00,0:58:00,Productive
+User1394,Coursera,https://www.coursera.org,2026-08-15 20:30:00,2026-08-15 21:29:00,0:59:00,Productive
+User1395,ChatGPT,https://chatgpt.com,2026-08-15 20:45:00,2026-08-15 21:45:00,1:00:00,Productive
+User1396,YouTube,https://www.youtube.com,2026-08-15 21:00:00,2026-08-15 22:01:00,1:01:00,Non-Productive
+User1397,Instagram,https://www.instagram.com,2026-08-15 21:15:00,2026-08-15 22:17:00,1:02:00,Non-Productive
+User1398,Facebook,https://www.facebook.com,2026-08-15 21:30:00,2026-08-15 22:33:00,1:03:00,Non-Productive
+User1399,Netflix,https://www.netflix.com,2026-08-15 21:45:00,2026-08-15 22:49:00,1:04:00,Non-Productive
+User1400,CodeChef,https://www.codechef.com,2026-08-15 22:00:00,2026-08-15 23:05:00,1:05:00,Productive
+User1401,LeetCode,https://leetcode.com,2026-08-15 22:15:00,2026-08-15 23:21:00,1:06:00,Productive
+User1402,GitHub,https://github.com,2026-08-15 22:30:00,2026-08-15 23:37:00,1:07:00,Productive
+User1403,Visual Studio Code,https://code.visualstudio.com,2026-08-15 22:45:00,2026-08-15 23:53:00,1:08:00,Productive
+User1404,Coursera,https://www.coursera.org,2026-08-15 23:00:00,2026-08-16 00:09:00,1:09:00,Productive
+User1405,ChatGPT,https://chatgpt.com,2026-08-15 23:15:00,2026-08-16 00:25:00,1:10:00,Productive
+User1406,YouTube,https://www.youtube.com,2026-08-15 23:30:00,2026-08-16 00:41:00,1:11:00,Non-Productive
+User1407,Instagram,https://www.instagram.com,2026-08-15 23:45:00,2026-08-16 00:57:00,1:12:00,Non-Productive
+User1408,Facebook,https://www.facebook.com,2026-08-16 00:00:00,2026-08-16 01:13:00,1:13:00,Non-Productive
+User1409,Netflix,https://www.netflix.com,2026-08-16 00:15:00,2026-08-16 01:29:00,1:14:00,Non-Productive
+User1410,CodeChef,https://www.codechef.com,2026-08-16 00:30:00,2026-08-16 01:45:00,1:15:00,Productive
+User1411,LeetCode,https://leetcode.com,2026-08-16 00:45:00,2026-08-16 02:01:00,1:16:00,Productive
+User1412,GitHub,https://github.com,2026-08-16 01:00:00,2026-08-16 02:17:00,1:17:00,Productive
+User1413,Visual Studio Code,https://code.visualstudio.com,2026-08-16 01:15:00,2026-08-16 02:33:00,1:18:00,Productive
+User1414,Coursera,https://www.coursera.org,2026-08-16 01:30:00,2026-08-16 02:49:00,1:19:00,Productive
+User1415,ChatGPT,https://chatgpt.com,2026-08-16 01:45:00,2026-08-16 03:05:00,1:20:00,Productive
+User1416,YouTube,https://www.youtube.com,2026-08-16 02:00:00,2026-08-16 03:21:00,1:21:00,Non-Productive
+User1417,Instagram,https://www.instagram.com,2026-08-16 02:15:00,2026-08-16 03:37:00,1:22:00,Non-Productive
+User1418,Facebook,https://www.facebook.com,2026-08-16 02:30:00,2026-08-16 03:53:00,1:23:00,Non-Productive
+User1419,Netflix,https://www.netflix.com,2026-08-16 02:45:00,2026-08-16 04:09:00,1:24:00,Non-Productive
+User1420,CodeChef,https://www.codechef.com,2026-08-16 03:00:00,2026-08-16 04:25:00,1:25:00,Productive
+User1421,LeetCode,https://leetcode.com,2026-08-16 03:15:00,2026-08-16 04:41:00,1:26:00,Productive
+User1422,GitHub,https://github.com,2026-08-16 03:30:00,2026-08-16 04:57:00,1:27:00,Productive
+User1423,Visual Studio Code,https://code.visualstudio.com,2026-08-16 03:45:00,2026-08-16 05:13:00,1:28:00,Productive
+User1424,Coursera,https://www.coursera.org,2026-08-16 04:00:00,2026-08-16 05:29:00,1:29:00,Productive
+User1425,ChatGPT,https://chatgpt.com,2026-08-16 04:15:00,2026-08-16 05:45:00,1:30:00,Productive
+User1426,YouTube,https://www.youtube.com,2026-08-16 04:30:00,2026-08-16 06:01:00,1:31:00,Non-Productive
+User1427,Instagram,https://www.instagram.com,2026-08-16 04:45:00,2026-08-16 06:17:00,1:32:00,Non-Productive
+User1428,Facebook,https://www.facebook.com,2026-08-16 05:00:00,2026-08-16 06:33:00,1:33:00,Non-Productive
+User1429,Netflix,https://www.netflix.com,2026-08-16 05:15:00,2026-08-16 06:49:00,1:34:00,Non-Productive
+User1430,CodeChef,https://www.codechef.com,2026-08-16 05:30:00,2026-08-16 07:05:00,1:35:00,Productive
+User1431,LeetCode,https://leetcode.com,2026-08-16 05:45:00,2026-08-16 07:21:00,1:36:00,Productive
+User1432,GitHub,https://github.com,2026-08-16 06:00:00,2026-08-16 07:37:00,1:37:00,Productive
+User1433,Visual Studio Code,https://code.visualstudio.com,2026-08-16 06:15:00,2026-08-16 07:53:00,1:38:00,Productive
+User1434,Coursera,https://www.coursera.org,2026-08-16 06:30:00,2026-08-16 08:09:00,1:39:00,Productive
+User1435,ChatGPT,https://chatgpt.com,2026-08-16 06:45:00,2026-08-16 08:25:00,1:40:00,Productive
+User1436,YouTube,https://www.youtube.com,2026-08-16 07:00:00,2026-08-16 08:41:00,1:41:00,Non-Productive
+User1437,Instagram,https://www.instagram.com,2026-08-16 07:15:00,2026-08-16 08:57:00,1:42:00,Non-Productive
+User1438,Facebook,https://www.facebook.com,2026-08-16 07:30:00,2026-08-16 09:13:00,1:43:00,Non-Productive
+User1439,Netflix,https://www.netflix.com,2026-08-16 07:45:00,2026-08-16 09:29:00,1:44:00,Non-Productive
+User1440,CodeChef,https://www.codechef.com,2026-08-16 08:00:00,2026-08-16 09:45:00,1:45:00,Productive
+User1441,LeetCode,https://leetcode.com,2026-08-16 08:15:00,2026-08-16 10:01:00,1:46:00,Productive
+User1442,GitHub,https://github.com,2026-08-16 08:30:00,2026-08-16 10:17:00,1:47:00,Productive
+User1443,Visual Studio Code,https://code.visualstudio.com,2026-08-16 08:45:00,2026-08-16 10:33:00,1:48:00,Productive
+User1444,Coursera,https://www.coursera.org,2026-08-16 09:00:00,2026-08-16 10:49:00,1:49:00,Productive
+User1445,ChatGPT,https://chatgpt.com,2026-08-16 09:15:00,2026-08-16 11:05:00,1:50:00,Productive
+User1446,YouTube,https://www.youtube.com,2026-08-16 09:30:00,2026-08-16 11:21:00,1:51:00,Non-Productive
+User1447,Instagram,https://www.instagram.com,2026-08-16 09:45:00,2026-08-16 11:37:00,1:52:00,Non-Productive
+User1448,Facebook,https://www.facebook.com,2026-08-16 10:00:00,2026-08-16 11:53:00,1:53:00,Non-Productive
+User1449,Netflix,https://www.netflix.com,2026-08-16 10:15:00,2026-08-16 12:09:00,1:54:00,Non-Productive
+User1450,CodeChef,https://www.codechef.com,2026-08-16 10:30:00,2026-08-16 12:25:00,1:55:00,Productive
+User1451,LeetCode,https://leetcode.com,2026-08-16 10:45:00,2026-08-16 12:41:00,1:56:00,Productive
+User1452,GitHub,https://github.com,2026-08-16 11:00:00,2026-08-16 12:57:00,1:57:00,Productive
+User1453,Visual Studio Code,https://code.visualstudio.com,2026-08-16 11:15:00,2026-08-16 13:13:00,1:58:00,Productive
+User1454,Coursera,https://www.coursera.org,2026-08-16 11:30:00,2026-08-16 13:29:00,1:59:00,Productive
+User1455,ChatGPT,https://chatgpt.com,2026-08-16 11:45:00,2026-08-16 13:45:00,2:00:00,Productive
+User1456,YouTube,https://www.youtube.com,2026-08-16 12:00:00,2026-08-16 12:30:00,0:30:00,Non-Productive
+User1457,Instagram,https://www.instagram.com,2026-08-16 12:15:00,2026-08-16 12:46:00,0:31:00,Non-Productive
+User1458,Facebook,https://www.facebook.com,2026-08-16 12:30:00,2026-08-16 13:02:00,0:32:00,Non-Productive
+User1459,Netflix,https://www.netflix.com,2026-08-16 12:45:00,2026-08-16 13:18:00,0:33:00,Non-Productive
+User1460,CodeChef,https://www.codechef.com,2026-08-16 13:00:00,2026-08-16 13:34:00,0:34:00,Productive
+User1461,LeetCode,https://leetcode.com,2026-08-16 13:15:00,2026-08-16 13:50:00,0:35:00,Productive
+User1462,GitHub,https://github.com,2026-08-16 13:30:00,2026-08-16 14:06:00,0:36:00,Productive
+User1463,Visual Studio Code,https://code.visualstudio.com,2026-08-16 13:45:00,2026-08-16 14:22:00,0:37:00,Productive
+User1464,Coursera,https://www.coursera.org,2026-08-16 14:00:00,2026-08-16 14:38:00,0:38:00,Productive
+User1465,ChatGPT,https://chatgpt.com,2026-08-16 14:15:00,2026-08-16 14:54:00,0:39:00,Productive
+User1466,YouTube,https://www.youtube.com,2026-08-16 14:30:00,2026-08-16 15:10:00,0:40:00,Non-Productive
+User1467,Instagram,https://www.instagram.com,2026-08-16 14:45:00,2026-08-16 15:26:00,0:41:00,Non-Productive
+User1468,Facebook,https://www.facebook.com,2026-08-16 15:00:00,2026-08-16 15:42:00,0:42:00,Non-Productive
+User1469,Netflix,https://www.netflix.com,2026-08-16 15:15:00,2026-08-16 15:58:00,0:43:00,Non-Productive
+User1470,CodeChef,https://www.codechef.com,2026-08-16 15:30:00,2026-08-16 16:14:00,0:44:00,Productive
+User1471,LeetCode,https://leetcode.com,2026-08-16 15:45:00,2026-08-16 16:30:00,0:45:00,Productive
+User1472,GitHub,https://github.com,2026-08-16 16:00:00,2026-08-16 16:46:00,0:46:00,Productive
+User1473,Visual Studio Code,https://code.visualstudio.com,2026-08-16 16:15:00,2026-08-16 17:02:00,0:47:00,Productive
+User1474,Coursera,https://www.coursera.org,2026-08-16 16:30:00,2026-08-16 17:18:00,0:48:00,Productive
+User1475,ChatGPT,https://chatgpt.com,2026-08-16 16:45:00,2026-08-16 17:34:00,0:49:00,Productive
+User1476,YouTube,https://www.youtube.com,2026-08-16 17:00:00,2026-08-16 17:50:00,0:50:00,Non-Productive
+User1477,Instagram,https://www.instagram.com,2026-08-16 17:15:00,2026-08-16 18:06:00,0:51:00,Non-Productive
+User1478,Facebook,https://www.facebook.com,2026-08-16 17:30:00,2026-08-16 18:22:00,0:52:00,Non-Productive
+User1479,Netflix,https://www.netflix.com,2026-08-16 17:45:00,2026-08-16 18:38:00,0:53:00,Non-Productive
+User1480,CodeChef,https://www.codechef.com,2026-08-16 18:00:00,2026-08-16 18:54:00,0:54:00,Productive
+User1481,LeetCode,https://leetcode.com,2026-08-16 18:15:00,2026-08-16 19:10:00,0:55:00,Productive
+User1482,GitHub,https://github.com,2026-08-16 18:30:00,2026-08-16 19:26:00,0:56:00,Productive
+User1483,Visual Studio Code,https://code.visualstudio.com,2026-08-16 18:45:00,2026-08-16 19:42:00,0:57:00,Productive
+User1484,Coursera,https://www.coursera.org,2026-08-16 19:00:00,2026-08-16 19:58:00,0:58:00,Productive
+User1485,ChatGPT,https://chatgpt.com,2026-08-16 19:15:00,2026-08-16 20:14:00,0:59:00,Productive
+User1486,YouTube,https://www.youtube.com,2026-08-16 19:30:00,2026-08-16 20:30:00,1:00:00,Non-Productive
+User1487,Instagram,https://www.instagram.com,2026-08-16 19:45:00,2026-08-16 20:46:00,1:01:00,Non-Productive
+User1488,Facebook,https://www.facebook.com,2026-08-16 20:00:00,2026-08-16 21:02:00,1:02:00,Non-Productive
+User1489,Netflix,https://www.netflix.com,2026-08-16 20:15:00,2026-08-16 21:18:00,1:03:00,Non-Productive
+User1490,CodeChef,https://www.codechef.com,2026-08-16 20:30:00,2026-08-16 21:34:00,1:04:00,Productive
+User1491,LeetCode,https://leetcode.com,2026-08-16 20:45:00,2026-08-16 21:50:00,1:05:00,Productive
+User1492,GitHub,https://github.com,2026-08-16 21:00:00,2026-08-16 22:06:00,1:06:00,Productive
+User1493,Visual Studio Code,https://code.visualstudio.com,2026-08-16 21:15:00,2026-08-16 22:22:00,1:07:00,Productive
+User1494,Coursera,https://www.coursera.org,2026-08-16 21:30:00,2026-08-16 22:38:00,1:08:00,Productive
+User1495,ChatGPT,https://chatgpt.com,2026-08-16 21:45:00,2026-08-16 22:54:00,1:09:00,Productive
+User1496,YouTube,https://www.youtube.com,2026-08-16 22:00:00,2026-08-16 23:10:00,1:10:00,Non-Productive
+User1497,Instagram,https://www.instagram.com,2026-08-16 22:15:00,2026-08-16 23:26:00,1:11:00,Non-Productive
+User1498,Facebook,https://www.facebook.com,2026-08-16 22:30:00,2026-08-16 23:42:00,1:12:00,Non-Productive
+User1499,Netflix,https://www.netflix.com,2026-08-16 22:45:00,2026-08-16 23:58:00,1:13:00,Non-Productive
+User1500,CodeChef,https://www.codechef.com,2026-08-16 23:00:00,2026-08-17 00:14:00,1:14:00,Productive
+User1501,LeetCode,https://leetcode.com,2026-08-16 23:15:00,2026-08-17 00:30:00,1:15:00,Productive
+User1502,GitHub,https://github.com,2026-08-16 23:30:00,2026-08-17 00:46:00,1:16:00,Productive
+User1503,Visual Studio Code,https://code.visualstudio.com,2026-08-16 23:45:00,2026-08-17 01:02:00,1:17:00,Productive
+User1504,Coursera,https://www.coursera.org,2026-08-17 00:00:00,2026-08-17 01:18:00,1:18:00,Productive
+User1505,ChatGPT,https://chatgpt.com,2026-08-17 00:15:00,2026-08-17 01:34:00,1:19:00,Productive
+User1506,YouTube,https://www.youtube.com,2026-08-17 00:30:00,2026-08-17 01:50:00,1:20:00,Non-Productive
+User1507,Instagram,https://www.instagram.com,2026-08-17 00:45:00,2026-08-17 02:06:00,1:21:00,Non-Productive
+User1508,Facebook,https://www.facebook.com,2026-08-17 01:00:00,2026-08-17 02:22:00,1:22:00,Non-Productive
+User1509,Netflix,https://www.netflix.com,2026-08-17 01:15:00,2026-08-17 02:38:00,1:23:00,Non-Productive
+User1510,CodeChef,https://www.codechef.com,2026-08-17 01:30:00,2026-08-17 02:54:00,1:24:00,Productive
+User1511,LeetCode,https://leetcode.com,2026-08-17 01:45:00,2026-08-17 03:10:00,1:25:00,Productive
+User1512,GitHub,https://github.com,2026-08-17 02:00:00,2026-08-17 03:26:00,1:26:00,Productive
+User1513,Visual Studio Code,https://code.visualstudio.com,2026-08-17 02:15:00,2026-08-17 03:42:00,1:27:00,Productive
+User1514,Coursera,https://www.coursera.org,2026-08-17 02:30:00,2026-08-17 03:58:00,1:28:00,Productive
+User1515,ChatGPT,https://chatgpt.com,2026-08-17 02:45:00,2026-08-17 04:14:00,1:29:00,Productive
+User1516,YouTube,https://www.youtube.com,2026-08-17 03:00:00,2026-08-17 04:30:00,1:30:00,Non-Productive
+User1517,Instagram,https://www.instagram.com,2026-08-17 03:15:00,2026-08-17 04:46:00,1:31:00,Non-Productive
+User1518,Facebook,https://www.facebook.com,2026-08-17 03:30:00,2026-08-17 05:02:00,1:32:00,Non-Productive
+User1519,Netflix,https://www.netflix.com,2026-08-17 03:45:00,2026-08-17 05:18:00,1:33:00,Non-Productive
+User1520,CodeChef,https://www.codechef.com,2026-08-17 04:00:00,2026-08-17 05:34:00,1:34:00,Productive
+User1521,LeetCode,https://leetcode.com,2026-08-17 04:15:00,2026-08-17 05:50:00,1:35:00,Productive
+User1522,GitHub,https://github.com,2026-08-17 04:30:00,2026-08-17 06:06:00,1:36:00,Productive
+User1523,Visual Studio Code,https://code.visualstudio.com,2026-08-17 04:45:00,2026-08-17 06:22:00,1:37:00,Productive
+User1524,Coursera,https://www.coursera.org,2026-08-17 05:00:00,2026-08-17 06:38:00,1:38:00,Productive
+User1525,ChatGPT,https://chatgpt.com,2026-08-17 05:15:00,2026-08-17 06:54:00,1:39:00,Productive
+User1526,YouTube,https://www.youtube.com,2026-08-17 05:30:00,2026-08-17 07:10:00,1:40:00,Non-Productive
+User1527,Instagram,https://www.instagram.com,2026-08-17 05:45:00,2026-08-17 07:26:00,1:41:00,Non-Productive
+User1528,Facebook,https://www.facebook.com,2026-08-17 06:00:00,2026-08-17 07:42:00,1:42:00,Non-Productive
+User1529,Netflix,https://www.netflix.com,2026-08-17 06:15:00,2026-08-17 07:58:00,1:43:00,Non-Productive
+User1530,CodeChef,https://www.codechef.com,2026-08-17 06:30:00,2026-08-17 08:14:00,1:44:00,Productive
+User1531,LeetCode,https://leetcode.com,2026-08-17 06:45:00,2026-08-17 08:30:00,1:45:00,Productive
+User1532,GitHub,https://github.com,2026-08-17 07:00:00,2026-08-17 08:46:00,1:46:00,Productive
+User1533,Visual Studio Code,https://code.visualstudio.com,2026-08-17 07:15:00,2026-08-17 09:02:00,1:47:00,Productive
+User1534,Coursera,https://www.coursera.org,2026-08-17 07:30:00,2026-08-17 09:18:00,1:48:00,Productive
+User1535,ChatGPT,https://chatgpt.com,2026-08-17 07:45:00,2026-08-17 09:34:00,1:49:00,Productive
+User1536,YouTube,https://www.youtube.com,2026-08-17 08:00:00,2026-08-17 09:50:00,1:50:00,Non-Productive
+User1537,Instagram,https://www.instagram.com,2026-08-17 08:15:00,2026-08-17 10:06:00,1:51:00,Non-Productive
+User1538,Facebook,https://www.facebook.com,2026-08-17 08:30:00,2026-08-17 10:22:00,1:52:00,Non-Productive
+User1539,Netflix,https://www.netflix.com,2026-08-17 08:45:00,2026-08-17 10:38:00,1:53:00,Non-Productive
+User1540,CodeChef,https://www.codechef.com,2026-08-17 09:00:00,2026-08-17 10:54:00,1:54:00,Productive
+User1541,LeetCode,https://leetcode.com,2026-08-17 09:15:00,2026-08-17 11:10:00,1:55:00,Productive
+User1542,GitHub,https://github.com,2026-08-17 09:30:00,2026-08-17 11:26:00,1:56:00,Productive
+User1543,Visual Studio Code,https://code.visualstudio.com,2026-08-17 09:45:00,2026-08-17 11:42:00,1:57:00,Productive
+User1544,Coursera,https://www.coursera.org,2026-08-17 10:00:00,2026-08-17 11:58:00,1:58:00,Productive
+User1545,ChatGPT,https://chatgpt.com,2026-08-17 10:15:00,2026-08-17 12:14:00,1:59:00,Productive
+User1546,YouTube,https://www.youtube.com,2026-08-17 10:30:00,2026-08-17 12:30:00,2:00:00,Non-Productive
+User1547,Instagram,https://www.instagram.com,2026-08-17 10:45:00,2026-08-17 11:15:00,0:30:00,Non-Productive
+User1548,Facebook,https://www.facebook.com,2026-08-17 11:00:00,2026-08-17 11:31:00,0:31:00,Non-Productive
+User1549,Netflix,https://www.netflix.com,2026-08-17 11:15:00,2026-08-17 11:47:00,0:32:00,Non-Productive
+User1550,CodeChef,https://www.codechef.com,2026-08-17 11:30:00,2026-08-17 12:03:00,0:33:00,Productive
+User1551,LeetCode,https://leetcode.com,2026-08-17 11:45:00,2026-08-17 12:19:00,0:34:00,Productive
+User1552,GitHub,https://github.com,2026-08-17 12:00:00,2026-08-17 12:35:00,0:35:00,Productive
+User1553,Visual Studio Code,https://code.visualstudio.com,2026-08-17 12:15:00,2026-08-17 12:51:00,0:36:00,Productive
+User1554,Coursera,https://www.coursera.org,2026-08-17 12:30:00,2026-08-17 13:07:00,0:37:00,Productive
+User1555,ChatGPT,https://chatgpt.com,2026-08-17 12:45:00,2026-08-17 13:23:00,0:38:00,Productive
+User1556,YouTube,https://www.youtube.com,2026-08-17 13:00:00,2026-08-17 13:39:00,0:39:00,Non-Productive
+User1557,Instagram,https://www.instagram.com,2026-08-17 13:15:00,2026-08-17 13:55:00,0:40:00,Non-Productive
+User1558,Facebook,https://www.facebook.com,2026-08-17 13:30:00,2026-08-17 14:11:00,0:41:00,Non-Productive
+User1559,Netflix,https://www.netflix.com,2026-08-17 13:45:00,2026-08-17 14:27:00,0:42:00,Non-Productive
+User1560,CodeChef,https://www.codechef.com,2026-08-17 14:00:00,2026-08-17 14:43:00,0:43:00,Productive
+User1561,LeetCode,https://leetcode.com,2026-08-17 14:15:00,2026-08-17 14:59:00,0:44:00,Productive
+User1562,GitHub,https://github.com,2026-08-17 14:30:00,2026-08-17 15:15:00,0:45:00,Productive
+User1563,Visual Studio Code,https://code.visualstudio.com,2026-08-17 14:45:00,2026-08-17 15:31:00,0:46:00,Productive
+User1564,Coursera,https://www.coursera.org,2026-08-17 15:00:00,2026-08-17 15:47:00,0:47:00,Productive
+User1565,ChatGPT,https://chatgpt.com,2026-08-17 15:15:00,2026-08-17 16:03:00,0:48:00,Productive
+User1566,YouTube,https://www.youtube.com,2026-08-17 15:30:00,2026-08-17 16:19:00,0:49:00,Non-Productive
+User1567,Instagram,https://www.instagram.com,2026-08-17 15:45:00,2026-08-17 16:35:00,0:50:00,Non-Productive
+User1568,Facebook,https://www.facebook.com,2026-08-17 16:00:00,2026-08-17 16:51:00,0:51:00,Non-Productive
+User1569,Netflix,https://www.netflix.com,2026-08-17 16:15:00,2026-08-17 17:07:00,0:52:00,Non-Productive
+User1570,CodeChef,https://www.codechef.com,2026-08-17 16:30:00,2026-08-17 17:23:00,0:53:00,Productive
+User1571,LeetCode,https://leetcode.com,2026-08-17 16:45:00,2026-08-17 17:39:00,0:54:00,Productive
+User1572,GitHub,https://github.com,2026-08-17 17:00:00,2026-08-17 17:55:00,0:55:00,Productive
+User1573,Visual Studio Code,https://code.visualstudio.com,2026-08-17 17:15:00,2026-08-17 18:11:00,0:56:00,Productive
+User1574,Coursera,https://www.coursera.org,2026-08-17 17:30:00,2026-08-17 18:27:00,0:57:00,Productive
+User1575,ChatGPT,https://chatgpt.com,2026-08-17 17:45:00,2026-08-17 18:43:00,0:58:00,Productive
+User1576,YouTube,https://www.youtube.com,2026-08-17 18:00:00,2026-08-17 18:59:00,0:59:00,Non-Productive
+User1577,Instagram,https://www.instagram.com,2026-08-17 18:15:00,2026-08-17 19:15:00,1:00:00,Non-Productive
+User1578,Facebook,https://www.facebook.com,2026-08-17 18:30:00,2026-08-17 19:31:00,1:01:00,Non-Productive
+User1579,Netflix,https://www.netflix.com,2026-08-17 18:45:00,2026-08-17 19:47:00,1:02:00,Non-Productive
+User1580,CodeChef,https://www.codechef.com,2026-08-17 19:00:00,2026-08-17 20:03:00,1:03:00,Productive
+User1581,LeetCode,https://leetcode.com,2026-08-17 19:15:00,2026-08-17 20:19:00,1:04:00,Productive
+User1582,GitHub,https://github.com,2026-08-17 19:30:00,2026-08-17 20:35:00,1:05:00,Productive
+User1583,Visual Studio Code,https://code.visualstudio.com,2026-08-17 19:45:00,2026-08-17 20:51:00,1:06:00,Productive
+User1584,Coursera,https://www.coursera.org,2026-08-17 20:00:00,2026-08-17 21:07:00,1:07:00,Productive
+User1585,ChatGPT,https://chatgpt.com,2026-08-17 20:15:00,2026-08-17 21:23:00,1:08:00,Productive
+User1586,YouTube,https://www.youtube.com,2026-08-17 20:30:00,2026-08-17 21:39:00,1:09:00,Non-Productive
+User1587,Instagram,https://www.instagram.com,2026-08-17 20:45:00,2026-08-17 21:55:00,1:10:00,Non-Productive
+User1588,Facebook,https://www.facebook.com,2026-08-17 21:00:00,2026-08-17 22:11:00,1:11:00,Non-Productive
+User1589,Netflix,https://www.netflix.com,2026-08-17 21:15:00,2026-08-17 22:27:00,1:12:00,Non-Productive
+User1590,CodeChef,https://www.codechef.com,2026-08-17 21:30:00,2026-08-17 22:43:00,1:13:00,Productive
+User1591,LeetCode,https://leetcode.com,2026-08-17 21:45:00,2026-08-17 22:59:00,1:14:00,Productive
+User1592,GitHub,https://github.com,2026-08-17 22:00:00,2026-08-17 23:15:00,1:15:00,Productive
+User1593,Visual Studio Code,https://code.visualstudio.com,2026-08-17 22:15:00,2026-08-17 23:31:00,1:16:00,Productive
+User1594,Coursera,https://www.coursera.org,2026-08-17 22:30:00,2026-08-17 23:47:00,1:17:00,Productive
+User1595,ChatGPT,https://chatgpt.com,2026-08-17 22:45:00,2026-08-18 00:03:00,1:18:00,Productive
+User1596,YouTube,https://www.youtube.com,2026-08-17 23:00:00,2026-08-18 00:19:00,1:19:00,Non-Productive
+User1597,Instagram,https://www.instagram.com,2026-08-17 23:15:00,2026-08-18 00:35:00,1:20:00,Non-Productive
+User1598,Facebook,https://www.facebook.com,2026-08-17 23:30:00,2026-08-18 00:51:00,1:21:00,Non-Productive
+User1599,Netflix,https://www.netflix.com,2026-08-17 23:45:00,2026-08-18 01:07:00,1:22:00,Non-Productive
+User1600,CodeChef,https://www.codechef.com,2026-08-18 00:00:00,2026-08-18 01:23:00,1:23:00,Productive
+User1601,LeetCode,https://leetcode.com,2026-08-18 00:15:00,2026-08-18 01:39:00,1:24:00,Productive
+User1602,GitHub,https://github.com,2026-08-18 00:30:00,2026-08-18 01:55:00,1:25:00,Productive
+User1603,Visual Studio Code,https://code.visualstudio.com,2026-08-18 00:45:00,2026-08-18 02:11:00,1:26:00,Productive
+User1604,Coursera,https://www.coursera.org,2026-08-18 01:00:00,2026-08-18 02:27:00,1:27:00,Productive
+User1605,ChatGPT,https://chatgpt.com,2026-08-18 01:15:00,2026-08-18 02:43:00,1:28:00,Productive
+User1606,YouTube,https://www.youtube.com,2026-08-18 01:30:00,2026-08-18 02:59:00,1:29:00,Non-Productive
+User1607,Instagram,https://www.instagram.com,2026-08-18 01:45:00,2026-08-18 03:15:00,1:30:00,Non-Productive
+User1608,Facebook,https://www.facebook.com,2026-08-18 02:00:00,2026-08-18 03:31:00,1:31:00,Non-Productive
+User1609,Netflix,https://www.netflix.com,2026-08-18 02:15:00,2026-08-18 03:47:00,1:32:00,Non-Productive
+User1610,CodeChef,https://www.codechef.com,2026-08-18 02:30:00,2026-08-18 04:03:00,1:33:00,Productive
+User1611,LeetCode,https://leetcode.com,2026-08-18 02:45:00,2026-08-18 04:19:00,1:34:00,Productive
+User1612,GitHub,https://github.com,2026-08-18 03:00:00,2026-08-18 04:35:00,1:35:00,Productive
+User1613,Visual Studio Code,https://code.visualstudio.com,2026-08-18 03:15:00,2026-08-18 04:51:00,1:36:00,Productive
+User1614,Coursera,https://www.coursera.org,2026-08-18 03:30:00,2026-08-18 05:07:00,1:37:00,Productive
+User1615,ChatGPT,https://chatgpt.com,2026-08-18 03:45:00,2026-08-18 05:23:00,1:38:00,Productive
+User1616,YouTube,https://www.youtube.com,2026-08-18 04:00:00,2026-08-18 05:39:00,1:39:00,Non-Productive
+User1617,Instagram,https://www.instagram.com,2026-08-18 04:15:00,2026-08-18 05:55:00,1:40:00,Non-Productive
+User1618,Facebook,https://www.facebook.com,2026-08-18 04:30:00,2026-08-18 06:11:00,1:41:00,Non-Productive
+User1619,Netflix,https://www.netflix.com,2026-08-18 04:45:00,2026-08-18 06:27:00,1:42:00,Non-Productive
+User1620,CodeChef,https://www.codechef.com,2026-08-18 05:00:00,2026-08-18 06:43:00,1:43:00,Productive
+User1621,LeetCode,https://leetcode.com,2026-08-18 05:15:00,2026-08-18 06:59:00,1:44:00,Productive
+User1622,GitHub,https://github.com,2026-08-18 05:30:00,2026-08-18 07:15:00,1:45:00,Productive
+User1623,Visual Studio Code,https://code.visualstudio.com,2026-08-18 05:45:00,2026-08-18 07:31:00,1:46:00,Productive
+User1624,Coursera,https://www.coursera.org,2026-08-18 06:00:00,2026-08-18 07:47:00,1:47:00,Productive
+User1625,ChatGPT,https://chatgpt.com,2026-08-18 06:15:00,2026-08-18 08:03:00,1:48:00,Productive
+User1626,YouTube,https://www.youtube.com,2026-08-18 06:30:00,2026-08-18 08:19:00,1:49:00,Non-Productive
+User1627,Instagram,https://www.instagram.com,2026-08-18 06:45:00,2026-08-18 08:35:00,1:50:00,Non-Productive
+User1628,Facebook,https://www.facebook.com,2026-08-18 07:00:00,2026-08-18 08:51:00,1:51:00,Non-Productive
+User1629,Netflix,https://www.netflix.com,2026-08-18 07:15:00,2026-08-18 09:07:00,1:52:00,Non-Productive
+User1630,CodeChef,https://www.codechef.com,2026-08-18 07:30:00,2026-08-18 09:23:00,1:53:00,Productive
+User1631,LeetCode,https://leetcode.com,2026-08-18 07:45:00,2026-08-18 09:39:00,1:54:00,Productive
+User1632,GitHub,https://github.com,2026-08-18 08:00:00,2026-08-18 09:55:00,1:55:00,Productive
+User1633,Visual Studio Code,https://code.visualstudio.com,2026-08-18 08:15:00,2026-08-18 10:11:00,1:56:00,Productive
+User1634,Coursera,https://www.coursera.org,2026-08-18 08:30:00,2026-08-18 10:27:00,1:57:00,Productive
+User1635,ChatGPT,https://chatgpt.com,2026-08-18 08:45:00,2026-08-18 10:43:00,1:58:00,Productive
+User1636,YouTube,https://www.youtube.com,2026-08-18 09:00:00,2026-08-18 10:59:00,1:59:00,Non-Productive
+User1637,Instagram,https://www.instagram.com,2026-08-18 09:15:00,2026-08-18 11:15:00,2:00:00,Non-Productive
+User1638,Facebook,https://www.facebook.com,2026-08-18 09:30:00,2026-08-18 10:00:00,0:30:00,Non-Productive
+User1639,Netflix,https://www.netflix.com,2026-08-18 09:45:00,2026-08-18 10:16:00,0:31:00,Non-Productive
+User1640,CodeChef,https://www.codechef.com,2026-08-18 10:00:00,2026-08-18 10:32:00,0:32:00,Productive
+User1641,LeetCode,https://leetcode.com,2026-08-18 10:15:00,2026-08-18 10:48:00,0:33:00,Productive
+User1642,GitHub,https://github.com,2026-08-18 10:30:00,2026-08-18 11:04:00,0:34:00,Productive
+User1643,Visual Studio Code,https://code.visualstudio.com,2026-08-18 10:45:00,2026-08-18 11:20:00,0:35:00,Productive
+User1644,Coursera,https://www.coursera.org,2026-08-18 11:00:00,2026-08-18 11:36:00,0:36:00,Productive
+User1645,ChatGPT,https://chatgpt.com,2026-08-18 11:15:00,2026-08-18 11:52:00,0:37:00,Productive
+User1646,YouTube,https://www.youtube.com,2026-08-18 11:30:00,2026-08-18 12:08:00,0:38:00,Non-Productive
+User1647,Instagram,https://www.instagram.com,2026-08-18 11:45:00,2026-08-18 12:24:00,0:39:00,Non-Productive
+User1648,Facebook,https://www.facebook.com,2026-08-18 12:00:00,2026-08-18 12:40:00,0:40:00,Non-Productive
+User1649,Netflix,https://www.netflix.com,2026-08-18 12:15:00,2026-08-18 12:56:00,0:41:00,Non-Productive
+User1650,CodeChef,https://www.codechef.com,2026-08-18 12:30:00,2026-08-18 13:12:00,0:42:00,Productive
+User1651,LeetCode,https://leetcode.com,2026-08-18 12:45:00,2026-08-18 13:28:00,0:43:00,Productive
+User1652,GitHub,https://github.com,2026-08-18 13:00:00,2026-08-18 13:44:00,0:44:00,Productive
+User1653,Visual Studio Code,https://code.visualstudio.com,2026-08-18 13:15:00,2026-08-18 14:00:00,0:45:00,Productive
+User1654,Coursera,https://www.coursera.org,2026-08-18 13:30:00,2026-08-18 14:16:00,0:46:00,Productive
+User1655,ChatGPT,https://chatgpt.com,2026-08-18 13:45:00,2026-08-18 14:32:00,0:47:00,Productive
+User1656,YouTube,https://www.youtube.com,2026-08-18 14:00:00,2026-08-18 14:48:00,0:48:00,Non-Productive
+User1657,Instagram,https://www.instagram.com,2026-08-18 14:15:00,2026-08-18 15:04:00,0:49:00,Non-Productive
+User1658,Facebook,https://www.facebook.com,2026-08-18 14:30:00,2026-08-18 15:20:00,0:50:00,Non-Productive
+User1659,Netflix,https://www.netflix.com,2026-08-18 14:45:00,2026-08-18 15:36:00,0:51:00,Non-Productive
+User1660,CodeChef,https://www.codechef.com,2026-08-18 15:00:00,2026-08-18 15:52:00,0:52:00,Productive
+User1661,LeetCode,https://leetcode.com,2026-08-18 15:15:00,2026-08-18 16:08:00,0:53:00,Productive
+User1662,GitHub,https://github.com,2026-08-18 15:30:00,2026-08-18 16:24:00,0:54:00,Productive
+User1663,Visual Studio Code,https://code.visualstudio.com,2026-08-18 15:45:00,2026-08-18 16:40:00,0:55:00,Productive
+User1664,Coursera,https://www.coursera.org,2026-08-18 16:00:00,2026-08-18 16:56:00,0:56:00,Productive
+User1665,ChatGPT,https://chatgpt.com,2026-08-18 16:15:00,2026-08-18 17:12:00,0:57:00,Productive
+User1666,YouTube,https://www.youtube.com,2026-08-18 16:30:00,2026-08-18 17:28:00,0:58:00,Non-Productive
+User1667,Instagram,https://www.instagram.com,2026-08-18 16:45:00,2026-08-18 17:44:00,0:59:00,Non-Productive
+User1668,Facebook,https://www.facebook.com,2026-08-18 17:00:00,2026-08-18 18:00:00,1:00:00,Non-Productive
+User1669,Netflix,https://www.netflix.com,2026-08-18 17:15:00,2026-08-18 18:16:00,1:01:00,Non-Productive
+User1670,CodeChef,https://www.codechef.com,2026-08-18 17:30:00,2026-08-18 18:32:00,1:02:00,Productive
+User1671,LeetCode,https://leetcode.com,2026-08-18 17:45:00,2026-08-18 18:48:00,1:03:00,Productive
+User1672,GitHub,https://github.com,2026-08-18 18:00:00,2026-08-18 19:04:00,1:04:00,Productive
+User1673,Visual Studio Code,https://code.visualstudio.com,2026-08-18 18:15:00,2026-08-18 19:20:00,1:05:00,Productive
+User1674,Coursera,https://www.coursera.org,2026-08-18 18:30:00,2026-08-18 19:36:00,1:06:00,Productive
+User1675,ChatGPT,https://chatgpt.com,2026-08-18 18:45:00,2026-08-18 19:52:00,1:07:00,Productive
+User1676,YouTube,https://www.youtube.com,2026-08-18 19:00:00,2026-08-18 20:08:00,1:08:00,Non-Productive
+User1677,Instagram,https://www.instagram.com,2026-08-18 19:15:00,2026-08-18 20:24:00,1:09:00,Non-Productive
+User1678,Facebook,https://www.facebook.com,2026-08-18 19:30:00,2026-08-18 20:40:00,1:10:00,Non-Productive
+User1679,Netflix,https://www.netflix.com,2026-08-18 19:45:00,2026-08-18 20:56:00,1:11:00,Non-Productive
+User1680,CodeChef,https://www.codechef.com,2026-08-18 20:00:00,2026-08-18 21:12:00,1:12:00,Productive
+User1681,LeetCode,https://leetcode.com,2026-08-18 20:15:00,2026-08-18 21:28:00,1:13:00,Productive
+User1682,GitHub,https://github.com,2026-08-18 20:30:00,2026-08-18 21:44:00,1:14:00,Productive
+User1683,Visual Studio Code,https://code.visualstudio.com,2026-08-18 20:45:00,2026-08-18 22:00:00,1:15:00,Productive
+User1684,Coursera,https://www.coursera.org,2026-08-18 21:00:00,2026-08-18 22:16:00,1:16:00,Productive
+User1685,ChatGPT,https://chatgpt.com,2026-08-18 21:15:00,2026-08-18 22:32:00,1:17:00,Productive
+User1686,YouTube,https://www.youtube.com,2026-08-18 21:30:00,2026-08-18 22:48:00,1:18:00,Non-Productive
+User1687,Instagram,https://www.instagram.com,2026-08-18 21:45:00,2026-08-18 23:04:00,1:19:00,Non-Productive
+User1688,Facebook,https://www.facebook.com,2026-08-18 22:00:00,2026-08-18 23:20:00,1:20:00,Non-Productive
+User1689,Netflix,https://www.netflix.com,2026-08-18 22:15:00,2026-08-18 23:36:00,1:21:00,Non-Productive
+User1690,CodeChef,https://www.codechef.com,2026-08-18 22:30:00,2026-08-18 23:52:00,1:22:00,Productive
+User1691,LeetCode,https://leetcode.com,2026-08-18 22:45:00,2026-08-19 00:08:00,1:23:00,Productive
+User1692,GitHub,https://github.com,2026-08-18 23:00:00,2026-08-19 00:24:00,1:24:00,Productive
+User1693,Visual Studio Code,https://code.visualstudio.com,2026-08-18 23:15:00,2026-08-19 00:40:00,1:25:00,Productive
+User1694,Coursera,https://www.coursera.org,2026-08-18 23:30:00,2026-08-19 00:56:00,1:26:00,Productive
+User1695,ChatGPT,https://chatgpt.com,2026-08-18 23:45:00,2026-08-19 01:12:00,1:27:00,Productive
+User1696,YouTube,https://www.youtube.com,2026-08-19 00:00:00,2026-08-19 01:28:00,1:28:00,Non-Productive
+User1697,Instagram,https://www.instagram.com,2026-08-19 00:15:00,2026-08-19 01:44:00,1:29:00,Non-Productive
+User1698,Facebook,https://www.facebook.com,2026-08-19 00:30:00,2026-08-19 02:00:00,1:30:00,Non-Productive
+User1699,Netflix,https://www.netflix.com,2026-08-19 00:45:00,2026-08-19 02:16:00,1:31:00,Non-Productive
+User1700,CodeChef,https://www.codechef.com,2026-08-19 01:00:00,2026-08-19 02:32:00,1:32:00,Productive
+User1701,LeetCode,https://leetcode.com,2026-08-19 01:15:00,2026-08-19 02:48:00,1:33:00,Productive
+User1702,GitHub,https://github.com,2026-08-19 01:30:00,2026-08-19 03:04:00,1:34:00,Productive
+User1703,Visual Studio Code,https://code.visualstudio.com,2026-08-19 01:45:00,2026-08-19 03:20:00,1:35:00,Productive
+User1704,Coursera,https://www.coursera.org,2026-08-19 02:00:00,2026-08-19 03:36:00,1:36:00,Productive
+User1705,ChatGPT,https://chatgpt.com,2026-08-19 02:15:00,2026-08-19 03:52:00,1:37:00,Productive
+User1706,YouTube,https://www.youtube.com,2026-08-19 02:30:00,2026-08-19 04:08:00,1:38:00,Non-Productive
+User1707,Instagram,https://www.instagram.com,2026-08-19 02:45:00,2026-08-19 04:24:00,1:39:00,Non-Productive
+User1708,Facebook,https://www.facebook.com,2026-08-19 03:00:00,2026-08-19 04:40:00,1:40:00,Non-Productive
+User1709,Netflix,https://www.netflix.com,2026-08-19 03:15:00,2026-08-19 04:56:00,1:41:00,Non-Productive
+User1710,CodeChef,https://www.codechef.com,2026-08-19 03:30:00,2026-08-19 05:12:00,1:42:00,Productive
+User1711,LeetCode,https://leetcode.com,2026-08-19 03:45:00,2026-08-19 05:28:00,1:43:00,Productive
+User1712,GitHub,https://github.com,2026-08-19 04:00:00,2026-08-19 05:44:00,1:44:00,Productive
+User1713,Visual Studio Code,https://code.visualstudio.com,2026-08-19 04:15:00,2026-08-19 06:00:00,1:45:00,Productive
+User1714,Coursera,https://www.coursera.org,2026-08-19 04:30:00,2026-08-19 06:16:00,1:46:00,Productive
+User1715,ChatGPT,https://chatgpt.com,2026-08-19 04:45:00,2026-08-19 06:32:00,1:47:00,Productive
+User1716,YouTube,https://www.youtube.com,2026-08-19 05:00:00,2026-08-19 06:48:00,1:48:00,Non-Productive
+User1717,Instagram,https://www.instagram.com,2026-08-19 05:15:00,2026-08-19 07:04:00,1:49:00,Non-Productive
+User1718,Facebook,https://www.facebook.com,2026-08-19 05:30:00,2026-08-19 07:20:00,1:50:00,Non-Productive
+User1719,Netflix,https://www.netflix.com,2026-08-19 05:45:00,2026-08-19 07:36:00,1:51:00,Non-Productive
+User1720,CodeChef,https://www.codechef.com,2026-08-19 06:00:00,2026-08-19 07:52:00,1:52:00,Productive
+User1721,LeetCode,https://leetcode.com,2026-08-19 06:15:00,2026-08-19 08:08:00,1:53:00,Productive
+User1722,GitHub,https://github.com,2026-08-19 06:30:00,2026-08-19 08:24:00,1:54:00,Productive
+User1723,Visual Studio Code,https://code.visualstudio.com,2026-08-19 06:45:00,2026-08-19 08:40:00,1:55:00,Productive
+User1724,Coursera,https://www.coursera.org,2026-08-19 07:00:00,2026-08-19 08:56:00,1:56:00,Productive
+User1725,ChatGPT,https://chatgpt.com,2026-08-19 07:15:00,2026-08-19 09:12:00,1:57:00,Productive
+User1726,YouTube,https://www.youtube.com,2026-08-19 07:30:00,2026-08-19 09:28:00,1:58:00,Non-Productive
+User1727,Instagram,https://www.instagram.com,2026-08-19 07:45:00,2026-08-19 09:44:00,1:59:00,Non-Productive
+User1728,Facebook,https://www.facebook.com,2026-08-19 08:00:00,2026-08-19 10:00:00,2:00:00,Non-Productive
+User1729,Netflix,https://www.netflix.com,2026-08-19 08:15:00,2026-08-19 08:45:00,0:30:00,Non-Productive
+User1730,CodeChef,https://www.codechef.com,2026-08-19 08:30:00,2026-08-19 09:01:00,0:31:00,Productive
+User1731,LeetCode,https://leetcode.com,2026-08-19 08:45:00,2026-08-19 09:17:00,0:32:00,Productive
+User1732,GitHub,https://github.com,2026-08-19 09:00:00,2026-08-19 09:33:00,0:33:00,Productive
+User1733,Visual Studio Code,https://code.visualstudio.com,2026-08-19 09:15:00,2026-08-19 09:49:00,0:34:00,Productive
+User1734,Coursera,https://www.coursera.org,2026-08-19 09:30:00,2026-08-19 10:05:00,0:35:00,Productive
+User1735,ChatGPT,https://chatgpt.com,2026-08-19 09:45:00,2026-08-19 10:21:00,0:36:00,Productive
+User1736,YouTube,https://www.youtube.com,2026-08-19 10:00:00,2026-08-19 10:37:00,0:37:00,Non-Productive
+User1737,Instagram,https://www.instagram.com,2026-08-19 10:15:00,2026-08-19 10:53:00,0:38:00,Non-Productive
+User1738,Facebook,https://www.facebook.com,2026-08-19 10:30:00,2026-08-19 11:09:00,0:39:00,Non-Productive
+User1739,Netflix,https://www.netflix.com,2026-08-19 10:45:00,2026-08-19 11:25:00,0:40:00,Non-Productive
+User1740,CodeChef,https://www.codechef.com,2026-08-19 11:00:00,2026-08-19 11:41:00,0:41:00,Productive
+User1741,LeetCode,https://leetcode.com,2026-08-19 11:15:00,2026-08-19 11:57:00,0:42:00,Productive
+User1742,GitHub,https://github.com,2026-08-19 11:30:00,2026-08-19 12:13:00,0:43:00,Productive
+User1743,Visual Studio Code,https://code.visualstudio.com,2026-08-19 11:45:00,2026-08-19 12:29:00,0:44:00,Productive
+User1744,Coursera,https://www.coursera.org,2026-08-19 12:00:00,2026-08-19 12:45:00,0:45:00,Productive
+User1745,ChatGPT,https://chatgpt.com,2026-08-19 12:15:00,2026-08-19 13:01:00,0:46:00,Productive
+User1746,YouTube,https://www.youtube.com,2026-08-19 12:30:00,2026-08-19 13:17:00,0:47:00,Non-Productive
+User1747,Instagram,https://www.instagram.com,2026-08-19 12:45:00,2026-08-19 13:33:00,0:48:00,Non-Productive
+User1748,Facebook,https://www.facebook.com,2026-08-19 13:00:00,2026-08-19 13:49:00,0:49:00,Non-Productive
+User1749,Netflix,https://www.netflix.com,2026-08-19 13:15:00,2026-08-19 14:05:00,0:50:00,Non-Productive
+User1750,CodeChef,https://www.codechef.com,2026-08-19 13:30:00,2026-08-19 14:21:00,0:51:00,Productive
+User1751,LeetCode,https://leetcode.com,2026-08-19 13:45:00,2026-08-19 14:37:00,0:52:00,Productive
+User1752,GitHub,https://github.com,2026-08-19 14:00:00,2026-08-19 14:53:00,0:53:00,Productive
+User1753,Visual Studio Code,https://code.visualstudio.com,2026-08-19 14:15:00,2026-08-19 15:09:00,0:54:00,Productive
+User1754,Coursera,https://www.coursera.org,2026-08-19 14:30:00,2026-08-19 15:25:00,0:55:00,Productive
+User1755,ChatGPT,https://chatgpt.com,2026-08-19 14:45:00,2026-08-19 15:41:00,0:56:00,Productive
+User1756,YouTube,https://www.youtube.com,2026-08-19 15:00:00,2026-08-19 15:57:00,0:57:00,Non-Productive
+User1757,Instagram,https://www.instagram.com,2026-08-19 15:15:00,2026-08-19 16:13:00,0:58:00,Non-Productive
+User1758,Facebook,https://www.facebook.com,2026-08-19 15:30:00,2026-08-19 16:29:00,0:59:00,Non-Productive
+User1759,Netflix,https://www.netflix.com,2026-08-19 15:45:00,2026-08-19 16:45:00,1:00:00,Non-Productive
+User1760,CodeChef,https://www.codechef.com,2026-08-19 16:00:00,2026-08-19 17:01:00,1:01:00,Productive
+User1761,LeetCode,https://leetcode.com,2026-08-19 16:15:00,2026-08-19 17:17:00,1:02:00,Productive
+User1762,GitHub,https://github.com,2026-08-19 16:30:00,2026-08-19 17:33:00,1:03:00,Productive
+User1763,Visual Studio Code,https://code.visualstudio.com,2026-08-19 16:45:00,2026-08-19 17:49:00,1:04:00,Productive
+User1764,Coursera,https://www.coursera.org,2026-08-19 17:00:00,2026-08-19 18:05:00,1:05:00,Productive
+User1765,ChatGPT,https://chatgpt.com,2026-08-19 17:15:00,2026-08-19 18:21:00,1:06:00,Productive
+User1766,YouTube,https://www.youtube.com,2026-08-19 17:30:00,2026-08-19 18:37:00,1:07:00,Non-Productive
+User1767,Instagram,https://www.instagram.com,2026-08-19 17:45:00,2026-08-19 18:53:00,1:08:00,Non-Productive
+User1768,Facebook,https://www.facebook.com,2026-08-19 18:00:00,2026-08-19 19:09:00,1:09:00,Non-Productive
+User1769,Netflix,https://www.netflix.com,2026-08-19 18:15:00,2026-08-19 19:25:00,1:10:00,Non-Productive
+User1770,CodeChef,https://www.codechef.com,2026-08-19 18:30:00,2026-08-19 19:41:00,1:11:00,Productive
+User1771,LeetCode,https://leetcode.com,2026-08-19 18:45:00,2026-08-19 19:57:00,1:12:00,Productive
+User1772,GitHub,https://github.com,2026-08-19 19:00:00,2026-08-19 20:13:00,1:13:00,Productive
+User1773,Visual Studio Code,https://code.visualstudio.com,2026-08-19 19:15:00,2026-08-19 20:29:00,1:14:00,Productive
+User1774,Coursera,https://www.coursera.org,2026-08-19 19:30:00,2026-08-19 20:45:00,1:15:00,Productive
+User1775,ChatGPT,https://chatgpt.com,2026-08-19 19:45:00,2026-08-19 21:01:00,1:16:00,Productive
+User1776,YouTube,https://www.youtube.com,2026-08-19 20:00:00,2026-08-19 21:17:00,1:17:00,Non-Productive
+User1777,Instagram,https://www.instagram.com,2026-08-19 20:15:00,2026-08-19 21:33:00,1:18:00,Non-Productive
+User1778,Facebook,https://www.facebook.com,2026-08-19 20:30:00,2026-08-19 21:49:00,1:19:00,Non-Productive
+User1779,Netflix,https://www.netflix.com,2026-08-19 20:45:00,2026-08-19 22:05:00,1:20:00,Non-Productive
+User1780,CodeChef,https://www.codechef.com,2026-08-19 21:00:00,2026-08-19 22:21:00,1:21:00,Productive
+User1781,LeetCode,https://leetcode.com,2026-08-19 21:15:00,2026-08-19 22:37:00,1:22:00,Productive
+User1782,GitHub,https://github.com,2026-08-19 21:30:00,2026-08-19 22:53:00,1:23:00,Productive
+User1783,Visual Studio Code,https://code.visualstudio.com,2026-08-19 21:45:00,2026-08-19 23:09:00,1:24:00,Productive
+User1784,Coursera,https://www.coursera.org,2026-08-19 22:00:00,2026-08-19 23:25:00,1:25:00,Productive
+User1785,ChatGPT,https://chatgpt.com,2026-08-19 22:15:00,2026-08-19 23:41:00,1:26:00,Productive
+User1786,YouTube,https://www.youtube.com,2026-08-19 22:30:00,2026-08-19 23:57:00,1:27:00,Non-Productive
+User1787,Instagram,https://www.instagram.com,2026-08-19 22:45:00,2026-08-20 00:13:00,1:28:00,Non-Productive
+User1788,Facebook,https://www.facebook.com,2026-08-19 23:00:00,2026-08-20 00:29:00,1:29:00,Non-Productive
+User1789,Netflix,https://www.netflix.com,2026-08-19 23:15:00,2026-08-20 00:45:00,1:30:00,Non-Productive
+User1790,CodeChef,https://www.codechef.com,2026-08-19 23:30:00,2026-08-20 01:01:00,1:31:00,Productive
+User1791,LeetCode,https://leetcode.com,2026-08-19 23:45:00,2026-08-20 01:17:00,1:32:00,Productive
+User1792,GitHub,https://github.com,2026-08-20 00:00:00,2026-08-20 01:33:00,1:33:00,Productive
+User1793,Visual Studio Code,https://code.visualstudio.com,2026-08-20 00:15:00,2026-08-20 01:49:00,1:34:00,Productive
+User1794,Coursera,https://www.coursera.org,2026-08-20 00:30:00,2026-08-20 02:05:00,1:35:00,Productive
+User1795,ChatGPT,https://chatgpt.com,2026-08-20 00:45:00,2026-08-20 02:21:00,1:36:00,Productive
+User1796,YouTube,https://www.youtube.com,2026-08-20 01:00:00,2026-08-20 02:37:00,1:37:00,Non-Productive
+User1797,Instagram,https://www.instagram.com,2026-08-20 01:15:00,2026-08-20 02:53:00,1:38:00,Non-Productive
+User1798,Facebook,https://www.facebook.com,2026-08-20 01:30:00,2026-08-20 03:09:00,1:39:00,Non-Productive
+User1799,Netflix,https://www.netflix.com,2026-08-20 01:45:00,2026-08-20 03:25:00,1:40:00,Non-Productive
+User1800,CodeChef,https://www.codechef.com,2026-08-20 02:00:00,2026-08-20 03:41:00,1:41:00,Productive
